@@ -1,0 +1,176 @@
+{
+ "runId": "2026-11-30T17-27-46-740Z-c83e6e",
+ "week": "2026-W49",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T17:27:48.155Z",
+ "scanned": [
+  "8e59de57d91fdc46",
+  "b122e06b702587a0",
+  "7fad6ac2f6b79065",
+  "fcfe47aaacae2cac",
+  "88ba04b5d11baac3",
+  "d3bbc813da23c60b",
+  "434a534384e46722",
+  "876528a9a6d37b1e",
+  "d05375fb3f282ce9",
+  "c891b9db83fa7633",
+  "7fe1cfa080bba893",
+  "d877a4e9429433fd",
+  "22f74e715b778e76",
+  "b2eae2fb738fbf4c",
+  "76ff2563e6ae4de1",
+  "c75bff1861bec83f",
+  "79efcecc283c0ac7",
+  "955d69290d4b8abc",
+  "36d1dec418ac4945",
+  "cb6fdb1f41179d87",
+  "7780abcf0d1a565f",
+  "90b7fa220b556fd4",
+  "988ff955536711ab",
+  "16effcf85bca2e1c",
+  "92374af7ba8b61d6",
+  "d53c09f78cd5b788",
+  "be93d82bfa7c9ed3",
+  "802869dc1398ceb4",
+  "80790f33f182e0c0",
+  "8883e4b1405eb836",
+  "96aa3b2b638d6709",
+  "613d283b898e936d",
+  "21bf274e404419e7",
+  "2b5f5eac1195cfd4",
+  "4e154bd858e54187",
+  "c8c34cfb2180af5e",
+  "399151c0e14325e2",
+  "8e24df8eb5bf04a3",
+  "52d26b17ae7ca0bc",
+  "b3267d02bfc1bbe6",
+  "8e2e5d414ac72375",
+  "e896e935030d051a",
+  "c8a17847bc04441a",
+  "65e2d19e8629cbd4",
+  "d11d9ec47be02448",
+  "21233f1068ede38c",
+  "7b1d57758f93334c",
+  "742e443cb1c50fd7",
+  "e88fb750df71de03",
+  "feaf599c280da03b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 176,
+  "checked": 176,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/node/4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/occupational-therapy-and-equipment-helping-you-stay-home"
+    ]
+   },
+   {
+    "url": "http://directory.mindincroydon.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.croydonhealthservices.nhs.uk/patient-advice-and-liaison-pals/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.yourcare.org.uk/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/home-monitoring-and-personal-alarms"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/national-parks-uk?f%5B0%5D=localgov_directories_facets%3A4&f%5B1%5D=localgov_directories_facets%3A10",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/national-parks-uk?f%5B0%5D=localgov_directories_facets%3A10"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 8,
+  "axe": 48,
+  "plain-language": 25,
+  "resources": 48,
+  "images": 48,
+  "standards": 23,
+  "link-check": 48,
+  "performance-resources": 12,
+  "alfa": 20,
+  "third-party": 15,
+  "deprecated-html": 3,
+  "lighthouse": 6,
+  "security": 3,
+  "public-interest": 8,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T17:32:51.545Z"
+}
