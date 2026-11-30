@@ -1,0 +1,127 @@
+{
+ "runId": "2026-11-30T20-12-40-819Z-1906f5",
+ "week": "2026-W49",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T20:12:41.902Z",
+ "scanned": [
+  "42f82062dc363271",
+  "a4f253815253fc23",
+  "21958a718cf76d82",
+  "ac8b0bdf9069fbd3",
+  "b00e7a9b4437ef00",
+  "16f5b215dd98155d",
+  "162836e537fb92d2",
+  "6c0bc27e64560d85",
+  "e19343191d405a7f",
+  "ad2411349c1f8c85",
+  "8fa7b3ccfe840314",
+  "64d1298a5dfbea3c",
+  "686ca482737f1e7d",
+  "59dd00432799e7b1",
+  "12ce0cfad6a2d8ec",
+  "059677ddab57f7cf",
+  "ceb992a06cef9a55",
+  "01655936e1453676",
+  "b714ef69ec536986",
+  "8199b2543987adf0",
+  "d3e73e0060701151",
+  "d6a32b44b8fe22e7",
+  "2cc04b8aac63a249",
+  "3910a5ed83681f93"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 102,
+  "checked": 102,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/national-parks-uk?f%5B0%5D=localgov_directories_facets%3A3&f%5B1%5D=localgov_directories_facets%3A4&f%5B2%5D=localgov_directories_facets%3A10",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/national-parks-uk?f%5B0%5D=localgov_directories_facets%3A4&f%5B1%5D=localgov_directories_facets%3A10",
+     "https://demo.localgovdrupal.org/national-parks-uk?f%5B0%5D=localgov_directories_facets%3A3&f%5B1%5D=localgov_directories_facets%3A10"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/money-employment-and-training-directory/national-careers-service"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "performance-resources": 8,
+  "axe": 23,
+  "plain-language": 13,
+  "resources": 23,
+  "images": 23,
+  "link-check": 23,
+  "alfa": 8,
+  "security": 3,
+  "standards": 10,
+  "third-party": 7,
+  "tech": 1,
+  "deprecated-html": 3,
+  "public-interest": 1,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 23,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T20:14:46.845Z"
+}
