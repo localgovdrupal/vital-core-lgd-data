@@ -1,0 +1,254 @@
+{
+ "runId": "2026-11-30T13-27-41-270Z-6da9cb",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T13:27:44.467Z",
+ "scanned": [
+  "f9c27624205bbbd9",
+  "3936233fc4de4242",
+  "e91e32443e5117e6",
+  "3f6d568dd86565a6",
+  "cdb5674b15aec53e",
+  "8d0111d54893b53b",
+  "e2b2257cbd5f6745",
+  "f0d0cb8743864b0d",
+  "895a3ee144af8b42",
+  "ca69f4a6762fe70f",
+  "73e3b2b79c241d9d",
+  "a0691a634c3ce6c9",
+  "e56e7622493b5e39",
+  "8f185056c5132f3b",
+  "0ce6186e9ba4d878",
+  "ab2a564390a507b1",
+  "0f121b662968a0aa",
+  "f132e1c2a55e6f30",
+  "4ee66a1362bb964c",
+  "0b757f73c0f585c1",
+  "e01acb73402182ef",
+  "cc002617467f2c99",
+  "809347e6329934f2",
+  "a177921473748e86",
+  "0c79b13add494b97",
+  "481269480fdfc80e",
+  "0719a2aad86161e5",
+  "6e014613e959031a",
+  "76baafeeb1659363",
+  "f781b31df8dd5106",
+  "b29b4c4bc6622787",
+  "0afb399793b3c5d0",
+  "54b7b5aab4b15022",
+  "179052110b63c632",
+  "d0ac9229affcd72c",
+  "8dd7cad805a5d85c",
+  "74e111240feb83b5",
+  "12bef4a88912f471",
+  "0b2a2f842f116187",
+  "726ad299e104e57c",
+  "7bc9c066deef7882",
+  "d5733e6e9294cbbe",
+  "446a2b9c7e034724",
+  "eba984a0b1370da0",
+  "c2de984016471364",
+  "74cbb63fa72d474b",
+  "76122146e6df7654",
+  "274c8cec59247a03",
+  "216aea98612cf4f9",
+  "0d638321f2bd97a7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://www.hackney.gov.uk/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 720,
+  "checked": 500,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://olioex.com/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://www.hackney.gov.uk/rubbish-and-recycling/other-ways-reduce-reuse-and-recycle/ways-reduce-waste-and-reuse-items",
+     "https://www.hackney.gov.uk/council-tax-and-benefits/applying-extra-financial-help-council/help-rising-cost-living"
+    ]
+   },
+   {
+    "url": "https://www.riba.org/awards-and-competitions-landing-page/awards/riba-regional-awards/riba-london-award-winners/2019/the-colville-estate",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/colville-estate"
+    ]
+   },
+   {
+    "url": "http://mginternet.hackney.gov.uk/mgCalendarMonthView.aspx?GL=1&bcr=1",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/local-plan/local-plan-2033-lp33"
+    ]
+   },
+   {
+    "url": "https://www.ourmala.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.doctorsoftheworld.org.uk/translated-health-information/?_gr=keeping-young-people-healthy&_paged=9",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.good-thinking.uk%2Ffaith-and-belief-communities%2Fislam&data=05%7C01%7Cjames.ludley%40nhs.net%7C280af55265444725995308db0f75c4e3%7C37c354b285b047f5b22207b48d774ee3%7C0%7C0%7C638120770700977732%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=00NvE%2Bmgem8Co7HlYZYFIhP2BZj3vUjdUavY4mQhGw0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.good-thinking.uk%2Fcoping-trauma-better-mental-health&data=05%7C01%7Cjames.ludley%40nhs.net%7C280af55265444725995308db0f75c4e3%7C37c354b285b047f5b22207b48d774ee3%7C0%7C0%7C638120770700977732%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=YC%2B7UkUxOl%2B3YkOG9W2BcklShejRvhyFjVedw73ey94%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "http://bodyandsoulcharity.org/get-support/support-for-adults/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.chatworkshackney.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.hoxtontrust.org/our-food-garden/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "http://www.stmaryssecretgarden.org.uk/HTML/AboutUs.htm?LMCL=nvJ9A_",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.elft.nhs.uk/service/396/City-and-Hackney-Recovery-College",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://thecaresfamily.org.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/get-mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.roomgo.net/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/find-home/get-privately-rented-home"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 6,
+  "axe": 50,
+  "alfa": 29,
+  "resources": 50,
+  "images": 50,
+  "standards": 23,
+  "lighthouse": 9,
+  "link-check": 50,
+  "plain-language": 26,
+  "third-party": 11,
+  "deprecated-html": 4,
+  "security": 6,
+  "sustainability": 5,
+  "tech": 5,
+  "public-interest": 7
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T13:36:43.549Z"
+}
