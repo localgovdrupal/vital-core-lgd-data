@@ -1,0 +1,165 @@
+{
+ "runId": "2026-11-30T13-30-29-178Z-403511",
+ "week": "2026-W49",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T13:30:30.444Z",
+ "scanned": [
+  "844ce5594be8566a",
+  "de7959aa06702daf",
+  "ca9feac990130b78",
+  "79e9d1ccb0067068",
+  "c9b8a93f1f2e1578",
+  "e70d5b612e08eb08",
+  "a330d66d9e357f8a",
+  "7baaf24d0c73e814",
+  "849999029790143b",
+  "02ea7c6a5ae4b831",
+  "7010b2e9296ff4fc",
+  "b783eb63067dce05",
+  "b4428e2b32392eba",
+  "e671c785b08eb06c",
+  "a3d6a142da225882",
+  "524c3023010093d6",
+  "4144e2c5c128807e",
+  "aa9b0263dc7a1c1a",
+  "b800a35b0d753ec4",
+  "53be60f261cac80c",
+  "1ec840e7d34a0a0e",
+  "e2b224fe2fdeba98",
+  "f3267a274a4d96e3",
+  "b7abb3c4712c1490",
+  "199428a2b238d658",
+  "4687a1345935478f",
+  "eae55d463d749767",
+  "0e109b47cd0e1c17",
+  "0cac2e0f9ae178ad",
+  "933c10c8cf6029b1",
+  "4d9407637e2a6dd1",
+  "34ba888fa0d2fd73",
+  "118d0f9ce13578f3",
+  "1dc17ae7bee4504b",
+  "da689a15f10dbe1d",
+  "a0e6e9c4b04579cb",
+  "0fa7e480e8210afd",
+  "4472a1ab1066d245",
+  "6400779d11a1f33c",
+  "935bd3b8229e8873",
+  "42f276f879f76fbf",
+  "1f2958623661450d",
+  "6edab847a5e75331",
+  "9096649ddca25fac",
+  "acd030c9b88847a4",
+  "5883e2c05d4af730",
+  "632ed1c48f23d9fd",
+  "3a9b1f926474356e",
+  "6c239ad064dab581",
+  "a2fbf26fe358937b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://demo.localgovdrupal.org/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 164,
+  "checked": 164,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities/basketball",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities"
+    ]
+   },
+   {
+    "url": "https://croydon.zipporah.co.uk/Registrars.Croydon/CertificateProcess",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/order-copy-certificate/order-copy-certificate"
+    ]
+   },
+   {
+    "url": "https://lbc-app-w-corpwebsite-p.azurewebsites.net/births-deaths-marriages-and-citizenship/contact-croydon-register-office",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "standards": 32,
+  "public-interest": 6,
+  "third-party": 13,
+  "lighthouse": 9,
+  "link-check": 47,
+  "alfa": 20,
+  "sustainability": 6,
+  "plain-language": 22,
+  "deprecated-html": 6,
+  "performance-resources": 12,
+  "tech": 5,
+  "security": 3
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T13:35:44.544Z"
+}
