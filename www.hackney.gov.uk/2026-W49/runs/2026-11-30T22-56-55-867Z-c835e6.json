@@ -1,0 +1,183 @@
+{
+ "runId": "2026-11-30T22-56-55-867Z-c835e6",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T22:56:56.237Z",
+ "scanned": [
+  "9a63fb4a01a56f3a",
+  "116911aaa11e99f7",
+  "217ad2e5801cc74b",
+  "6ac032770bd08417",
+  "606ac760cb82c969",
+  "a3e7bc1551ad5ec9",
+  "66815a1b10c12bea",
+  "7dafad2fd271bdf5",
+  "9d1429d06b9182b9",
+  "38c9a14a1003dff7",
+  "490df0ca0284d4c6",
+  "ac53715535168b7d",
+  "2111fcec6b44880e",
+  "1274fb08155aa764",
+  "105d3a63edb6c958",
+  "cfd7f0f25dd6308a",
+  "0a846aa880b3bee7",
+  "8c4143a06b181918",
+  "2dfaef16db4de62a",
+  "fcf5135bf7cb3b87",
+  "0572a1ca33087754",
+  "23f0923cd8460b46",
+  "47bb6019ceac5a1c",
+  "e7f1eb690cc34fd4",
+  "3f2b459fd661874a",
+  "db5f487238642ab4",
+  "a7b85b3df0589ab5",
+  "09a332132eb05bc0",
+  "9409c61a4f1d8858",
+  "4d398088215e10c2",
+  "bae63994e320aa18",
+  "a5c722a6efc68fee",
+  "b1a8fb948e53a142",
+  "d418b67d68165370",
+  "81659f72e137be94",
+  "7151ef344483b624",
+  "8d79ddb0f4dea379",
+  "4c26e00fe3e9134b",
+  "044b5649c1ad65d2",
+  "3c9f94689fb3641c",
+  "61c656cedb9e25d3",
+  "a2dd07ab94460bcc",
+  "511b35ddbf17bc26",
+  "86865a52d6ad33c6",
+  "355bea630dba65a6",
+  "bd7c7e860773c0e7",
+  "4b1a1f66b81981be",
+  "acc4fde4a389e7ad",
+  "1eb15c02599f9e98"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 483,
+  "checked": 483,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.sih.org/our-homes/supported-temporary-accommodation/bethany-house/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/homelessness/help-if-youre-homeless-or-rough-sleeping/find-somewhere-stay-tonight"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/climate-change/effects-of-climate-change",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/pollution-noise-and-environmental-problems/greener-hackney"
+    ]
+   },
+   {
+    "url": "http://www.london-fire.gov.uk/know-the-plan.asp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/stay-safe-your-home/fire-safety/general-fire-safety-advice"
+    ]
+   },
+   {
+    "url": "https://www.london-fire.gov.uk/safety/the-home/book-a-home-fire-safety-visit/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/stay-safe-your-home/fire-safety/general-fire-safety-advice"
+    ]
+   },
+   {
+    "url": "https://www.thepavement.org.uk/services?service=26&city=1",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/homelessness/help-if-youre-homeless-or-rough-sleeping/find-somewhere-stay-tonight"
+    ]
+   },
+   {
+    "url": "http://www.ons.gov.uk/ons/rel/ashe/annual-survey-of-hours-and-earnings/2012-provisional-results/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-and-elections/equality-and-diversity/hackneys-demographics/age-and-sex-discrimination"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 11,
+  "axe": 48,
+  "alfa": 22,
+  "resources": 48,
+  "images": 48,
+  "standards": 27,
+  "link-check": 48,
+  "plain-language": 21,
+  "third-party": 12,
+  "lighthouse": 4,
+  "security": 7,
+  "tech": 6,
+  "public-interest": 3,
+  "deprecated-html": 13,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T23:04:26.708Z"
+}
