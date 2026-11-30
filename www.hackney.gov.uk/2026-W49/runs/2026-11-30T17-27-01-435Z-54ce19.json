@@ -1,0 +1,200 @@
+{
+ "runId": "2026-11-30T17-27-01-435Z-54ce19",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T17:27:01.772Z",
+ "scanned": [
+  "715d02a8a16a9a79",
+  "30ec777c0de2a8fd",
+  "f95ca137abfeb2cf",
+  "00ce3875ea4b73d2",
+  "23087d8b6efeec80",
+  "2ac30551697d1093",
+  "f93f39194c1896c2",
+  "a8a5652b1a6d4da0",
+  "7bb95b9bad257e1d",
+  "b1141f204ac8d45d",
+  "3112c4161d22645a",
+  "c2ae4f6eb06fcf4f",
+  "059735ae773aa806",
+  "d0e4aa8a8a35899b",
+  "b75994309c6a54ca",
+  "4da847770afcf2b9",
+  "1dde517d52aa69c2",
+  "fd53d20760b9a505",
+  "453acd938ab1a329",
+  "ae4a4cf1f262f3e2",
+  "6b2c08c885a74b23",
+  "9f4fe69ad866bf6d",
+  "1feae16e5d2287fa",
+  "90467c7f9217a996",
+  "bc8aa70cf0b822b2",
+  "0215c8d29a8c15e2",
+  "0fbc40ef314ae58a",
+  "c1c81451362863a0",
+  "8142a5ce0de3ae84",
+  "356ee5b2a37c0551",
+  "93e956e263e1f0c9",
+  "436ec31db808c299",
+  "e49e239487629b61",
+  "4c0f6194eef7267d",
+  "19d7f5a52bafdf15",
+  "a0d26fa5ced632b4",
+  "83a412721e619b98",
+  "085aab9b08039f55",
+  "efdcfe5e134e9243",
+  "61ec3f5d464ffe9c",
+  "c5519b9f13fb1f17",
+  "798978a367cca058",
+  "a1bf96e2f4bfb165",
+  "a9891570743c3686",
+  "d257a8c68d8ee673",
+  "0ce4bade78967e14",
+  "7cb22c69d7312487",
+  "184ee8c3d37797ef",
+  "98824e04c1331847",
+  "b60166fabde8b570"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 563,
+  "checked": 500,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "http://www.richardhouse.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/support-children-and-families"
+    ]
+   },
+   {
+    "url": "https://developmentandhousing.hackney.gov.uk/planning/index.html",
+    "status": 406,
+    "reason": "HTTP 406",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/make-planning-application/after-submitting-planning-application"
+    ]
+   },
+   {
+    "url": "https://www.hackneybusinessnetwork.co.uk/shop-local",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/business-support-and-advice"
+    ]
+   },
+   {
+    "url": "https://www.lovehackney.uk/love-hackney-awards-2025",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/business-support-and-advice"
+    ]
+   },
+   {
+    "url": "http://www.workingtogetheronline.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/if-youre-worried-about-child-or-young-person/local-authority-designated-officer-lado"
+    ]
+   },
+   {
+    "url": "https://drive.google.com/open?id=1ZXOH5Eh7569fZZY0B7b17eVBxDZfGGu4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/bridport-house"
+    ]
+   },
+   {
+    "url": "https://developmentandhousing.hackney.gov.uk/building_control/building_applications/index.html",
+    "status": 406,
+    "reason": "HTTP 406",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/building-control/building-control-application-types"
+    ]
+   },
+   {
+    "url": "https://www.nlwp.net/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/planning-policies"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 26,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "plain-language": 22,
+  "deprecated-html": 3,
+  "standards": 31,
+  "sustainability": 4,
+  "performance-resources": 7,
+  "third-party": 12,
+  "security": 6,
+  "lighthouse": 1,
+  "tech": 4,
+  "public-interest": 6
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T17:34:11.543Z"
+}
