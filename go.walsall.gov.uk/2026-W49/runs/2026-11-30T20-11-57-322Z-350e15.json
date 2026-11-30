@@ -1,0 +1,144 @@
+{
+ "runId": "2026-11-30T20-11-57-322Z-350e15",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T20:12:01.499Z",
+ "scanned": [
+  "4fa75e217cf5dc4f",
+  "3a2acc165a3a9b40",
+  "54ff0a82ca1143df",
+  "f6448ac514c8d8fa",
+  "1731b2d0316a66a1",
+  "535c42d31d5dd6f3",
+  "8cf9571164bd16ea",
+  "bbdf8d6e1905205f",
+  "d27fb3e5e152cac9",
+  "e8fd73fa31466d9e",
+  "120a79f2a54a3823",
+  "f3d575bbab807207",
+  "9b30a340af3d45fc",
+  "cacfee59229782b6",
+  "bb9270b3b81c7e19",
+  "057e234159ca3aa6",
+  "0fc5dcbc547c71a6",
+  "b9d59dbdcb02417b",
+  "dd3378844649f96e",
+  "43dc205ae6bfab4d",
+  "ae71cba1b53e9f5a",
+  "ada8380b491f9bc6",
+  "70736c96d2429cb3",
+  "355897c49587dae6",
+  "3aa41073cd136131",
+  "1a1be8f3ac3d4276",
+  "1cf5b25e85186ce1",
+  "27d534fc318cb344",
+  "c8dd3dd8057ce56d",
+  "4230f1547e231eb4",
+  "dfd701b50c55df3b",
+  "21c883567209d420",
+  "0921ecc501ee9cfe",
+  "73cb633f406a514b",
+  "cf1d5f7f48b7ded6",
+  "632bf02fc70f3d02",
+  "cf7493506e6d8343",
+  "e8085c32729debe2",
+  "6694071310045ef5",
+  "6717b4c94686065f",
+  "d35e3aabb1fbce64",
+  "d3e3d4bd23339e39",
+  "b39ab85e73e94f48",
+  "45dbdc37475d1fb2",
+  "37ed7a99bed5f79e",
+  "9087ddc391cbd996",
+  "a4bfd2185e7f5e6f",
+  "13668320e38e09eb",
+  "166dd65283a49876",
+  "e8ff72e19319964a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 1064,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://finds.org.uk/counties/westmidlands/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/listed-buildings-conservation-and-environment/archaeology-and"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 24,
+  "plain-language": 24,
+  "resources": 50,
+  "images": 50,
+  "third-party": 17,
+  "link-check": 50,
+  "performance-resources": 10,
+  "standards": 25,
+  "deprecated-html": 2,
+  "security": 3,
+  "sustainability": 3,
+  "lighthouse": 5,
+  "tech": 6,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T20:26:52.947Z"
+}
