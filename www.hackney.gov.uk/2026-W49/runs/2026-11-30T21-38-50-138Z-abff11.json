@@ -1,0 +1,256 @@
+{
+ "runId": "2026-11-30T21-38-50-138Z-abff11",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-11-30T21:38:50.904Z",
+ "scanned": [
+  "8f41332e14b7c8e3",
+  "311c24310958f1fe",
+  "e18c07a62e47a4e2",
+  "d87ddf7d01f8fa8f",
+  "e6c880be63fd364e",
+  "fa0cda8c11d48e9b",
+  "a4db158501d19838",
+  "c0b2b245c90d7186",
+  "d0fb3ed0961508f7",
+  "199ce9948dfac47f",
+  "2385c6c327376d9b",
+  "fde77f13f3c011b1",
+  "174cb368a9ebe21b",
+  "68fe1a0b806251ac",
+  "7190917f88bf2a18",
+  "b93b340609d61fc8",
+  "feea4dea342a9862",
+  "97a4d3429ee24584",
+  "816f7856d32b770d",
+  "3c880a788899bd9a",
+  "b49a0a6f35d66709",
+  "b7583fc6aaaf6e8a",
+  "14f7f1b120707aac",
+  "fd8e7debddb09a44",
+  "244138f0a5079e05",
+  "6e6999d31464328b",
+  "e019d0a20011d126",
+  "f4c8c28a605f3dcd",
+  "3b5cdead0910806f",
+  "8ba4d58d40676960",
+  "3673468df708906c",
+  "43487b227afa3524",
+  "cb11d78265dbfe64",
+  "2c48b65c64359864",
+  "9510d3f83c5495e2",
+  "015617faf1168009",
+  "a1f88555a9832d28",
+  "f0acf6dda243b813",
+  "196028d25f7b3bca",
+  "1327f440b6bd9c09",
+  "38bda29aa4e0ea4f",
+  "495e52d6a7be9203",
+  "5274774e35d0d9d2",
+  "ea8c9244e920e110",
+  "5767c4a770e30f97",
+  "3df16a69d7530dc8",
+  "ff19ce2e2638d463",
+  "150be082788d5ac4",
+  "cb62cee5cf45b1e8",
+  "ac289ef40beb80f6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 538,
+  "checked": 500,
+  "brokenCount": 15,
+  "broken": [
+   {
+    "url": "https://webforms.hackney.gov.uk/ufs/ufsmain?formid=GEN_SERVICE_REQUEST2&SUBCATEGORY=Planning%20decision%20notices",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/make-planning-application/submit-planning-application/planning-decision-notices"
+    ]
+   },
+   {
+    "url": "https://developmentandhousing.hackney.gov.uk/planning/index.html?fa=search",
+    "status": 406,
+    "reason": "HTTP 406",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/make-planning-application/submit-planning-application/planning-decision-notices"
+    ]
+   },
+   {
+    "url": "http://www.metoffice.gov.uk/weather/uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/help-home/keeping-warm-winter"
+    ]
+   },
+   {
+    "url": "http://www.nhs.uk/Livewell/Winterhealth/Pages/Winterhealthhome.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/help-home/keeping-warm-winter"
+    ]
+   },
+   {
+    "url": "http://www.metoffice.gov.uk/public/weather/cold-weather-alert/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/help-home/keeping-warm-winter"
+    ]
+   },
+   {
+    "url": "http://www.lgo.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/childrens-social-care-complaints"
+    ]
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/building-safety-advice-for-building-owners-including-fire-doors",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/homeowners/how-request-external-wall-system-ews-form"
+    ]
+   },
+   {
+    "url": "https://thelondoncleanairinitiative.org/leca2024/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/get-involved-your-community/eco-schools-programme"
+    ]
+   },
+   {
+    "url": "https://www.hackneycircle.co.uk/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/culture/culture-activities-events-and-funding-opportunities-hackney"
+    ]
+   },
+   {
+    "url": "https://www.lovehackney.uk/culturalhackney",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/culture/culture-activities-events-and-funding-opportunities-hackney"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/flood-warnings-and-planning"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/flood-warnings-and-planning"
+    ]
+   },
+   {
+    "url": "https://nationalfloodforum.org.uk/about-flooding/preparing/emergency-flood-kit/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/flood-warnings-and-planning"
+    ]
+   },
+   {
+    "url": "https://nationalfloodforum.org.uk/about-flooding/reducing-your-risk/protecting-your-property/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/flood-warnings-and-planning"
+    ]
+   },
+   {
+    "url": "https://nationalfloodforum.org.uk/about-flooding/reducing-your-risk/property-protection-advisor/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/flood-warnings-and-planning"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "standards": 28,
+  "link-check": 48,
+  "security": 6,
+  "third-party": 9,
+  "alfa": 20,
+  "plain-language": 20,
+  "performance-resources": 17,
+  "tech": 13,
+  "deprecated-html": 4,
+  "lighthouse": 6,
+  "sustainability": 4,
+  "public-interest": 8
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-11-30T21:47:23.304Z"
+}
