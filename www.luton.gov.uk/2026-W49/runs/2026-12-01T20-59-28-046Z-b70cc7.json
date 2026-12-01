@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-01T20-59-28-046Z-b70cc7",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T20:59:31.790Z",
+ "scanned": [
+  "aa42b266bfe8e83b",
+  "73d7042e7216cd20",
+  "ed8c28f64938dc20",
+  "8546ebb53c976400",
+  "54e0c56f3708cd05",
+  "f2817cfbd44a0262",
+  "669551108d97b77b",
+  "5df3421e298f8aae",
+  "1d1e2bb84601645b",
+  "48daac612b27781e",
+  "cd08a56fb499d147",
+  "9842ed672ebcd1a3",
+  "bf1d503e8551d3b7",
+  "889cca596f98d251",
+  "6391e08d82217a6d",
+  "9672f0deb2dda4ca",
+  "abc2a4baa8ee6472",
+  "8e1337e6a9740dd0",
+  "9af17432fc725b6f",
+  "7c91f406dca6edec",
+  "a141c38073a5c4c5",
+  "beb6a04007dc63c5",
+  "64e69e3a61bc7acc",
+  "ec7f14d2ac7c66d2",
+  "ff7cdd038fae30f9",
+  "5649caf3fbc5f26c",
+  "15eda727515b5806",
+  "c3cb5be94484a8d5",
+  "9c2eaf12307844c5",
+  "6707d9dd1c9faf5c",
+  "5e63546ee8a14ca3",
+  "68e06bff9ad4335f",
+  "4a2d2ca66ab1ad93",
+  "47f5807688ed369d",
+  "c78315fab04168c8",
+  "b6d15a8225742d83",
+  "33a498a460f70302",
+  "06750b3afc08391e",
+  "248440cca6f1abe4",
+  "37208f08ed7cafcb",
+  "d610ff50d41f8573",
+  "72743660b4204aec",
+  "4ebf0f8fdd3d1271",
+  "02e7cb717f2888aa",
+  "136be46dd5342fd7",
+  "86a45f9741bc8385",
+  "d9c4df551660a24f",
+  "fe0bc2e7a662b22c",
+  "2c6b837bfaa618d5",
+  "14f3fe96f376f6d8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 398,
+  "checked": 398,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.browserstack.com/guide/how-to-change-language-on-phone",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.luton.gov.uk/translation-disclaimer"
+    ]
+   },
+   {
+    "url": "https://www.drivetech.co.uk/police-referred-courses/course/speed-awareness/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.luton.gov.uk/parking-streets-transport/road-safety/safer-speed-speed-cameras"
+    ]
+   },
+   {
+    "url": "https://www.djsbuildingsolutions.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/building-control/local-authority-building-control-partnership-scheme/housebuilder-small"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 29,
+  "resources": 50,
+  "images": 50,
+  "third-party": 15,
+  "link-check": 50,
+  "sustainability": 5,
+  "performance-resources": 13,
+  "alfa": 25,
+  "standards": 27,
+  "lighthouse": 8,
+  "security": 6,
+  "deprecated-html": 5,
+  "tech": 7,
+  "public-interest": 6
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T21:05:53.561Z"
+}
