@@ -1,0 +1,247 @@
+{
+ "runId": "2026-12-01T21-00-24-591Z-450dca",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T21:00:27.154Z",
+ "scanned": [
+  "8c4516d2dc9d8f61",
+  "47bf331cfd33f46d",
+  "7c10e8ba2d0f9a38",
+  "5d2f30b208d02c29",
+  "2cddb799a45f6951",
+  "e9ad67d5b8af6c41",
+  "3a88aa20ff69f448",
+  "c8df900efef5da80",
+  "c6b39dd57f16e7a3",
+  "c3667da12dfd7240",
+  "bd54dc901a374714",
+  "7051adf4927fab63",
+  "dad06f9ebaa4c471",
+  "81bd5e80df1d042e",
+  "75a37aa806deceed",
+  "8dbf5d0727b0aa5e",
+  "f5188b443789a03b",
+  "650becc91c7a8754",
+  "938ff717681f659e",
+  "4c4c2a3feb915da4",
+  "3c0b21744fa8a52b",
+  "4646d0496f62f3ab",
+  "874a8931f99a1663",
+  "95d1b662cc1ac262",
+  "3421a54fa0f364a4",
+  "747824d609d2a83e",
+  "76b588c59f2d41c1",
+  "6bfb45e009949c7c",
+  "b894c2ca35fb6958",
+  "7f5984aae4143017",
+  "3a20d991f3286f04",
+  "e480fcaa0edada59",
+  "35d10ed2c172833c",
+  "2d0177946b47b34d",
+  "4834abf24a577c8d",
+  "b71f3b3be9220a59",
+  "b51477e83994c087",
+  "cec7b87c1c78701e",
+  "e3bf414a1a7cc4d0",
+  "e2b0809c09be8366",
+  "2fdd50a22f4d5eb8",
+  "67ac86580d141c24",
+  "a23d6fbce489db19",
+  "9786ce3078518314",
+  "807d4587f0111fc8",
+  "8731fa93652346b9",
+  "5b5135422378a3ae",
+  "bc0ebdfc6e6cfb45",
+  "0c3802314a455be2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 471,
+  "checked": 471,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "https://www.hta.co.uk/activities/planning-approval-for-clare-house/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/broadway-market-and-regents-court"
+    ]
+   },
+   {
+    "url": "https://trace.london/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/enforcement-and-removal-vehicles/what-do-if-your-vehicle-has-been-removed"
+    ]
+   },
+   {
+    "url": "https://procontract.due-north.com/ContractsRegister/Index?p=2241eb95-058a-e511-80f7-000c29c9ba21&v=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/procurement-tenders-and-contracts/working-council"
+    ]
+   },
+   {
+    "url": "http://www.healthwatchhackney.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/health-professionals/health-and-wellbeing-board"
+    ]
+   },
+   {
+    "url": "https://support.google.com/analytics/answer/6004245",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/more-us/privacy-statement"
+    ]
+   },
+   {
+    "url": "https://news.hackney.gov.uk/download/70203/wetlandsmap-2.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/parks-and-green-spaces/connecting-green-spaces"
+    ]
+   },
+   {
+    "url": "https://www.hta.co.uk/services/planning",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/de-beauvoir"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Account/Login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Basket/ViewBasket",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Account/Login?Area=",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://hackney.gov.uk/apps",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Footer/AccessibilityStatement",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Footer/SiteMap",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   },
+   {
+    "url": "https://www.civicaepay.co.uk/HackneyEstore/estore/default/Footer/CookiePage",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/payments"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 29,
+  "resources": 47,
+  "images": 47,
+  "link-check": 47,
+  "performance-resources": 10,
+  "alfa": 29,
+  "deprecated-html": 6,
+  "standards": 28,
+  "tech": 6,
+  "security": 3,
+  "third-party": 9,
+  "public-interest": 4,
+  "lighthouse": 4,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T21:08:01.863Z"
+}
