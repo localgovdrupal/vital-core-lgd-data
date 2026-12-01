@@ -1,0 +1,296 @@
+{
+ "runId": "2026-12-01T23-01-19-252Z-92d253",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T23:01:22.773Z",
+ "scanned": [
+  "47c3f9724e768cd6",
+  "f6ec5617dbfe4f2e",
+  "06316e3e9cb42f73",
+  "7df77a4854b9fe9b",
+  "e7de461245778747",
+  "f639e7906f4e43fb",
+  "2c04dc29f7556b69",
+  "33e2efeb41b32528",
+  "71cbf5e5e6ddf5da",
+  "3b057ecac66b350b",
+  "ce2f22db4ff9ca8a",
+  "f5a5454f11c22471",
+  "4258bf01a47b559d",
+  "e02f653c6804d33e",
+  "f65aba0c43315fba",
+  "0b26b7c25a2e7faf",
+  "a154a9e7c3c6c9f8",
+  "d08afcd4055b47dc",
+  "4a0ee3f17e96c984",
+  "65b2fda89a764d25",
+  "e0961f3fa20c064f",
+  "3c72610b38f55000",
+  "d7e4ebd356a9ff60",
+  "66c83c37b577ee87",
+  "1d8ee0753de14d9f",
+  "e56f53bc109e311c",
+  "972aa070d7179a5f",
+  "77d14c55aaf6c255",
+  "53141c8652a319f4",
+  "c610f0c9289f806f",
+  "6380411fe9ef943f",
+  "b2d2a7bbff4913df",
+  "a7e54e4bb5cbc275",
+  "1c430d05d23796c1",
+  "614118e27689fea3",
+  "14b849a3f3fbf15f",
+  "477ccb5199d3e61b",
+  "2dbc13252cef15ed",
+  "e6d473d81efe5db8",
+  "d41da598eaa7c68f",
+  "bcf6e9c8451a01de",
+  "3d89809549648259",
+  "e443dc93d80f3eaa",
+  "4e4efdd88514ab20",
+  "acc3d21fa519579c",
+  "1b1db3b89743525c",
+  "54e36a4beea57a60",
+  "29e7728ddb2b1588",
+  "5f886cd3302726aa"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 632,
+  "checked": 500,
+  "brokenCount": 20,
+  "broken": [
+   {
+    "url": "https://www.specialguardiansnorthlondon.co.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/fostering/hackney-kinship-care-local-offer"
+    ]
+   },
+   {
+    "url": "https://procontract.due-north.com/ContractsRegister/Index?p=2241eb95-058a-e511-80f7-000c29c9ba21&v=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-and-elections/data-protection-and-freedom-information/publication-scheme"
+    ]
+   },
+   {
+    "url": "https://www.chatworkshackney.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/fostering/hackney-kinship-care-local-offer"
+    ]
+   },
+   {
+    "url": "https://developmentandhousing.hackney.gov.uk/planning/index.html",
+    "status": 406,
+    "reason": "HTTP 406",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/view-and-comment-planning-applications"
+    ]
+   },
+   {
+    "url": "https://www.cgluk.com/",
+    "status": 0,
+    "reason": "DEPTH_ZERO_SELF_SIGNED_CERT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/clapton-park"
+    ]
+   },
+   {
+    "url": "https://www.hta.co.uk/services/planning",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/clapton-park",
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/parkside-estate"
+    ]
+   },
+   {
+    "url": "https://trace.london/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/enforcement-and-removal-vehicles/abandoned-vehicle-removal"
+    ]
+   },
+   {
+    "url": "https://archive.londoncouncils.gov.uk/our-key-themes/race-equality/london-local-government-tackling-racial-inequality-programme",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/anti-racism/our-commitment-anti-racism"
+    ]
+   },
+   {
+    "url": "https://www.london.gov.uk/what-we-do/communities/workforce-integration-network-win/inclusive-employers-toolkit",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/anti-racism/our-commitment-anti-racism"
+    ]
+   },
+   {
+    "url": "https://www.citybridgetrust.org.uk/wp-content/uploads/2017/07/Moving-on-Up-full-evaluation-report-.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/anti-racism/our-commitment-anti-racism"
+    ]
+   },
+   {
+    "url": "https://www.lovehackney.uk/black-history-season",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/anti-racism/our-commitment-anti-racism"
+    ]
+   },
+   {
+    "url": "https://www.hackneyyoungfutures.co.uk/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/anti-racism/our-commitment-anti-racism"
+    ]
+   },
+   {
+    "url": "https://www.grantrequest.co.uk/Login.aspx?ReturnUrl=%2faccountmanager.aspx%3fSA%3dAM%26sid%3d24&SA=AM&sid=24",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-partnerships/community-grants/what-grants-are-available"
+    ]
+   },
+   {
+    "url": "https://www.islington.gov.uk/benefits-and-support/cost-of-living-support/household-support-fund",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/applying-extra-financial-help-council/get-help-crisis-and-resilience-fund"
+    ]
+   },
+   {
+    "url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/cost-of-living/household-support-fund.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/applying-extra-financial-help-council/get-help-crisis-and-resilience-fund"
+    ]
+   },
+   {
+    "url": "https://www.autismtas.org.au/about-autism/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/support-disabled-people/autism"
+    ]
+   },
+   {
+    "url": "https://www.autismtas.org.au/wp-content/uploads/2022/03/Autism-and-Communication-Poster.pdf",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/support-disabled-people/autism"
+    ]
+   },
+   {
+    "url": "https://www.autismtas.org.au/about-autism/autism-strengths/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/support-disabled-people/autism"
+    ]
+   },
+   {
+    "url": "http://webarchive.nationalarchives.gov.uk/20130107105354/http://www.dh.gov.uk/en/Publicationsandstatistics/Publications/PublicationsPolicyAndGuidance/DH_094346",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/deprivation-liberties-safeguards"
+    ]
+   },
+   {
+    "url": "http://webarchive.nationalarchives.gov.uk/20130107105354/http://www.dh.gov.uk/en/Publicationsandstatistics/Publications/PublicationsPolicyAndGuidance/DH_095895",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/deprivation-liberties-safeguards"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 6,
+  "axe": 49,
+  "plain-language": 27,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "alfa": 26,
+  "standards": 21,
+  "third-party": 13,
+  "deprecated-html": 5,
+  "sustainability": 5,
+  "public-interest": 5,
+  "tech": 5,
+  "security": 2,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:08:27.044Z"
+}
