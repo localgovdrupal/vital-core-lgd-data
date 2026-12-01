@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-01T22-54-47-880Z-910c49",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-01T22:54:48.625Z",
+ "scanned": [
+  "3b332d4b12d4ba28",
+  "3648dbad6070f048",
+  "52ebe55e5b97d7f2",
+  "86f77c07e602d0fd",
+  "7a3debd1fb0cfb72",
+  "5932831ebf54e4a8",
+  "a6063445b8c22fa7",
+  "93fc1bb004e59d0f",
+  "753ede6832298846",
+  "282c6935a6d4cf24",
+  "66980c3787276626",
+  "e8230beca3500d68",
+  "6400e58d8c77c21e",
+  "057ee9b22631fd2c",
+  "ead9bfe2f19b122f",
+  "c5cb974b0ae7479a",
+  "54b1d8764e755a83",
+  "7e7fa6f08bc92008",
+  "e007260e4b561ac4",
+  "164de33e3e43c3c0",
+  "e442236e04b8bc96",
+  "6d4fb930e84ff83e",
+  "81c94395ef992bb8",
+  "ab5384ec3dbbd24e",
+  "85ef9a0de4ec6caa",
+  "a5c18d8f4358d655",
+  "4460f32595938bcf",
+  "65153211458c4049",
+  "b5f18d05fbbaf5b3",
+  "dab61c340febc7b6",
+  "81db9d51a22b1d9b",
+  "45c8f073b740c56c",
+  "7be2aa4a60470880",
+  "b8a36796c085f132",
+  "a2363641e5b32f95",
+  "5b5759f32f977201",
+  "9c4e643548bf86e6",
+  "174fb64a2c57729a",
+  "54e9457126082efc",
+  "0956497ea23d22a3",
+  "188df440bc6eba0a",
+  "baf05a151bf03dfa",
+  "9fee386d44a25d77",
+  "facc8ee7edc79149",
+  "ff051d5d69294f80",
+  "b20610fbf97af9f6",
+  "6000aec148f9b915",
+  "3d6e8b94475f4e6e",
+  "2116a1b95ab3474c",
+  "7a3d265af5dec5bd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 481,
+  "checked": 481,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "http://www.ladyziawernherschool.com/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/lady-zia-wernher-school"
+    ]
+   },
+   {
+    "url": "https://www.ladyziawernherschool.com/admissions",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/lady-zia-wernher-school"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Transport_and_streets/Lists/LutonDocuments/PDF/public-survey-and-stakeholder-engagement-report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2025/have-your-say-future-transport-luton"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Transport_and_streets/Lists/LutonDocuments/PDF/need-for-intervention-report.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2025/have-your-say-future-transport-luton"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/sites/default/files/2026-07/wardown-park-management-plan-2020-30.pdf",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/leisure-parks-culture/parks-recreation/parks-management-plans"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 26,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "alfa": 23,
+  "third-party": 14,
+  "standards": 23,
+  "public-interest": 7,
+  "sustainability": 4,
+  "lighthouse": 4,
+  "performance-resources": 7,
+  "security": 5,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-01T23:00:48.804Z"
+}
