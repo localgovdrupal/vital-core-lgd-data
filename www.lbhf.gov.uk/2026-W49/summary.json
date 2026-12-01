@@ -1,0 +1,295 @@
+{
+ "domain": "www.lbhf.gov.uk",
+ "week": "2026-W49",
+ "generatedAt": "2026-12-01T03:03:49.666Z",
+ "pagesScanned": 24,
+ "pagesAudited": 0,
+ "coverage": {
+  "sustainability": 2
+ },
+ "performanceResources": null,
+ "blocked": null,
+ "axe": {
+  "violationTotal": 0,
+  "pagesWithViolations": 0,
+  "pagesScanned": 0,
+  "medianViolations": null,
+  "context": null,
+  "element_evidence": null,
+  "rules": {}
+ },
+ "alfa": {
+  "failedTotal": 0,
+  "pagesWithFailures": 0,
+  "pagesScanned": 0,
+  "skippedPages": 0,
+  "skipped": [],
+  "medianFailures": null,
+  "element_evidence": null,
+  "rules": {}
+ },
+ "consensus": {
+  "uniqueIssues": 0,
+  "consensus": 0,
+  "axeOnly": 0,
+  "alfaOnly": 0,
+  "rawAxe": 0,
+  "rawAlfa": 0,
+  "byKey": {}
+ },
+ "regions": null,
+ "widgetGroups": null,
+ "sustainability": {
+  "pages": 2,
+  "medianBytes": 1659964,
+  "meanBytes": 1659964,
+  "medianRequests": 23,
+  "totalCo2g": 0.49,
+  "meanCo2g": 0.246,
+  "totalEnergyWh": 1,
+  "meanEnergyWh": 0.498
+ },
+ "deprecatedHtml": null,
+ "resources": null,
+ "standards": null,
+ "resilience": null,
+ "security": null,
+ "publicInterest": null,
+ "plainLanguage": null,
+ "lighthouse": null,
+ "linkCheck": null,
+ "errorPages": [
+  {
+   "url": "https://www.lbhf.gov.uk/web-advertising",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/children-and-young-people",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/recycling-and-rubbish",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/book-it",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/contact-us",
+   "status": 405
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/transport-and-roads",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/news",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/business",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/benefits",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/council-tax",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/councillors-and-democracy",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/culture-and-events",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/libraries",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/parking",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/councillors-and-democracy/data-and-information/freedom-information",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/check-it",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/building-control",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/housing",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/translate-website",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/births-deaths-and-marriages",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/planning",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/secure-online-payments",
+   "status": 404
+  },
+  {
+   "url": "https://www.lbhf.gov.uk/sports-and-parks",
+   "status": 404
+  }
+ ],
+ "tech": null,
+ "images": null,
+ "techFindings": null,
+ "thirdParty": null,
+ "componentClusters": {
+  "design_system": "none",
+  "design_system_label": "none",
+  "design_system_theme": null,
+  "template_page_threshold": 10,
+  "total_clusters": 0,
+  "clusters": [],
+  "top_actions": [],
+  "design_component_usage": [],
+  "page_component_usage": [],
+  "drift_page_count": 0,
+  "drift_pages": [],
+  "drift_clusters": []
+ },
+ "sharedComponents": null,
+ "componentGroups": null,
+ "pageFamilies": null,
+ "pagesAttempted": 24,
+ "pagesSucceeded": 0,
+ "access": {
+  "level": "blocked",
+  "audited": 0,
+  "attempted": 24,
+  "firewall": {
+   "pages": 1,
+   "challenges": 1,
+   "refusals": 0,
+   "statuses": {
+    "405": 1
+   },
+   "by": [
+    "AWS WAF captcha (x-amzn-waf-action)",
+    "Amazon CloudFront"
+   ]
+  },
+  "robots": {
+   "rootBlocked": false,
+   "skipped": 0
+  },
+  "connection": null,
+  "errorStatuses": {
+   "404": 23
+  },
+  "cooldown": {
+   "next_probe_week": "2027-W04",
+   "reason": "24 of 24 attempts blocked (100%)"
+  }
+ },
+ "performanceCohort": {
+  "stable_pages": 1,
+  "stable_urls": [
+   "https://www.lbhf.gov.uk/"
+  ],
+  "rotating_pages": 23,
+  "pages_scanned": 24,
+  "reasons": {
+   "homepage": 1
+  },
+  "note": "Stable pages are prioritised for matched-page trends; rotating pages are this week’s hash sample."
+ },
+ "performanceInvestigations": {
+  "schema_version": "performance-investigation/1",
+  "generated_from": "stored weekly summary; no live browser",
+  "rank_basis": "category evidence class, then sampled-page reach, then evidence-estimated savings; ties by stable ID",
+  "candidates": [],
+  "limitations": [
+   "Resource presence is correlation, not proof of a performance defect or ownership.",
+   "Page counts use sampled pages with Resource Timing evidence, not the whole site.",
+   "No energy measurement or causal attribution is included."
+  ]
+ },
+ "evidenceCoverage": {
+  "basis": "findings",
+  "findings_total": 0,
+  "occurrences_stored": 0,
+  "element_evidence": {
+   "captured": 0,
+   "not_captured": 0,
+   "not_applicable": 0,
+   "unsupported_dom_boundary": 0,
+   "no_stored_examples": 0
+  },
+  "usable_locator": {
+   "captured": 0,
+   "unavailable": 0
+  },
+  "semantic_region": {
+   "captured": 0,
+   "no_containing_landmark": 0,
+   "unavailable": 0
+  },
+  "widget": {
+   "captured": 0,
+   "no_widget": 0,
+   "unavailable": 0
+  },
+  "component": {
+   "attributed": 0,
+   "unattributed": 0
+  },
+  "screenshot": {
+   "available": 0,
+   "unavailable": 0
+  },
+  "reproduction": {
+   "eligible": 0,
+   "unavailable": 0
+  },
+  "findings_with_detailed_evidence": 0,
+  "findings_without_detailed_evidence": 0,
+  "by_engine": {
+   "axe-core": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   },
+   "alfa": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   },
+   "deprecated-html": {
+    "findings": 0,
+    "element_captured": 0,
+    "locator_captured": 0,
+    "reproduction_eligible": 0
+   }
+  },
+  "notes": "Finding-level sample coverage. Counts are not element-occurrence totals; screenshots and page detail follow retention."
+ }
+}
