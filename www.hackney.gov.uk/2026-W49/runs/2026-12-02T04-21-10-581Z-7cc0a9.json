@@ -1,0 +1,167 @@
+{
+ "runId": "2026-12-02T04-21-10-581Z-7cc0a9",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T04:21:11.075Z",
+ "scanned": [
+  "33832b4a7c141d4e",
+  "bf23519ae11e18be",
+  "b8904f424fbe7942",
+  "cd42815229241675",
+  "d6ab5d179731ec0a",
+  "051565b97ba4b417",
+  "6c46d6c9a8f14fa6",
+  "b9a1884d603de517",
+  "c3714157fe90c55a",
+  "aa48e89467ccf8c1",
+  "3f7a6c577e154060",
+  "3383959bfefc406e",
+  "06bf243e6ce95cb3",
+  "49b641c52c93cbda",
+  "9ac93ade84351407",
+  "8fb0814f83d98175",
+  "d6faaa6a89da73cb",
+  "6430ca272c23118b",
+  "68715e7b658a9310",
+  "bfcfe155ab8fe643",
+  "0aea0b00496b9f6a",
+  "e41ab6eada27d1a1",
+  "01cdaa7dae179a2f",
+  "db6240e5cea1c42f",
+  "c430255ef37f8496",
+  "b75fc7df090f07e5",
+  "e8477ede7ffe4094",
+  "b353c22be81e1e82",
+  "983956bdc5348a56",
+  "ba75410fd8b0ecc7",
+  "0da9addf1f1b8592",
+  "f90e61188b6510c6",
+  "eac4dd257958d660",
+  "24abdd5f97659ec4",
+  "554f19775c2bb659",
+  "d900671831c0a315",
+  "7b5efa9a2164127b",
+  "582f8b2f68e6ac4f",
+  "f9440894e15de444",
+  "31cdd6b95780fa7f",
+  "8034c4d86eeb6431",
+  "47343bcf47812893",
+  "d57930e51e6b2a5b",
+  "2f272d73e4ae2efc",
+  "eb4a97774f0794bc",
+  "607f67fe68f35f42",
+  "d1ed002d11cf6e50",
+  "994477048ab95298",
+  "2a9314fda4014b5c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 481,
+  "checked": 481,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.homerton.nhs.uk/u26",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/sexual-health"
+    ]
+   },
+   {
+    "url": "http://bodyandsoulcharity.org/get-support/becoming-a-member/self-referral-form/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/sexual-health"
+    ]
+   },
+   {
+    "url": "http://bodyandsoulcharity.org/get-support/becoming-a-member/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/sexual-health"
+    ]
+   },
+   {
+    "url": "http://www.stmaryssecretgarden.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/biodiversity-and-nature-conservation"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 22,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "sustainability": 7,
+  "alfa": 23,
+  "deprecated-html": 5,
+  "performance-resources": 12,
+  "standards": 26,
+  "lighthouse": 6,
+  "tech": 4,
+  "third-party": 10,
+  "public-interest": 4,
+  "security": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T04:29:01.139Z"
+}
