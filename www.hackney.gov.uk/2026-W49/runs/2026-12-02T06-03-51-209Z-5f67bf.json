@@ -1,0 +1,171 @@
+{
+ "runId": "2026-12-02T06-03-51-209Z-5f67bf",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-02T06:03:53.446Z",
+ "scanned": [
+  "d0ddab9af2cdd6a1",
+  "901ef5efdd54241b",
+  "f72ab7c0e2d6f368",
+  "b31b572cc7a6fde2",
+  "ce1c04a1699961dd",
+  "0b2e24650c76feb3",
+  "fe517d3c41ca7137",
+  "df2b0719034c9748",
+  "943c26a0fd5026fb",
+  "3eeff22bef250eb7",
+  "0b0ea65219251eae",
+  "e086e17a960015d2",
+  "2dd2222e253ddb61",
+  "174a741dce1858fe",
+  "a8bfeacfa2e25c95",
+  "2107da7f3e8c3567",
+  "85e0131a8ba4777a",
+  "d5f78a9280fb0416",
+  "bd117f05d3faa462",
+  "871162be8c62e530",
+  "c306e24307e36bf7",
+  "bed046ea2f3ab93f",
+  "4ff67d06036e1f44",
+  "59babf10278d7dbd",
+  "59e5ba0969610649",
+  "0304fe3e099a7159",
+  "3becedc3febc6011",
+  "f5ffbced7f451cb3",
+  "0c2032ff5fb4c53b",
+  "6a814241a7652e61",
+  "5c3be841e972db61",
+  "31bc9eb78a9f6a82",
+  "e39b354045a81808",
+  "8c0e6b72e59b7faa",
+  "8195bd9b9f2fea34",
+  "0d90f869dce6de65",
+  "5def3ebd892924e9",
+  "990f9e31f78ed11a",
+  "0b9057e674c55895",
+  "cf03f1ad31bf7419",
+  "4b41d90bf0f643c6",
+  "8fc337f25c8cc158",
+  "eb5489d69ed628a6",
+  "f7532123e3dc5fa7",
+  "a72aa991cf886967"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 657,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.hackney.gov.uk/node/403",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/homelessness/support-avoid-homelessness/advice-if-youre-worried-youre-about-become-homeless"
+    ]
+   },
+   {
+    "url": "https://www.teensagainstabuse.org/index.php?q=controlWheel",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230329102040mp_/http://claudiajones.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230329102040mp_/https://www.hackneyicare.org.uk/kb5/hackney/asch/service.page?id=xKLqkZIEk2o",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   },
+   {
+    "url": "https://onedigital.hackney.gov.uk/publicaccesslive/selfservice/citizenportal/registration.htm?_flowId=citizenportal%2Fregistration&_flowExecutionKey=e1s1",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/benefits/view-your-housing-benefit-and-council-tax-reduction-account"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 44,
+  "plain-language": 30,
+  "resources": 44,
+  "images": 44,
+  "link-check": 44,
+  "alfa": 21,
+  "deprecated-html": 4,
+  "security": 4,
+  "performance-resources": 13,
+  "third-party": 12,
+  "sustainability": 8,
+  "standards": 21,
+  "lighthouse": 6,
+  "tech": 2,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 44,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 8,
+  "error": 0
+ },
+ "finishedAt": "2026-12-02T06:11:57.366Z"
+}
