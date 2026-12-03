@@ -1,0 +1,431 @@
+{
+ "runId": "2026-12-03T12-05-44-458Z-bf4096",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T12:05:45.162Z",
+ "scanned": [
+  "da8aea1df95cd1e7",
+  "dbb2d7a8e993ae41",
+  "51cf06f62bf305ba",
+  "8d9429876e1bfb0b",
+  "b58f7e991871c9c8",
+  "52e6bc3ec497a283",
+  "700777f2f983d170",
+  "a57a785b8203af41",
+  "544949937e6d7bec",
+  "27bcc7177130964e",
+  "55c909bc31ca2e52",
+  "032d8ca8aa168636",
+  "469e26c6bd02ecc8",
+  "1813eb8d1b53ddff",
+  "7a97e3be4ae7eb9b",
+  "7473cad16edfe325",
+  "defd0e4bd726a5b2",
+  "58b15c664600a4d7",
+  "70997b995be62b82",
+  "45e6ddaa554bd752",
+  "a014f06e6af1ee0a",
+  "12d0404adbc3132d",
+  "3a80fd065129da12",
+  "989c9f67234c1bf1",
+  "9340e5eb69c6d299",
+  "501586b9fbc29e8c",
+  "f193dd912d146dc9",
+  "c7ea6057b9282da4",
+  "98ff2bec3980fa9f",
+  "4b50d6950110297d",
+  "134b4b36949e6924",
+  "1c52bd239dcf797c",
+  "d90792a692b39a64",
+  "3441462b05565e08",
+  "1fb818447cfad638",
+  "146fe9450c3ddeab",
+  "8007bfa34c4438da",
+  "45a682957c99e3f5",
+  "1b90c0e3b2c23b88",
+  "ef57a2fda3eab730",
+  "756123cefb42a27f",
+  "3d24bdea63383855",
+  "3660c208951a177d",
+  "3f33fdcd27888ff0",
+  "f3181dea53d43fce",
+  "1f5cfe66b3d46abb",
+  "edc1a10501dcd910",
+  "1685a9d372d4cc36",
+  "63bfb3534771972a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 464,
+  "checked": 464,
+  "brokenCount": 25,
+  "broken": [
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A44",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A39",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A41",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A43",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A40",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A45",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A292",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A36",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A291",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A1",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A5",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A3",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A38",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A47",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A2",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?f%5B0%5D=localgov_directories_facets%3A4",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=3",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=1",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=4",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=8",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=6",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=2",
+     "https://www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies?page=0"
+    ]
+   },
+   {
+    "url": "https://www.hillboroughinfants.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/hillborough-infant-nursery-school"
+    ]
+   },
+   {
+    "url": "https://www.hillboroughinfants.co.uk/page/?title=Admissions&pid=158",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/hillborough-infant-nursery-school"
+    ]
+   },
+   {
+    "url": "https://www.stopsleyprimary.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/stopsley-community-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.stopsleyprimary.co.uk/page/?title=Admissions&pid=11",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/stopsley-community-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Page/Show/Council_government_and_democracy/2040/Pages/default.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/children-young-people-families/adoption-fostering/fostering/private-fostering"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Page/Show/Health_and_social_care/safeguarding/safeguarding_children/Pages/default.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/children-young-people-families/adoption-fostering/fostering/private-fostering"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/node/849",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/housing/council-tenants/council-housing-maintenance-safety/making-additions-or-alterations-your-council-home/claim-compensation-improvements"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2024/296/schedule/1/made",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.luton.gov.uk/business-licences-permits/licences-permits/animal-health-welfare-licences/apply-licence-keep-primate"
+    ]
+   },
+   {
+    "url": "https://microdogid.org/DogIdentificationEnquiryUK/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/community-environment/your-environment/dog-warden-services/news-education-workshops"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 29,
+  "resources": 48,
+  "images": 48,
+  "standards": 22,
+  "tech": 6,
+  "link-check": 48,
+  "alfa": 24,
+  "performance-resources": 10,
+  "security": 6,
+  "lighthouse": 10,
+  "sustainability": 6,
+  "deprecated-html": 4,
+  "public-interest": 5,
+  "third-party": 10
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T12:13:01.635Z"
+}
