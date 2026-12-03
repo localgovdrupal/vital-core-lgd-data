@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-03T12-05-27-693Z-33969d",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T12:05:28.037Z",
+ "scanned": [
+  "dc9948a66aac2a1d",
+  "b11d752053f4c3f3",
+  "55ae6ebc6dabc645",
+  "fede9c75fbd7aaaa",
+  "5e3d9efdbbd4bdbc",
+  "c8e269a25df439dd",
+  "9ba8e718f14b6328",
+  "676e7a8402a97270",
+  "9de56b19f4cb70dc",
+  "67c4ab961b96c03b",
+  "6ad28d8547ab5d8d",
+  "58ade3a243336144",
+  "7d3f77a4c2f72b2d",
+  "30035b8c5ed63365",
+  "953a443ad317252b",
+  "6df39ad67782df96",
+  "49f7ad500c7ab309",
+  "5cd8bf22aa0cc456",
+  "3e31894b62d2bd23",
+  "9810a99e37da51dd",
+  "bb973be33b6c44f1",
+  "8faf575905788d79",
+  "0d6f5014029cc55d",
+  "b679df7762f10e8d",
+  "01a524492e6bae49",
+  "01f0df857ce887dc",
+  "43be08c4670f7544",
+  "1acf52a3af840fcf",
+  "40a46d7bef098166",
+  "98b879e7da74b860",
+  "8a60cd7568b385e6",
+  "16c9693d8ad56fba",
+  "b80a9c9470411a83",
+  "20fad5080f86f497",
+  "887469897501956e",
+  "9f04c0e7dba9e126",
+  "c7a7853c4b6b7e5d",
+  "13a1e431dbe81447",
+  "38aba3b9690a58d5",
+  "5f88bb5a8b07427b",
+  "b566f6eea8c417c1",
+  "d86c49eccf55dc98",
+  "8f7707a67c8513b1",
+  "f0f46fd838079370",
+  "3b13b5705109a1cb",
+  "6488cc2c2d3b1ffa",
+  "82302b853e32bc46",
+  "30e9a02742e2e555",
+  "6af815c33b95b14d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 1149,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://suppliersupport.proactisservicedesk.com/s/?language=en_US",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/procurement-tenders-and-contracts/tenders-and-contracts"
+    ]
+   },
+   {
+    "url": "https://procontract.due-north.com/Opportunities/Index?p=2241eb95-058a-e511-80f7-000c29c9ba21&v=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/procurement-tenders-and-contracts/tenders-and-contracts"
+    ]
+   },
+   {
+    "url": "https://procontract.due-north.com/ContractsRegister/Index?p=2241eb95-058a-e511-80f7-000c29c9ba21&v=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/procurement-tenders-and-contracts/tenders-and-contracts"
+    ]
+   },
+   {
+    "url": "https://www.schoolvaccination.uk/catch-up-clinics/hackney",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/childhood-vaccinations"
+    ]
+   },
+   {
+    "url": "https://drive.google.com/file/d/1z5M-cQms9a7qsxqmdIJY1jl1jtM3hAsR/view?usp=sharing",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-and-elections/finances-and-transparency/transparency/legally-enforceable-agreements-purchase-orders-over-ps5000"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 31,
+  "plain-language": 23,
+  "resources": 49,
+  "images": 49,
+  "third-party": 13,
+  "link-check": 49,
+  "standards": 19,
+  "public-interest": 7,
+  "tech": 10,
+  "performance-resources": 13,
+  "security": 5,
+  "lighthouse": 7,
+  "sustainability": 4,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T12:13:35.941Z"
+}
