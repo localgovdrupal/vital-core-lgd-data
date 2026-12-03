@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-03T02-03-51-930Z-41fd58",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T02:03:54.419Z",
+ "scanned": [
+  "a38f7b22bab7b7e7",
+  "aebd79f5eb73d13b",
+  "b3e2021e9fb05439",
+  "fadf7d6c6ee2c130",
+  "b803c45404281814",
+  "42dd5aadcec51e4c",
+  "8f766c7e086fb0a8",
+  "94d12e1f90a214b6",
+  "8cc6cd5a3ad6cddd",
+  "9fc084176c628f4c",
+  "a7f1d8f249b6526f",
+  "fa9449d672e37d80",
+  "0723554e7eb40573",
+  "90f55f70d5c9f615",
+  "c60cd7d5114494b9",
+  "97c338bd5df240e4",
+  "713c5a07ac53fe18",
+  "0816c53365568483",
+  "3b777c880a56d2c0",
+  "1341e55ad3358c41",
+  "8c047bb73db2f547",
+  "ab9568bfbacca809",
+  "7feda4e8faebef53",
+  "6d4c977eb352a08d",
+  "b1807afd0f92719d",
+  "062acaee8bf85189",
+  "b63c402064f83f52",
+  "94caf556007bec17",
+  "785e6f861af4b60b",
+  "5b74bdb295518698",
+  "3369e7e4620ac003",
+  "166def8f2a0eaad7",
+  "ac576a7ce54d98f7",
+  "c1a4a777e732eacc",
+  "d1dd68d469c065cd",
+  "639801a83766daee",
+  "820a330934a0f047",
+  "9b0d00cb59ece8fe",
+  "5b4bbfc500f45db0",
+  "711cdaa41ef7b090",
+  "915cc3b9bb9df693",
+  "89abe9ad0e895ec0",
+  "0c37b6f65f528ea0",
+  "217261e9f56b831f",
+  "d661c50ea5876ecb",
+  "1d48e4a343cc1456",
+  "da9c6748606ab718",
+  "a0238b72af659ead",
+  "8e2e404fc59a9431"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 283,
+  "checked": 283,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ohpp.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/old-hall-peoples-partnership-few-good-men"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Freport&data=05%7C02%7CJoseph.McMenamin%40walsall.gov.uk%7C5b96bc2c443b4a33efa308dc5970470f%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638483586885944256%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=fRPJ6u%2BIuBh6%2BLPlTMF2a1bGsF6%2BacVvP6ge72Mvw64%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-council-intensifies-efforts-combat-environmental-crime"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 11,
+  "axe": 47,
+  "alfa": 19,
+  "resources": 47,
+  "images": 47,
+  "security": 5,
+  "link-check": 47,
+  "sustainability": 6,
+  "plain-language": 19,
+  "standards": 27,
+  "public-interest": 2,
+  "lighthouse": 9,
+  "third-party": 9,
+  "tech": 5,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T02:19:51.638Z"
+}
