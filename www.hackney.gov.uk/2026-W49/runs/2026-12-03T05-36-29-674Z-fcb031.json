@@ -1,0 +1,165 @@
+{
+ "runId": "2026-12-03T05-36-29-674Z-fcb031",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T05:36:32.817Z",
+ "scanned": [
+  "1878d51e280a77d0",
+  "7dc4d718cd61ed9e",
+  "0289046540353e43",
+  "afaec360f14faf02",
+  "f760e3463d395941",
+  "6a4433a5ba35a2a9",
+  "17aba72334946385",
+  "b286cfec03778e8c",
+  "f5e03a4bd166ecfc",
+  "d911b608cdf0ceda",
+  "1dc04abc05fcff85",
+  "260f026d6ca43c2e",
+  "f5846193a9ecd466",
+  "9c05a4f919d355a9",
+  "c527a49dd3bd381a",
+  "d3e6e6d59806bda6",
+  "01fc5d2617a546e3",
+  "f2679cb3a9a28b42",
+  "79c0e500373073f3",
+  "5944e849169c455d",
+  "1add0cfb511624b0",
+  "e97251f4bc3ca39e",
+  "1ab8b762de3b5f91",
+  "7ff4a808c43028c1",
+  "b95d9a603e363369",
+  "a57c4343bd3658b2",
+  "4fa79281a2c0634f",
+  "ee7fe35db51375d4",
+  "f1c1ef1118d001e4",
+  "27c5dc9be2c84249",
+  "f409c924622a56b4",
+  "252e41cf66dd2428",
+  "b01bd1c753008ffa",
+  "df62cf12bee141e1",
+  "698f3bf1b2d1f7b5",
+  "d3f40c358c9ee20a",
+  "759e38dc6c2530fd",
+  "e475a2cec5c645e1",
+  "5973ed4a55516925",
+  "9e7256088100996c",
+  "72722b61e0a25fa5",
+  "3035c9b95cb277e9",
+  "e0e89fb44f77d724",
+  "45f7fa9e26d5a57e",
+  "5cd31c704ab0203d",
+  "33d32372a63c0868",
+  "54d331aad21e8376"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 588,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.chscb.org.uk/vulnerableadolescents/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/safeguarding-adults/modern-day-slavery"
+    ]
+   },
+   {
+    "url": "http://www.bmf.org.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/business-and-licensing/licensing/skip-licence"
+    ]
+   },
+   {
+    "url": "https://www.crewenergy.london/free-energy-advice.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/energy/green-homes"
+    ]
+   },
+   {
+    "url": "https://www.hackney.gov.uk/update-on-cycle-superhighway-1/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/sustainable-transport-and-parking/cycling/cycling-overview"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 22,
+  "resources": 46,
+  "images": 46,
+  "standards": 28,
+  "tech": 4,
+  "third-party": 11,
+  "link-check": 46,
+  "public-interest": 4,
+  "lighthouse": 7,
+  "plain-language": 22,
+  "deprecated-html": 5,
+  "security": 4,
+  "performance-resources": 6,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T05:44:06.497Z"
+}
