@@ -1,0 +1,166 @@
+{
+ "runId": "2026-12-03T08-59-23-860Z-1c0270",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T08:59:26.213Z",
+ "scanned": [
+  "18c14a475b322724",
+  "7e5a01bdf54227d7",
+  "583f2c85717e1b2c",
+  "91f78670fe5b7cee",
+  "9bbf2bdbd5ce136b",
+  "b65d981625252e61",
+  "0680011e2da23821",
+  "a7eb3cadc6d148ba",
+  "1fa3c613191c6223",
+  "51d47c4589b00697",
+  "13cd0f511dca3ede",
+  "19e9d37535bf4ecf",
+  "84a73344b20317dd",
+  "9812be5b75a74627",
+  "84917846c2f3b8df",
+  "eee36ae16bfd1ac4",
+  "a9b5b399aeb3b13b",
+  "dc3e72b0a3fbe56a",
+  "44804c7b9b259e7e",
+  "ef34401ffcefe0af",
+  "bc3a8efa1d6ccd6a",
+  "d4d755a1ed38b157",
+  "2f15941cc2f18266",
+  "85360891f55d48ec",
+  "318e5dc2a0d423bf",
+  "d6da35e5a945bc42",
+  "ee3b45b03d978bef",
+  "15186aa843868548",
+  "192284f1549b02b7",
+  "14f7aced23cb6e1e",
+  "2caca82ba5b0b063",
+  "317e7df6001f4ab4",
+  "f4892ad1a36c4824",
+  "0c691b0daaf5006a",
+  "6cc202e60dc404b5",
+  "358bd244a4088ec2",
+  "c1f3e2279214cba6",
+  "a022c84a315569e8",
+  "221aa231b10d5fed",
+  "ced6dccb628c7031",
+  "0c02dd477008d7e0",
+  "d1021d3ef56a775b",
+  "e727b2a877dca7d9",
+  "6b15e2ebabe11ccc",
+  "035535174c8fd7f6",
+  "05fc3fb348c1d31e",
+  "8bcf0eca0f123bc1",
+  "28ade5a63d8bd553",
+  "ffe90ccf1518715e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 208,
+  "checked": 208,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://go.walsall.gov.uk/accessibility/list-our-other-websites/webproject@walsall.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-pay360-website"
+    ]
+   },
+   {
+    "url": "http://www.go.walsall.gov.uk/children-and-young-people/early-help/early-help-parents/domestic-violence-abuse",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/domestic-abuse-offences-rose-walsall-during-world-cup-period-new-figures-show"
+    ]
+   },
+   {
+    "url": "https://mosaicportal.walsall.gov.uk/s4s/FormDetails/FillForm?formId=479",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/safeguarding-adults-walsall"
+    ]
+   },
+   {
+    "url": "https://mosaicportal.walsall.gov.uk/s4s/FormDetails/FillForm?formId=482",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/safeguarding-adults-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 44,
+  "plain-language": 23,
+  "deprecated-html": 2,
+  "resources": 44,
+  "images": 44,
+  "link-check": 44,
+  "alfa": 24,
+  "standards": 23,
+  "third-party": 9,
+  "lighthouse": 9,
+  "security": 8,
+  "public-interest": 6,
+  "tech": 5,
+  "performance-resources": 10
+ },
+ "tally": {
+  "ok": 44,
+  "blocked": 5,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T09:10:30.486Z"
+}
