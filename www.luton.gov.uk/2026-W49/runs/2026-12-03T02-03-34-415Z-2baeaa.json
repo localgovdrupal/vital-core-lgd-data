@@ -1,0 +1,368 @@
+{
+ "runId": "2026-12-03T02-03-34-415Z-2baeaa",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T02:03:35.155Z",
+ "scanned": [
+  "8a89a1b0f2334271",
+  "d3680629352c0193",
+  "183fcf3d9758fe13",
+  "2e5110b59465fb90",
+  "fe89da700af48695",
+  "0d2ad388e9877307",
+  "bfbba127d5ea47fd",
+  "625b8c5c4988e1a5",
+  "eeae3f80b25cfdc0",
+  "f0b33a68cc0ce265",
+  "08fd6fb56ac768a8",
+  "2d783b26f49d3f1a",
+  "624fc83593b3ed9e",
+  "dbc39b7585c81bdc",
+  "edfda366fd317c60",
+  "8799785ffea015f7",
+  "de7b9d0497308495",
+  "2ce5492b245b2d67",
+  "66ce4f5f614d5677",
+  "544b29571740f660",
+  "711ea00ebf300010",
+  "a60339dc9b15f6a3",
+  "4a50300f2377b4bb",
+  "13aacf37c100f555",
+  "4caae3371fa63591",
+  "76fb33808a73aa35",
+  "7c7075826c17a9a6",
+  "acc96c4b3f5b6b13",
+  "ae50b6b78741892e",
+  "8c46ac8b6c75b7fe",
+  "4cf38bf17564c43d",
+  "5a4fad2c90f4d798",
+  "7166a30984f20125",
+  "01e02d8b58181d1d",
+  "649cd1c356cd68df",
+  "3e46ea9907f66acf",
+  "14da3473dfd35eca",
+  "e6c7b747e07917b2",
+  "e6f82956286dfda6",
+  "279f179617856bb1",
+  "14a8fc88dfed8273",
+  "73dfde1feebbeb21",
+  "49a5da8a7b886cae",
+  "c0d7a3db1037586b",
+  "9ba5afae81a22ea8",
+  "a52d007028b58371",
+  "ad6c24480caae52d",
+  "322f48f6b6c3e213",
+  "3d2479b1351f0b4b",
+  "94ce5d138061f346"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 731,
+  "checked": 500,
+  "brokenCount": 29,
+  "broken": [
+   {
+    "url": "https://www.luton.gov.uk/Council_government_and_democracy/Local-democracy/voting-and-elections/how-to-vote/Pages/Voting-by-post.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/elections-voting/election-results/police-crime-commissioner-election-results/police-crime-commissioner-pcc-elections-2020"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Council_government_and_democracy/Local-democracy/voting-and-elections/how-to-vote/Pages/Voting-by-proxy.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/elections-voting/election-results/police-crime-commissioner-election-results/police-crime-commissioner-pcc-elections-2020"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Page/Show/Council_government_and_democracy/Local-democracy/voting-and-elections/electoral-registration/Pages/Register-to-vote.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-elections/elections-voting/election-results/police-crime-commissioner-election-results/police-crime-commissioner-pcc-elections-2020"
+    ]
+   },
+   {
+    "url": "https://communityconnex.co.uk/",
+    "status": 418,
+    "reason": "HTTP 418",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care/get-involved-adult-social-care/adult-social-care-complaints-comments-compliments"
+    ]
+   },
+   {
+    "url": "http://emeraldcentre.org/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health/public-health/sexual-health"
+    ]
+   },
+   {
+    "url": "https://www.chiltern-academy.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/chiltern-academy"
+    ]
+   },
+   {
+    "url": "http://www.hiexpress.com/hotels/gb/en/london/ltnap/hoteldetail?qAdlt=1&qBrs=6c.hi.ex.rs.ic.cp.in.sb.cw.cv.ul.vn&qChld=0&qFRA=1&qGRM=0&qPSt=0&qRRSrt=rt&qRef=df&qRms=1&qRpn=1&qRpp=12&qSHp=1&qSmP=3&qSrt=sBR&qWch=0&srb_u=1&icdv=99603195&siclientid=1936&sitrackingid=276140013&dp=true&icdv=99603195",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/business-licences-permits/finance-support-businesses/conference-venue-hire-facilities/hire-holiday-inn-express-london-luton-airport"
+    ]
+   },
+   {
+    "url": "http://www.dementiaaction.org.uk/local_alliances/4449_luton_dementia_action_alliance",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance"
+    ]
+   },
+   {
+    "url": "http://www.dementiafriends.org.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance"
+    ]
+   },
+   {
+    "url": "http://www.dementiaaction.org.uk/nationaldementiadeclaration",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Page/Show/Health_and_social_care/health/Health%20issues/Pages/Dementia%20and%20memory%20loss.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance"
+    ]
+   },
+   {
+    "url": "https://www.chiltern-academy.co.uk/Admissions-18062019165758/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/chiltern-academy"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A106",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A105",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A107",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A108",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A109",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A112",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A111",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A113",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A110",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A114",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A116",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A115",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A117",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A119",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A118",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A121",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query=&f%5B0%5D=localgov_directories_facets%3A122",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?facets_query="
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 48,
+  "alfa": 25,
+  "plain-language": 26,
+  "resources": 48,
+  "images": 48,
+  "standards": 18,
+  "third-party": 10,
+  "link-check": 48,
+  "sustainability": 8,
+  "tech": 4,
+  "security": 5,
+  "public-interest": 7,
+  "deprecated-html": 6,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 1,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T02:10:18.821Z"
+}
