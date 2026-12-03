@@ -1,0 +1,172 @@
+{
+ "runId": "2026-12-03T02-04-05-448Z-fbe972",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T02:04:08.821Z",
+ "scanned": [
+  "d30f82f3f305d7a8",
+  "ee44a6b5bf7c128e",
+  "30a680c6b33dd0dc",
+  "b2752a78932cef3e",
+  "f1ce027e2c4b6d8a",
+  "6ab587cc48421228",
+  "be694e79918f8a6f",
+  "0bca2dd2425caa77",
+  "15e12e7fe7b4af40",
+  "cc9337dc1f29a42a",
+  "728d57b6a4ee7f62",
+  "d8126ce3ecaef997",
+  "c855ddda5ca50557",
+  "2c788466610f96bd",
+  "5f95ad11347ac7a7",
+  "d22366af32e65e88",
+  "c6907255de575402",
+  "a55bfdc0e33f65a4",
+  "f2f07b67c80ed91e",
+  "83dbe1fb616334cf",
+  "3acdd47c85577f6c",
+  "68abba5a24ee6452",
+  "b507cbd42f4652cb",
+  "6802dc8dfce22734",
+  "089fe9813ef3edc4",
+  "64e8388ce5cb016d",
+  "a36fa934cbb377c8",
+  "53678e3fc64113e0",
+  "40529f1d70041a36",
+  "f5b3bf90c4ca6ac1",
+  "5ccd637db76ff27e",
+  "81a574060039faf0",
+  "b146b302ebeb55b2",
+  "b435cafe7c1ba4b1",
+  "deb1082f768aecdf",
+  "07f42bb75184a1b0",
+  "ff640f50a2a69052",
+  "8a6f9248c5ab5501",
+  "bb06c7c498d3d819",
+  "82fc212e990c545f",
+  "9d92a451cce6d821",
+  "97e02b831f81a07a",
+  "e4777aca41aabe1f",
+  "848bd5c589e25a85",
+  "77228b64843373e1",
+  "90482d266fd081af",
+  "7d9b2af9f64d31e1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 400,
+  "checked": 400,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://support.google.com/mail/answer/56256?hl=en-GB",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/education/computers-and-digital-skills/improve-your-digital-skills"
+    ]
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/9259846",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/education/computers-and-digital-skills/improve-your-digital-skills"
+    ]
+   },
+   {
+    "url": "https://support.google.com/a/users/answer/10197229?hl=en&ref_topic=9247638,7394060,2938454,&visit_id=637436344922760359-2990019082&rd=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/education/computers-and-digital-skills/improve-your-digital-skills"
+    ]
+   },
+   {
+    "url": "https://www.learnmyway.com/explore-the-subjects/using-email",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/education/computers-and-digital-skills/improve-your-digital-skills"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/info/200187/your_responsibilities/37/planning_permission/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/article-4-directions"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "alfa": 26,
+  "plain-language": 23,
+  "deprecated-html": 4,
+  "resources": 47,
+  "images": 47,
+  "standards": 21,
+  "link-check": 47,
+  "performance-resources": 12,
+  "security": 4,
+  "third-party": 15,
+  "public-interest": 5,
+  "sustainability": 4,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T02:11:47.165Z"
+}
