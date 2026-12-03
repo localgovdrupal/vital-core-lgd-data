@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-03T05-36-26-379Z-6b0668",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-03T05:36:28.608Z",
+ "scanned": [
+  "f5b7ff397c506206",
+  "71444046abbd4be9",
+  "af5cbe9f9771c4cb",
+  "5fb91a24f49cbbdc",
+  "fa35fd4cdce1f7ca",
+  "12c26f5e471e46b9",
+  "b3c53a103b9a16c5",
+  "810ddeff468f5d6e",
+  "f394a1fbcdab2239",
+  "e687fc85c6973747",
+  "27e4a92c44164292",
+  "6e0e7098fc5e8618",
+  "7b880d85ca9627a6",
+  "f359aff6dc6d22bc",
+  "ca3ff429309e3b1e",
+  "feb9e1ca79729243",
+  "57962dd0bcddfa9c",
+  "6104516cb4d0e54b",
+  "3d317abf4f553d00",
+  "1cacce18c507aa74",
+  "24e3d75f39afdd80",
+  "decb8510edca8272",
+  "e26eb1349bea77c2",
+  "050071b627cd3544",
+  "bdff9bf4bf506ea3",
+  "f66e761f32e9bb1e",
+  "9e99863ef97337e6",
+  "bae102c3585e7778",
+  "b0b288f45ccf2918",
+  "dc4dd952f201f73f",
+  "1095e6038504a415",
+  "bb861adcb1d190e0",
+  "d1f9259af8d18c54",
+  "060b1bd8b9e26ac8",
+  "515abfa5fbb019e0",
+  "c04bf489cee889bf",
+  "e5e9b6b331aeedf6",
+  "fe382d878645fc4b",
+  "02ff09af6a607852",
+  "76de69a2e7005c81",
+  "090653fec731b20b",
+  "e6ccfe6f7a409d78",
+  "65b83dca0e4b7f45",
+  "97df819e7b212d56",
+  "b3d670b39486a886",
+  "73385585920a98ff",
+  "b1db6a023158cd30",
+  "12211bdc5cd0a933",
+  "410f05a620a6c1ab"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 286,
+  "checked": 286,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.brutonknowles.co.uk/property-search/retail-properties/property/5671-stafford-road-west-midlands",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/disused-park-buildings-bloxwich-be-transformed-use-local-leisure-businesses"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/pool-inflatable-fun-session-bloxwich-active-living-centre-14"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/accessibility/list-our-other-websites/webproject@walsall.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-e-tendering-website"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 29,
+  "resources": 49,
+  "images": 49,
+  "tech": 4,
+  "link-check": 49,
+  "plain-language": 21,
+  "performance-resources": 12,
+  "deprecated-html": 8,
+  "standards": 17,
+  "third-party": 8,
+  "public-interest": 5,
+  "security": 7,
+  "sustainability": 3,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-03T05:50:22.489Z"
+}
