@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-04T05-25-12-975Z-eade63",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T05:25:15.291Z",
+ "scanned": [
+  "df41e6fead6cdabd",
+  "3f325ff4a8a77649",
+  "2d909e03850e591b",
+  "f2bc9522fb0dbcea",
+  "be44c19f6ec75b10",
+  "740ad6f1932178f8",
+  "7bb1789c63eaca62",
+  "e2a4a54bb19138b1",
+  "8fe06f21edf0b4d8",
+  "7ed30cf73e176c75",
+  "9f403ccb8e546c9b",
+  "71156dfcc3fd9ef6",
+  "1ba636ead41133ec",
+  "511c69686472d603",
+  "f9e69a4ea5fbf5b9",
+  "28d752be8e3601e3",
+  "19627452c24fb2ef",
+  "37b309f14d3f82ef",
+  "3998984d6f4ce230",
+  "b472195be66b8ac2",
+  "27693f965022ba58",
+  "3948aa09e0839fcd",
+  "bb2fdfccfdd818e1",
+  "c329b8a1ecbdd394",
+  "97fcfb8023d1c979",
+  "5d39f8837e25ea1a",
+  "1c5d5c52f53eac04",
+  "2fe09f14882bd4de",
+  "e5e59a7ac62a423f",
+  "795aa4be39939cfc",
+  "b27e14608b1c9af2",
+  "456c51811cf3dd1a",
+  "4b2f3e0156e5c6d4",
+  "07b72cf626ef3cb4",
+  "a7a7592fe32406e2",
+  "4772732443c660e6",
+  "aa8246edecab2b64",
+  "adf66041832cc322",
+  "2b64fe881412e6b2",
+  "68967270d60289c1",
+  "46abee6d90f5b5c3",
+  "97ede614750a341c",
+  "5bee9a45a5fb49bf",
+  "15d7890a86fc9307",
+  "cc0f1f2b918021ff",
+  "adfc49b7121e1776",
+  "8627e12acec7dd9e",
+  "b24f0b5d7942ef40"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 213,
+  "checked": 213,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://int.walsall.gov.uk/News/ArtMID/2364/ArticleID/5265/New-report-highlights-the-social-return-on-investment-of-community-grants",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-report-highlights-social-return-investment-community-grants"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/in/walsall-works",
+    "status": 999,
+    "reason": "HTTP 999",
+    "foundOn": [
+     "https://go.walsall.gov.uk/walsall-works"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 10,
+  "axe": 47,
+  "alfa": 25,
+  "resources": 47,
+  "images": 47,
+  "standards": 24,
+  "link-check": 47,
+  "plain-language": 23,
+  "public-interest": 10,
+  "deprecated-html": 7,
+  "third-party": 16,
+  "security": 5,
+  "lighthouse": 4,
+  "sustainability": 6,
+  "tech": 6
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T05:36:29.886Z"
+}
