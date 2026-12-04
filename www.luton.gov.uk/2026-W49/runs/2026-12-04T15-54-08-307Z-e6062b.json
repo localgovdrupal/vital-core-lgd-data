@@ -1,0 +1,166 @@
+{
+ "runId": "2026-12-04T15-54-08-307Z-e6062b",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T15:54:11.021Z",
+ "scanned": [
+  "f69bf6399c5b7be0",
+  "332917475abc8448",
+  "26c3f47e8e8605f7",
+  "c5b604da33da49c7",
+  "ffac9e5ac5bae858",
+  "787570d1b5bfa1e7",
+  "40f87938a5044ad6",
+  "cb0e8e575c7e5036",
+  "e1c1f12e3c4d1e88",
+  "30508d927d15b0e3",
+  "f45ae2e8dd08f2b8",
+  "55c16ad01b083e50",
+  "3a6bd00dfd32cac2",
+  "787b4ca87297c48a",
+  "78d6d6d8f0bc6fa1",
+  "2ba000742ba47725",
+  "141469990eacfd72",
+  "e9a6c04c0f565b2d",
+  "9bfda68a5d2e2e48",
+  "887cd3c4d09259da",
+  "ec098c1eb0cdf403",
+  "afd99e20b54778d0",
+  "9828b472eb2d5741",
+  "9595b792f0e140d2",
+  "64707e7cc8da5a42",
+  "b6b7bcb764936c64",
+  "00643c0712525cbc",
+  "7231ce68988c87a2",
+  "87eba4f5e0913c77",
+  "e764a777155ddab7",
+  "02b55abc911a5a42",
+  "44b840e4563c8447",
+  "16e9403d46973da8",
+  "d36fbc0e61d7d3f2",
+  "2d62557d7a26cb72",
+  "85597e745518542e",
+  "7298719f62d075c4",
+  "6ad6ca2d758cdb56",
+  "a82d31a306f40574",
+  "9353f75b89f4cb2e",
+  "8fcf040bff2e26ff",
+  "6e39bc3e3a30de24",
+  "063a8ad79fc07d89",
+  "8b117325839d1829",
+  "ca78f614a26e7965",
+  "b81a0bcb2606d02a",
+  "f49230805af084a9",
+  "43400503f7fd0c45"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 358,
+  "checked": 358,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://connect.luton.gov.uk/publicaccesslive/selfservice/citizenportal/registration.htm?_flowId=selfservice%2Fcitizenportal%2Fregistration&_flowExecutionKey=e1s1",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.luton.gov.uk/council-tax/register-council-tax-ebilling"
+    ]
+   },
+   {
+    "url": "https://www.woodlands.luton.sch.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/woodlands-secondary-school"
+    ]
+   },
+   {
+    "url": "https://www.woodlands.luton.sch.uk/admissions/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/woodlands-secondary-school"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/node/484",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/business-licences-permits/licences-permits/animal-health-welfare-licences/apply-licence-operate-zoo"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 44,
+  "resources": 44,
+  "images": 44,
+  "public-interest": 9,
+  "link-check": 44,
+  "alfa": 20,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "tech": 4,
+  "lighthouse": 2,
+  "plain-language": 15,
+  "third-party": 9,
+  "standards": 18,
+  "security": 4
+ },
+ "tally": {
+  "ok": 44,
+  "blocked": 4,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 7,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T15:59:11.091Z"
+}
