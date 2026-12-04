@@ -1,0 +1,182 @@
+{
+ "runId": "2026-12-04T05-24-33-340Z-6794b9",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T05:24:35.197Z",
+ "scanned": [
+  "a80310ab44d142a4",
+  "fbdc675298f9e4f5",
+  "971cfa0ba20f051f",
+  "f00c713d2ecf9063",
+  "973a0576f7132851",
+  "3c324f856c2a5881",
+  "38a62c8a09f25850",
+  "2a4933dfb49bccdc",
+  "40d94e3e4aa055bb",
+  "b80801781f84c835",
+  "33b4a1495971b2c2",
+  "2754a4c400cfd2a2",
+  "be4613452bcb1b30",
+  "1b58c426488ed50e",
+  "547d742aaec22b18",
+  "959ad13ccd6c238d",
+  "0365f7713ac17c78",
+  "5702dc5ce890bfa9",
+  "11ce8692368289d8",
+  "e34459661f928b3f",
+  "1f95b8182798c7b3",
+  "960d8edc627e575f",
+  "7d56f6ca2a170a14",
+  "cd2c1c0ff9281519",
+  "f939f29e8efb5b39",
+  "4bd635ad2313ddf9",
+  "4b04abeb10740710",
+  "157bfcd70484c841",
+  "3fe5f73154fd5201",
+  "a20da51ada642852",
+  "4f29a35354cd8c58",
+  "01fdb23a7c512f3a",
+  "81070446bd376d79",
+  "d396b38a543dc9f7",
+  "77e64087cd1e7721",
+  "4560f045a99a2655",
+  "bcacec081e25ae41",
+  "6129db08a84d9515",
+  "9cbd0ab8ec05ecb0",
+  "7cff57a27b53bdd9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 430,
+  "checked": 430,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.london-fire.gov.uk/safety/the-home/booking-a-home-fire-safety-visit/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/stay-safe-your-home/fire-safety/private-and-housing-association-homes-fire-safety"
+    ]
+   },
+   {
+    "url": "https://www.abneyparkusergroup.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/parks-and-green-spaces/parks-list/abney-park-cemetery"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/libraries-parks-and-leisure/parks-and-green-spaces/parks-list/abney-park-cemetery"
+    ]
+   },
+   {
+    "url": "http://www.finalfarewell.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/deaths/bereavement-support"
+    ]
+   },
+   {
+    "url": "https://web-content-api.hackney.gov.uk/wp-content/uploads/Hackney-SuDS-Proforma.xlsx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/roads-streets-and-pavements/roadworks-and-maintenance/sustainable-drainage-systems-suds"
+    ]
+   },
+   {
+    "url": "https://hackney.teamnetsol.com/servlet/QuestEngine?TNSA_A=claim&TNSA_S=html&TNS_LI=false",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/benefits/benefits-explained/check-what-benefits-you-can-claim-council"
+    ]
+   },
+   {
+    "url": "https://hackney.teamnetsol.com/returningindex.jsp?TNS_LI=false",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/benefits/benefits-explained/check-what-benefits-you-can-claim-council"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 39,
+  "alfa": 20,
+  "resources": 39,
+  "images": 39,
+  "lighthouse": 5,
+  "link-check": 39,
+  "performance-resources": 8,
+  "plain-language": 21,
+  "third-party": 10,
+  "standards": 15,
+  "public-interest": 5,
+  "tech": 3,
+  "sustainability": 2,
+  "deprecated-html": 2,
+  "security": 1
+ },
+ "tally": {
+  "ok": 39,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 10,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T05:31:37.009Z"
+}
