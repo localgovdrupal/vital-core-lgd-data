@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-04T04-09-34-068Z-2661ff",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T04:09:34.678Z",
+ "scanned": [
+  "c290eeceef37e738",
+  "f49296d200b29b1a",
+  "6fa0a29f7121dc77",
+  "f85b07af0fae4860",
+  "6579652f7f7cf76c",
+  "c4ca2f0867f408e8",
+  "860d21b52adbc210",
+  "9c60867b7582fee0",
+  "e62973d6bb9d0b8f",
+  "961501aaca0ae1d2",
+  "222593809f67c93f",
+  "bc771b0ca4a61d6c",
+  "16d5b212c5f912a7",
+  "53b7d5997048c565",
+  "e6106ac5a7fb550f",
+  "90bf2beaca812db5",
+  "22da7467dedc88eb",
+  "265da1c8543ebcf3",
+  "b4e4775595ac58f7",
+  "9eca3109246abc9d",
+  "be4cc7d03e416d1d",
+  "7df5c251bbfbd9b0",
+  "1b9f7859d578338c",
+  "c9a4d6eb0a24803b",
+  "80caf2639cea84a5",
+  "638f6a8bed55cb49",
+  "77d3ee4b2dde0a00",
+  "13ffc60534261721",
+  "867b3af06d28dac6",
+  "5d9e345b327f9bde",
+  "4772f5fd9d81a196",
+  "c9e8969d46c24278",
+  "56faf30b3fdb6810",
+  "dbc07ac25d09f0d0",
+  "c5c272a30c87f800",
+  "8a67f4206dfcba35",
+  "57c77934eba7b152",
+  "871248eb0336091d",
+  "82c9fa8e9f413206",
+  "a70c87f7ebd26167",
+  "fb693cd3540f0e02",
+  "c4d59d115b54833a",
+  "5103c86c86609baa",
+  "cd1899367a529011",
+  "6c193c8874975442",
+  "d4adb654ba0699a9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 209,
+  "checked": 209,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.food.gov.uk/consumer-advice/food-safety-advice",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/food-businesses-and-their-safety/food-hygiene-rating-scheme"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fbusiness%2Fregeneration-and-investment%2Fbloxwich-and-walsall-town-deal%2Fabout-town-deal&data=05%7C02%7CNatasha.Mann%40walsall.gov.uk%7C9efab91ac042449515be08dec08b5e27%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639159901973075238%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Q8Ac%2B1uW3qbnA2e18oeXwyR0iC5Et1toicBtQqWiPvo%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/community-capital-funding-bloxwich-application-round-now-open"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "resources": 46,
+  "images": 46,
+  "standards": 19,
+  "link-check": 46,
+  "performance-resources": 12,
+  "alfa": 24,
+  "plain-language": 20,
+  "public-interest": 6,
+  "security": 6,
+  "third-party": 12,
+  "tech": 4,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T04:21:29.054Z"
+}
