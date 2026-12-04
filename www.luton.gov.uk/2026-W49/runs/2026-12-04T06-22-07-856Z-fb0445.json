@@ -1,0 +1,320 @@
+{
+ "runId": "2026-12-04T06-22-07-856Z-fb0445",
+ "week": "2026-W49",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T06:22:10.470Z",
+ "scanned": [
+  "be0a66292c067d1c",
+  "7e588071d7f7e9a5",
+  "9d92d3f5367429b4",
+  "9585d82d4bc6956a",
+  "33b0529d72bc514e",
+  "fb5db161ac8a38fc",
+  "94cecb49ce389999",
+  "7dc2ba0d6106a7f8",
+  "e48a10009d31362e",
+  "2ba31edefc899134",
+  "78310bda69498aac",
+  "a0192d5d0b213ba7",
+  "1d27bc3fab135a77",
+  "659630ee46be8ee6",
+  "349babfd9c3c64bd",
+  "b56624a31c8b2dff",
+  "6d7f9ed7f5b8ba84",
+  "b93889a8fce04934",
+  "e219f83f159bfd3c",
+  "d194b9c407eddd2f",
+  "f190162408dc86f8",
+  "cc052ed6b3555644",
+  "1abcb28f810763fb",
+  "395f9e54784f00f6",
+  "49621f4d9c6eba0f",
+  "a5ed6b9345d86aa3",
+  "dc34ae2aa0bf9d47",
+  "8271d7bd1e9fb752",
+  "3ea52fd8e4852a73",
+  "3fb848468d1ad849",
+  "6bb1fbfd052fd149",
+  "e4a42b4a86483ea0",
+  "815fa4ed0de9ceeb",
+  "99cd1ba56e8f6d36",
+  "e0ef953654fa834f",
+  "29ff55591c040a1f",
+  "60377b7db175b621",
+  "cbe93965dc461702",
+  "48c88687676cb24d",
+  "50bdcbca947e003f",
+  "1d29cd5fb421f10b",
+  "b1b4799e1eed731a",
+  "d0e8d7acd08feb23",
+  "a5683e3671205482",
+  "6170ebdc151f6b1a",
+  "02595129e42fb169",
+  "7b4aa7ee782a30cf",
+  "fdfb7df8997615bf",
+  "866fa7aa1f10af59",
+  "63b118e7f7576149"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 500,
+  "checked": 500,
+  "brokenCount": 23,
+  "broken": [
+   {
+    "url": "https://www.lutonacl.ac.uk/learn-with-us/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/startchildminding"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/pages/contactus.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/startchildminding"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Council_government_and_democracy/Councils/Compliments_and_complaints_council_/Pages/default.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/startchildminding"
+    ]
+   },
+   {
+    "url": "http://www.openobjects.com/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.luton.gov.uk/startchildminding"
+    ]
+   },
+   {
+    "url": "https://www.bushmeadprimaryschool.co.uk/page/?title=Breakfast+%26amp%3B+Twilight+Club&pid=81",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.surreystreetprimary.com/page/?title=Breakfast+%26amp%3B+Afterschool+Club&pid=34",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.pirtonhill.com/out-of-hours-care-childcare/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.putteridgeprimaryschool.org.uk/page/?title=Extra+Care+Club&pid=43",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.stjosephsprimaryluton.co.uk/page/?title=PLAYtarium&pid=85",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.chantryprimaryacademy.com/Breakfast-and-After-School-Care-Club/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://www.ferrars.org.uk/After-School-Care/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://studentbursary.education.gov.uk/w/webpage/student-bursary",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://themeads.org.uk/Wraparound-Care/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "https://wardenhillinfant.co.uk/Parents/Breakfast-and-After-School-Clubs/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "http://www.semlep.com/modules/downloads/download.php?file_name=102",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/luton-local-plan/local-plan-evidence-base/economy"
+    ]
+   },
+   {
+    "url": "https://www.whitefieldprimaryacademy.com/Parents/Care-Club/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/early-years-education-childcare/wraparound-childcare"
+    ]
+   },
+   {
+    "url": "http://www.semlep.com/modules/downloads/download.php?file_name=148",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/luton-local-plan/local-plan-evidence-base/economy"
+    ]
+   },
+   {
+    "url": "https://beta.luton.gov.uk/health-social-care/adult-social-care/help-finding-right-place-call-home/shared-lives-living-supportive-carer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care/support-carers/carers-breaks"
+    ]
+   },
+   {
+    "url": "https://www.chantryprimaryacademy.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/chantry-primary-academy"
+    ]
+   },
+   {
+    "url": "https://www.leamanorhighschool.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/lea-manor-high-school"
+    ]
+   },
+   {
+    "url": "https://communityconnex.co.uk/",
+    "status": 418,
+    "reason": "HTTP 418",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care/how-adult-social-care-can-help/support-adults-learning-disabilities-or-autism"
+    ]
+   },
+   {
+    "url": "https://www.chantryprimaryacademy.com/The-Academy/Admissions/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/chantry-primary-academy"
+    ]
+   },
+   {
+    "url": "https://www.leamanorhighschool.org/Admissions/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/find-school-luton/lea-manor-high-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 45,
+  "plain-language": 26,
+  "resources": 45,
+  "images": 45,
+  "link-check": 45,
+  "alfa": 21,
+  "standards": 24,
+  "tech": 5,
+  "third-party": 10,
+  "deprecated-html": 3,
+  "sustainability": 1,
+  "lighthouse": 3,
+  "security": 3,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 3,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T06:28:06.650Z"
+}
