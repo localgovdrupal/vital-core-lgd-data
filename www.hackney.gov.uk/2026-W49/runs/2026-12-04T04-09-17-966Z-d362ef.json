@@ -1,0 +1,246 @@
+{
+ "runId": "2026-12-04T04-09-17-966Z-d362ef",
+ "week": "2026-W49",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T04:09:18.344Z",
+ "scanned": [
+  "aea8dffaf924e4a0",
+  "ebedaf4cfbbf79dc",
+  "76d86718668b74ed",
+  "e09dfe453f937985",
+  "4f8ac70d6ea6f427",
+  "638bcb787ef936ed",
+  "06b57097428b281f",
+  "f2386d920f4348b9",
+  "7414bd836ec3c67a",
+  "1322d48bf5b6cc0b",
+  "5a39b6c76a76c5df",
+  "05aa603cf0a2909c",
+  "d4f64847dde67582",
+  "89de7b77f25573bd",
+  "330f583c3f6d2a30",
+  "4ab63b8857286ce3",
+  "bcde3de9dea10308",
+  "d2f9609cade96822",
+  "bfae1f8b357913ce",
+  "93531ddd5e0fd369",
+  "cb7933af56c31ce0",
+  "dfe508beeef0f01e",
+  "491766b08a8ea4a0",
+  "412da9b9548cd740",
+  "03b25806bfba365f",
+  "efdc1b89e414f0b2",
+  "632787d62260a3ce",
+  "3d3a6ccc001b96cc",
+  "63a119077de866e1",
+  "1a86fd48792ae50d",
+  "60944d4bd790ff81",
+  "abf5f889690f8a19",
+  "624bfbff6bab89c0",
+  "8ea212819df09003",
+  "ccb7b57879e82b8c",
+  "0cab4ecc82b50a88",
+  "dbcdb69893611383",
+  "da61f6ee7be50442",
+  "93442233322ba308",
+  "321e505fc3092df2",
+  "79dc68d9e14d7e1c",
+  "d728e4e490052d2c",
+  "2864a3bb46ac6ebd",
+  "75d871ec1d098556",
+  "3295c2c34109a762",
+  "a25cf3695aad0357",
+  "298da04618619862",
+  "f14b54a329b7bec3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 915,
+  "checked": 500,
+  "brokenCount": 14,
+  "broken": [
+   {
+    "url": "http://content.tfl.gov.uk/strategic-cycling-analysis.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/sustainable-transport-and-parking/cycling/cycleway-23"
+    ]
+   },
+   {
+    "url": "https://bsky.app/profile/greenerhackney.bsky.social",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/rubbish-and-recycling/other-ways-reduce-reuse-and-recycle/repair-events-and-clothes-swaps"
+    ]
+   },
+   {
+    "url": "https://www.deafplus.org/deafblind-vi-support/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "https://www.rsbc.org.uk/advice/what-we-do/hackney-advice-service",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "https://www.refugeewomen.org.uk/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "https://hackneyworks.hackney.gov.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "http://www.offcentre.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "https://www.hta.co.uk/services/planning",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/hoxton-west"
+    ]
+   },
+   {
+    "url": "http://www.hitrust.org/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/help-home/discretionary-renovation-grants-homes"
+    ]
+   },
+   {
+    "url": "http://www.eastendcab.org.uk/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/financial-advice-and-resources/organisations-help-money-matters-and-advice"
+    ]
+   },
+   {
+    "url": "http://www.dabd.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/adult-social-care/help-home/discretionary-renovation-grants-homes"
+    ]
+   },
+   {
+    "url": "https://www.hackney.gov.uk/cs-evidence-base",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/local-plan/superseded-planning-policies"
+    ]
+   },
+   {
+    "url": "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/local-plan/cs-evidence-base",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/local-plan/superseded-planning-policies"
+    ]
+   },
+   {
+    "url": "https://www.queenelizabetholympicpark.co.uk/planning-authority",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/planning-policies-and-local-plan/local-plan/superseded-planning-policies"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 11,
+  "axe": 48,
+  "plain-language": 20,
+  "resources": 48,
+  "images": 48,
+  "standards": 24,
+  "lighthouse": 8,
+  "link-check": 48,
+  "alfa": 27,
+  "deprecated-html": 3,
+  "tech": 5,
+  "third-party": 11,
+  "security": 5,
+  "public-interest": 1,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T04:18:39.343Z"
+}
