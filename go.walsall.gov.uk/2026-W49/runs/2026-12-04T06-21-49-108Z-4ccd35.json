@@ -1,0 +1,157 @@
+{
+ "runId": "2026-12-04T06-21-49-108Z-4ccd35",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T06:21:50.840Z",
+ "scanned": [
+  "b96a6bf382eb0c0d",
+  "fc5481fd45a79931",
+  "ade732b24c9ea6f6",
+  "3e0016bdb2b41674",
+  "bea5c96cda417121",
+  "7e62130c4694b5a8",
+  "13320b1b6783e1aa",
+  "f595bef707f53290",
+  "3a7c5ea7e86c8105",
+  "31e4eccbdf2bcbdd",
+  "de04a6fe0515ecf7",
+  "cb4822f7c4f1a0a2",
+  "0b5be9ce1069d11a",
+  "ca20a62e297d7336",
+  "0b6200b43906bee3",
+  "a46860c9cb3ba0b6",
+  "0bd4c3633d1eefdd",
+  "0e00e95227f23ae0",
+  "76063c5b794b7690",
+  "dcc0ca5ede8a2061",
+  "e7668f1d959394a1",
+  "b00ccc5d1e2e2650",
+  "1c5cee9ec854f279",
+  "598199613ff96e95",
+  "c471de0667ffea1a",
+  "4a6d7dc0ca12eb05",
+  "35902c09d7d6fd19",
+  "630ac76481610bc5",
+  "b6e2bd58918d3018",
+  "bdc03869646b678b",
+  "2a8c0fbc6b83bea2",
+  "5814234e3b7d1bb5",
+  "a412672016013640",
+  "2918cc58f1d33b61",
+  "0a1a2f5c28feb60c",
+  "c89c09243c27455f",
+  "15af9822039749d2",
+  "5a459d53b0af51b6",
+  "0f3c49aaa117dd86",
+  "16706bd1117474a6",
+  "1a40d93b1ee86713",
+  "2850bb0ac43c34b2",
+  "35bc76e442abb7d3",
+  "7d8cad85a653352d",
+  "50c22ae9e276ba4b",
+  "7bfd57a778f31497",
+  "4bda2d543c7c8304"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 160,
+  "checked": 160,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://aisapps.sonicfoundry.com/AuditelScheduler/Player/Index/?id=064ec866-5df2-40d8-9109-7158967f6563&presID=14646cc8a54d437dbf915ffa840576d31d",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/we-have-just-much-potential-any-other-child-or-young-person-two-walsalls-care-leavers"
+    ]
+   },
+   {
+    "url": "https://myaccount.walsall.gov.uk/bigger-bin/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/myaccount-online-services/apply-bigger-bin"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fapply%2Fmyaccount-online-services%2Freport-fly-tip&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7Cd3ba3875cd684563cca008dd6d148b84%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638786657192422546%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nyLdvCzWNTKi6UzaT4L7fbRSG9xthQqktr1SYwvu2Ks%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/freeze-can-you-help-catch-walsalls-fridge-fly-tipper"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 44,
+  "alfa": 24,
+  "resources": 44,
+  "images": 44,
+  "standards": 20,
+  "link-check": 44,
+  "third-party": 12,
+  "plain-language": 22,
+  "performance-resources": 14,
+  "tech": 5,
+  "sustainability": 4,
+  "security": 4,
+  "lighthouse": 5,
+  "deprecated-html": 3,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 44,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T06:33:41.768Z"
+}
