@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-04T15-54-20-757Z-40ffe0",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-04T15:54:23.288Z",
+ "scanned": [
+  "ce163aa89e93c295",
+  "dbf13fb9a9d54198",
+  "1f8adda44718421b",
+  "11317d0a533a719e",
+  "fd827eb156a5943f",
+  "46cd7a464ede408d",
+  "d80f170848678be6",
+  "ff261965ab30c2ce",
+  "90181380b9588f8f",
+  "3268d770aac7d605",
+  "3809d450425842f9",
+  "73571d7a49715b21",
+  "a483c1ef276946a7",
+  "3223e6812fd73d8f",
+  "893beef1caa18819",
+  "ffaa102ae0ade7fa",
+  "f77570eb3dbb589c",
+  "703030047f06f909",
+  "125148a399e351bd",
+  "171d02e523ac2c72",
+  "b296a37e512080fe",
+  "9cad9c8510ad9dc5",
+  "d417dc237e0ee135",
+  "891de9ae86b00ccc",
+  "4349fbc1d7839deb",
+  "9e32a9eb628b7b4e",
+  "1cc81c47d91d0b63",
+  "2be2c21ddf9f91c5",
+  "09c4dc9ec302f07c",
+  "eca67b564d789ed7",
+  "dd9fc14889efb0dc",
+  "cb37eba593175690",
+  "4ff6b7e37a10d293",
+  "4e7bf5f192c0bcc3",
+  "7f37dadb31e7303c",
+  "a056cb4130398581",
+  "e180964641c6163b",
+  "a9dbe06fe77c8112",
+  "83ecfae01af4dc44",
+  "7f2c407a6aa39c6e",
+  "f3bc73af1e737a53",
+  "10ece3080ce0c120",
+  "1344cd5a7a7cf56c",
+  "538513f5d13d339f",
+  "c2d27cdfa5795aa7",
+  "5556d89f75a3bcfb",
+  "23b13ab6ef26837f",
+  "39920329aa910f5f",
+  "73099d21ef6dc28e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 212,
+  "checked": 212,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.whg.uk.com/changes-to-your-home/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/walsall-housing-group-whg-aids-and-adaptations"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 23,
+  "deprecated-html": 2,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "plain-language": 26,
+  "standards": 25,
+  "performance-resources": 15,
+  "public-interest": 6,
+  "tech": 5,
+  "lighthouse": 4,
+  "sustainability": 4,
+  "third-party": 11,
+  "security": 4
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-04T16:04:24.009Z"
+}
