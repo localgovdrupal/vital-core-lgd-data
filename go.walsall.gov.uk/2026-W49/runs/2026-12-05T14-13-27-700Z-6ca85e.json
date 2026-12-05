@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-05T14-13-27-700Z-6ca85e",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-05T14:13:28.327Z",
+ "scanned": [
+  "1f79d7e7bdd1d326",
+  "12c334d9d8eb04d1",
+  "f5640f0a8737fdc4",
+  "d9c2e6f38922fba1",
+  "b130a1955353ef1e",
+  "38e5fbca6fb476ff",
+  "149ecc9bdca16f34",
+  "725df1645157cb4e",
+  "968ebba25fe87ecc",
+  "290a80f62c437d72",
+  "35e6d5f2c1835ce6",
+  "714a6e4469fdf041",
+  "471f9eeae67b078b",
+  "f8066eada6b5c46b",
+  "c2a8b045adb30934",
+  "da1797f28eeedb28",
+  "a16544c84dc73958",
+  "c878b83fc5bf0629",
+  "dadf62a74a626542",
+  "794d19ffac9913cd",
+  "dbbbb807f36bce83",
+  "16467d5db2dcd098",
+  "fc9ad1bf2221dca9",
+  "c7eaa27dd1482a5a",
+  "0ab28971f593f27e",
+  "45209192491e954d",
+  "17029e3a5adbfeb1",
+  "b86485b7a4e52ce3",
+  "7e4454abfcffe8e1",
+  "4bbd286f73f27443",
+  "c3ead8f673abe067",
+  "2c62c5e815f95ea3",
+  "3dc92fb017fa6197",
+  "3fb1d21e0ef36710",
+  "6aedc5fa06733d61",
+  "9fd33aa902754efc",
+  "3cd78a4686758575",
+  "51360e0008ae8f83",
+  "86148c55f1bcc619",
+  "8e4878360e420ffa",
+  "3885026a066e3500",
+  "ebffcea78f0ae7d6",
+  "67d81477a6fe4f06",
+  "262099f83ebfcd49",
+  "02ed2f0cb15bb590",
+  "62dca987d2985f28",
+  "83b5c5b362156f0c",
+  "178c84940895e203",
+  "23fb69c7bb21890c",
+  "c8b1d8dff8410204"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 278,
+  "checked": 278,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://ve-vjday80.gov.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/helping-local-communities-celebrate-ve-day-80-walsall"
+    ]
+   },
+   {
+    "url": "http://www.thecrabtreesociety.co.uk/Video.html",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/mayor-walsall-invites-residents-share-their-memories-queen"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.spacehive.com%2Flighting-up-pelsall-&data=05%7C02%7CCommunications%40walsall.gov.uk%7C85a13ca266f440abac2b08dc473dab32%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638463577418749384%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=KcutJxu%2BN4eKksMOjR1X4IsEsfUcfXj2dDAB9q3%2FkS4%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/flood-light-improvements-underway-pelsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 50,
+  "alfa": 28,
+  "resources": 50,
+  "images": 50,
+  "public-interest": 2,
+  "lighthouse": 4,
+  "link-check": 50,
+  "plain-language": 25,
+  "standards": 30,
+  "security": 5,
+  "sustainability": 1,
+  "deprecated-html": 10,
+  "third-party": 11,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-05T14:23:59.523Z"
+}
