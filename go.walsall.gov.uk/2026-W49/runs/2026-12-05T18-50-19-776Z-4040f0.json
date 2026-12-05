@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-05T18-50-19-776Z-4040f0",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-05T18:50:20.342Z",
+ "scanned": [
+  "a75d43b5c9861bb3",
+  "f3883b603dd4bdc8",
+  "598b1fa243f032df",
+  "2a4e741d05d1d057",
+  "371c0a67f958d027",
+  "6e2afb874f787070",
+  "5eb4063a7538a29d",
+  "d585f1261872ea0c",
+  "39083bfcdb357557",
+  "4dda34c800dfc639",
+  "de64901ec6475e6a",
+  "a105b8fe2cf27f44",
+  "135de0fd8cb3181c",
+  "2c163acccd56da4c",
+  "0d7bbba3dcfa2e98",
+  "2a1d50c250f62049",
+  "7b33a78f7d9bbe01",
+  "60b891212bfeaa25",
+  "3b39ea93174d26e6",
+  "6dd998ac5f2956c0",
+  "ecb5c36280e08eae",
+  "15cdf80c6ef1de63",
+  "5008e3d8e7f78539",
+  "c4a180220635ca60",
+  "e7d990776bc73b50",
+  "dedb592bdc14c65c",
+  "e40a2b4cc2f6da03",
+  "abf35a1bf1f074a2",
+  "fdd6f1b58a17d634",
+  "50f36a9b2560cd17",
+  "98257f1d9ff1ad88",
+  "882d7475367d214c",
+  "19e3352130a02a55",
+  "9fe35ebd7e2274cd",
+  "b5ed6abe836c6f7e",
+  "bff3dff620cefa69",
+  "1be187ba4a4b6223",
+  "6a4a4acb6557c230",
+  "077c25bf0b53ca98",
+  "ff8e7e7de7084b84",
+  "4bf30e11baba004d",
+  "cad20abbd1bf4170",
+  "e343ce97ef52b252",
+  "75276202bb434e56",
+  "0957080a6e8db5fd",
+  "d3f54d582af15e2f",
+  "ab3a90c5e84e2cab",
+  "fafcd3bef6d3fe59"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 202,
+  "checked": 202,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.walsallcollege.ac.uk/contact/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/licensing-and-regulation/taxi-licences/apply-private-hirehackney-carriagedual-badge/book"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 24,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "deprecated-html": 6,
+  "third-party": 13,
+  "alfa": 28,
+  "standards": 23,
+  "sustainability": 3,
+  "lighthouse": 5,
+  "performance-resources": 11,
+  "security": 4,
+  "public-interest": 4,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-05T19:02:44.896Z"
+}
