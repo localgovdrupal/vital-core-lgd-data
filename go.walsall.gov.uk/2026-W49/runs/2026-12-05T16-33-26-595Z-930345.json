@@ -1,0 +1,191 @@
+{
+ "runId": "2026-12-05T16-33-26-595Z-930345",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-05T16:33:29.947Z",
+ "scanned": [
+  "fe99b8a11b16bb00",
+  "42561fd606212a56",
+  "ab5fcb425fdc6694",
+  "818008b4fe7154e2",
+  "33d578accd355de4",
+  "0033a61633a8b0af",
+  "a24c014e0f84a8ae",
+  "92e934fd643fb991",
+  "da0d4eefd7c8f2e5",
+  "7c8337d340d4cfe0",
+  "192d53545c8a0aa3",
+  "47c854824f3fd8e4",
+  "c0a1e85150485c73",
+  "00c4b4d280bf8be9",
+  "4f928f92b9f96a29",
+  "3f67e4f4af84d985",
+  "bf694272d4ddcf31",
+  "9d416fc48176cff9",
+  "91bacdcf24bb6969",
+  "405c512547e16a09",
+  "e1ee1757e340b3a2",
+  "a620514cffa13889",
+  "4d785849f9c17e17",
+  "f958598066464bf1",
+  "a3b7639db6638433",
+  "0cf6ab5f053b40f6",
+  "dd3cc90ab348b013",
+  "3a952c60777a8120",
+  "4c82e0b27a0fbeb7",
+  "490fc222866e8c39",
+  "0472bdffcc805e8d",
+  "2f30b0af095bfd74",
+  "f2e59ab02a6d32c0",
+  "085df77e7abab6fa",
+  "09c11996573c5b2e",
+  "7388b6c3c883af80",
+  "79bc62022c47a780",
+  "35b06664ad3733fd",
+  "a340b72787f5ec1e",
+  "a25500d8c0261b0a",
+  "664e4281cdd9ab57",
+  "043ea6b0d497d599",
+  "74fb7e324b0eac32",
+  "43833d7078c63974",
+  "40d9eb49187c0507",
+  "2337ae2fc3acbe4a",
+  "ce0030e464f65881",
+  "6bf376be4391a25c",
+  "20e6d514374c4d68"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 224,
+  "checked": 224,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/employee_survey_pledges_and_key_tasks.docx",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/pres_workshop_1363_d1.ppt",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/1363_adult_social_care_v1.ppt",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/1363_change___governance_v1.ppt",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/1363_childrens_services_v1.ppt",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "http://int.walsall.gov.uk/Portals/0/HR/newscourses/1363_economy_and_environment_v1.ppt",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/es2017"
+    ]
+   },
+   {
+    "url": "https://walsallsp.walsall.gov.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/404-error-page"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 22,
+  "plain-language": 22,
+  "deprecated-html": 8,
+  "resources": 49,
+  "images": 49,
+  "standards": 29,
+  "lighthouse": 5,
+  "link-check": 49,
+  "security": 7,
+  "third-party": 17,
+  "public-interest": 5,
+  "performance-resources": 11,
+  "tech": 7,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-05T16:45:10.919Z"
+}
