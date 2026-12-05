@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-05T15-43-49-051Z-f5517b",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-05T15:43:49.784Z",
+ "scanned": [
+  "d37d88ac2bf4a9d6",
+  "832eac4b9cd1702e",
+  "71aea485d7851000",
+  "40bfd6ed850fd472",
+  "5a0980799563beb6",
+  "c7681742f74c5f5d",
+  "223129f87a162306",
+  "9dff2c5433bc54d2",
+  "6ea5c171db776d15",
+  "d9adb55d31785234",
+  "408c5fabf3ec6678",
+  "3419afd6c64a8ff7",
+  "105161eb120d2ea5",
+  "5b3dc84d382af033",
+  "b6c55651e0b026b7",
+  "94560a5321e36638",
+  "5d6ff2ab28219ad5",
+  "fc31767a66e3303a",
+  "4ffaae8520bc8910",
+  "2d50d5648e5fc430",
+  "538e8bd5451b3218",
+  "ce509fe41fd3bd2a",
+  "37e54310f4cf5df9",
+  "824180dba1bcccb3",
+  "fcb8ace1fc8bd354",
+  "7a082604ca39146c",
+  "589ea26572ed9aae",
+  "556d617ae5afe1ac",
+  "c3d861fa0ed399c3",
+  "481fd0de9588bdb1",
+  "403342328516b761",
+  "6cd42a75782fc8a9",
+  "4c693810de284e3e",
+  "66023fab20bf7534",
+  "18647c05f4b38695",
+  "a8776f765802d23a",
+  "499cd7d6d78c96f3",
+  "01872f01caaab7ff",
+  "3619ab90015a71be",
+  "e1d5c6a749c78cfd",
+  "6c321324c587bac4",
+  "a89ab34842f70289",
+  "4f6dbfba6ab77e05",
+  "a353938f2c1746da",
+  "4f159110b86cd979",
+  "c9bd3341f9e568c2",
+  "df16d21273af2b41",
+  "1703b1d829f3046e",
+  "c2e6ed88caf839b7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 300,
+  "checked": 300,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.armedforcescovenant.gov.uk/armed-forces-community/service-families/education/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/community-standards-and-strategies/help-armed-forces-community/education"
+    ]
+   },
+   {
+    "url": "https://www.instagram.com/https://www.instagram.com/healthindependenceservices",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/greensquareaccord-volunteering"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/benefits/household-support-fund",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/council-launches-new-warmth-packs-walsall-appeal"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 30,
+  "resources": 48,
+  "images": 48,
+  "standards": 23,
+  "link-check": 48,
+  "performance-resources": 11,
+  "alfa": 25,
+  "deprecated-html": 5,
+  "security": 4,
+  "sustainability": 3,
+  "tech": 5,
+  "third-party": 9,
+  "lighthouse": 5,
+  "public-interest": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-05T15:56:24.769Z"
+}
