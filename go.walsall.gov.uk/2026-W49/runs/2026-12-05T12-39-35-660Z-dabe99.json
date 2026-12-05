@@ -1,0 +1,172 @@
+{
+ "runId": "2026-12-05T12-39-35-660Z-dabe99",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-05T12:39:36.809Z",
+ "scanned": [
+  "8eb27f73eea6adae",
+  "5344344b09e2fcd3",
+  "497591358683f736",
+  "b3999a85728aaf7d",
+  "f5fdd244e9e679f5",
+  "7d0de18136e30c8e",
+  "e1b78a4a5cc6ae90",
+  "fb83113174454a65",
+  "3d9732956a3bf0b7",
+  "db3a9d624396e4c8",
+  "5806b7520e0b2ef3",
+  "994973411bbe114d",
+  "3c64d8dc1478fafd",
+  "882c218091986133",
+  "3047e08d8e7d94fb",
+  "9a4cb544b6eb9618",
+  "b033fa25c8524a1b",
+  "6dbac182602d177e",
+  "abe51b6f3276d85f",
+  "65097dad018d2d68",
+  "70181274b418f7e0",
+  "8648231402114c74",
+  "cd79ca6746fb9685",
+  "3d9badf21849085a",
+  "72d3ac208efe084c",
+  "900c66d44125f03f",
+  "bb8c971d8c3bc089",
+  "d65c480d150f2600",
+  "ac02875151211675",
+  "59cb672dd8d4d314",
+  "89df4e702a007a0a",
+  "dcab6b93ff73e7e5",
+  "39220168b2a1e17a",
+  "f2f6cdb15e042cb6",
+  "99f767be2d6cd783",
+  "f9337ad68a69c7ed",
+  "f5f40a330df629ad",
+  "519992a2297a651a",
+  "a7c2994585372d93",
+  "c573ae0f167ed64c",
+  "ade3d269c7119782",
+  "183c9a6f47cc6176",
+  "ff38dab10d0bb330",
+  "5666e262de676a82",
+  "3622065f1b8ec9ec",
+  "da4e532ab510aa52",
+  "e5af7a2c24e9b3b4",
+  "7ab9475a9b17ddb5"
+ ],
+ "errors": [
+  {
+   "pageId": "12c334d9d8eb04d1",
+   "url": "https://go.walsall.gov.uk/newsroom/helping-local-communities-celebrate-ve-day-80-walsall",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/newsroom/helping-local-communities-celebrate-ve-day-80-walsall\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 167,
+  "checked": 167,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fthestreetlink.org.uk%2F&data=05%7C02%7CKiran.Brach%40walsall.gov.uk%7Ce2bbf37e17ee4a55096c08de26b1f142%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638990742899691088%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=hEJMFzYKQ5M9DfuFukegHHVZJgRRYlPF1T87ZmIVAd8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/residents-advised-keep-warm-and-well-cold-health-alert-issued"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstreetsupport.net%2F&data=05%7C02%7CKiran.Brach%40walsall.gov.uk%7Ce2bbf37e17ee4a55096c08de26b1f142%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638990742899729335%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=z89L2Y%2BDPfBcZSXw6EcaGJcJqKbVZ5%2B8%2Bs8VCuwRzsA%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/residents-advised-keep-warm-and-well-cold-health-alert-issued"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/seasonal-advice/cold-weather-alerts",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/residents-advised-keep-warm-and-well-cold-health-alert-issued"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities/parties/parties-bloxwich-active-living-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 24,
+  "deprecated-html": 5,
+  "resources": 47,
+  "images": 47,
+  "link-check": 47,
+  "standards": 18,
+  "security": 7,
+  "performance-resources": 14,
+  "alfa": 25,
+  "public-interest": 6,
+  "sustainability": 5,
+  "tech": 5,
+  "third-party": 11,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-05T12:52:54.000Z"
+}
