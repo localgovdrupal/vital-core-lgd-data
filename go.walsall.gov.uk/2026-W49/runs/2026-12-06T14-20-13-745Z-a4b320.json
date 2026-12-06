@@ -1,0 +1,167 @@
+{
+ "runId": "2026-12-06T14-20-13-745Z-a4b320",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-06T14:20:15.207Z",
+ "scanned": [
+  "a72fb82f63ce651c",
+  "b0cfa1a489597e58",
+  "408b0b5d9c5284e6",
+  "3203073f896a6c99",
+  "1a7479c4c65ac353",
+  "66463d5caf20ef83",
+  "886aadc564c0c9c3",
+  "92e17847eff2e552",
+  "b222c15d12b37ac4",
+  "7bda9c71943beeac",
+  "01461c4febfe72d0",
+  "e71fa2bfc8c69353",
+  "ba9ebc9f211fcfcf",
+  "bc10d8084fb1bebd",
+  "aa88213b4b79bbbc",
+  "16072ff7af798cde",
+  "7af2b77f1ca5d13d",
+  "490c9c4b7e7bdbe2",
+  "850505aacf18ef0a",
+  "c331f04c58e0059f",
+  "52686c732bf12b62",
+  "7cdc9ec1aab625ef",
+  "d83c221a975dce8d",
+  "859656c29779410d",
+  "1955d8e4c6b6901d",
+  "6124eddef9b652b4",
+  "645a2eb9d0040fd0",
+  "c66ede91cc3d8293",
+  "5c483df410ed3f4a",
+  "11ef97cd689d1dd2",
+  "c0c41624fb108e05",
+  "7ded88723beff7b1",
+  "439eb68efdbd53fd",
+  "5cee82fb25f3e53f",
+  "72e3476130a93d81",
+  "053a8a2b685e4c3c",
+  "e975a527027bad28",
+  "63f44a49446182c5",
+  "3f212ef27a51238a",
+  "5a155ec5f884989a",
+  "44d1143777fdae8c",
+  "753a781707307a43",
+  "5c52ad5b3fea6472",
+  "cf8707dc57cf289a",
+  "8cb9e97dbe752535",
+  "2866f1a5978d3365",
+  "c668e6b8ecff399a",
+  "788861b6bd8e7fa3",
+  "fdb0280022f7f8f4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 186,
+  "checked": 186,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/walsall-libraries/our-libraries/streetly-district-library",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/story-and-rhyme-time-streetly"
+    ]
+   },
+   {
+    "url": "https://hwrc.walsall.gov.uk/household-van-or-trailer",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/bins/find-household-waste-recycling-centres-tips/book-van-or-trailer-household-waste-recycling"
+    ]
+   },
+   {
+    "url": "https://hwrc.walsall.gov.uk/household-van-or-trailer/manage",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/bins/find-household-waste-recycling-centres-tips/book-van-or-trailer-household-waste-recycling"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/children-and-young-people/early-help/early-help-professionals/early-help-volunteers",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/council-recognise-efforts-childrens-services-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "resources": 46,
+  "images": 46,
+  "standards": 21,
+  "third-party": 17,
+  "link-check": 46,
+  "sustainability": 8,
+  "performance-resources": 14,
+  "alfa": 17,
+  "plain-language": 25,
+  "deprecated-html": 4,
+  "tech": 6,
+  "security": 3,
+  "public-interest": 4,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-06T14:31:10.741Z"
+}
