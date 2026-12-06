@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-06T16-35-10-499Z-94830d",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-06T16:35:13.261Z",
+ "scanned": [
+  "c1883495f864a13a",
+  "cc2ed3ec23c8190b",
+  "4eca59121671e856",
+  "e283c55b6039d591",
+  "406781e2469dbb58",
+  "8b466074d0bfa99e",
+  "4f8e2f8eddbc5832",
+  "d7acfe98d17d7914",
+  "91875020aece22fd",
+  "875c1e2044c343fc",
+  "95744063a2328c69",
+  "72abdde228bab2fb",
+  "4eb31a763ce19207",
+  "6674abe1edab711b",
+  "0614f0b11897e72d",
+  "caba539cac3806d5",
+  "3ec7d3b21db5e30d",
+  "c1071414bf08915e",
+  "c10c1e923d72f8fe",
+  "00864188304daf6f",
+  "7dcfe03c11ff060a",
+  "6cd79dc3f88f0cf4",
+  "82e3031f2a0f883c",
+  "a2ee4aac636aa09b",
+  "30eab0c9e02b589e",
+  "8ecbdd320dd4069b",
+  "5b1113b7d6ffb86c",
+  "4d58ecdc0bc16cb7",
+  "bb44f09426902b42",
+  "eb1c3edf99636289",
+  "14e24431a2c3d3e8",
+  "380d1ad77faada7e",
+  "defc408d13d60372",
+  "6d0e08e715ce39f4",
+  "2355931c36f110c3",
+  "0961ce685473d6c6",
+  "37f3fa166c55b208",
+  "c5f2756b7a1cef30",
+  "d7a5c1548f9954df",
+  "653bcafce13df792",
+  "5da69fbd29538492",
+  "fe29b02b60671c08",
+  "71b6e52d2fe85ca2",
+  "ef135faf5b51a5fd",
+  "374c6b0499131f42",
+  "191401fcc184f9ae",
+  "cde830af7b808b70",
+  "f3373a0fe056aa72",
+  "a29700b1f21e7e5c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 219,
+  "checked": 219,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://www.ucasprogress.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/post-16-transport-education-and-training-transport-policy-statement-202627/4-information-advice-and"
+    ]
+   },
+   {
+    "url": "https://get-information-schools.service.gov.uk/Establishments/Search?SelectedTab=Establishments&SelectedTab=Establishments&SearchType=ByLocalAuthority&SearchType=ByLocalAuthority&LocalAuthorityToAdd=&d=39&OpenOnly=false&startIndex=100&Count=285",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/schools-and-learning/find-school"
+    ]
+   },
+   {
+    "url": "https://mymaps.walsall.gov.uk/walsallboundarysolo.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/regeneration-and-investment/bloxwich-and-walsall-town-deal/apply-construction-skills"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 6,
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "plain-language": 25,
+  "standards": 27,
+  "performance-resources": 12,
+  "alfa": 24,
+  "tech": 3,
+  "third-party": 11,
+  "security": 3,
+  "public-interest": 3,
+  "lighthouse": 6,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-06T16:45:17.688Z"
+}
