@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-06T08-50-22-421Z-518973",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-06T08:50:23.421Z",
+ "scanned": [
+  "f7bc15f92a1aa840",
+  "e7213ca57f6a48e6",
+  "5fad696e91cfdb71",
+  "8895e1ea8da35f8d",
+  "47f329cab5cabd03",
+  "e05eb4a122d92e7e",
+  "dd346b201cbd3e84",
+  "296d094728f72abc",
+  "d293d2ef5d027370",
+  "3c9a5379d64578d3",
+  "acd6b7c3c1a6e7a2",
+  "4d2971e52ff7ed53",
+  "bc1d9e77f785de70",
+  "bb48209ee504e3b8",
+  "c67ca355aed14d60",
+  "a1c34af5e14fbc00",
+  "4933759d509eeb0a",
+  "b15bd770a2c10acd",
+  "fad88bf6413fe20e",
+  "d6063e9f10ad63ba",
+  "ab8f53fdfa89bbb6",
+  "626176fa4b7f728e",
+  "476b72d3c6c95566",
+  "c7b6696daf28990c",
+  "c1dd5f7fddf766ed",
+  "88f0dec54398eb23",
+  "0b5dcb82025a8fba",
+  "7c995cd666fc8663",
+  "7b9652d62f269269",
+  "31257d78ff19ce46",
+  "9e464bd15f4e373f",
+  "fff44617524f14f2",
+  "53bfce69f6c4107e",
+  "0da11e523507ee77",
+  "80ae0e15b04348ef",
+  "b77e3e86e3721f54",
+  "eec967214b758725",
+  "1ef8fee48f0dfb2b",
+  "922d30820a411b76",
+  "e20f80e56bccd15e",
+  "79cbc6aa18b8b31d",
+  "62354eb7d34ff710",
+  "2d7c4fad68646960",
+  "5d10b18357f51ad4",
+  "d7f068452ca5ca2a",
+  "074af5f7d8b0e794",
+  "43b68b08e106c28c",
+  "7b2220cc293fc776",
+  "32291994587b8a93"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 250,
+  "checked": 250,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fsport-and-leisure%2Fcentres&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7C95ab9aa3bb1f4e49518f08de3e3dc041%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639016632147911003%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cu71TYUlc3Euv56XrqW1%2BWTQUwh6avPlG1tdEKuc2c8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/2025-festive-opening-times"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "plain-language": 26,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "standards": 24,
+  "third-party": 9,
+  "alfa": 16,
+  "tech": 1,
+  "deprecated-html": 5,
+  "public-interest": 5,
+  "performance-resources": 7,
+  "security": 7,
+  "sustainability": 3,
+  "lighthouse": 7
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-06T09:03:32.297Z"
+}
