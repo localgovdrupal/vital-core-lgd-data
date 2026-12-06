@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-06T12-39-48-453Z-a1bd0e",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-06T12:39:49.354Z",
+ "scanned": [
+  "2709e4a7d00a096c",
+  "b8c70152d8a5b740",
+  "0965e097592a31a7",
+  "7c982bdf9f0ada3e",
+  "cfa9ea4efb1f9b82",
+  "cf7364da09728ffb",
+  "20534af900ea71c9",
+  "ab7d3a80d952112e",
+  "5ad93b9c234a0c22",
+  "a7b566378f0fd1f3",
+  "531175de22b3635a",
+  "1d1b94342caa27a3",
+  "2457be1fb6976d8b",
+  "ae0a3112625d3bf7",
+  "165af2f33a1f22e5",
+  "8229d049d2cacaac",
+  "2cf14dfeb4d4c8f7",
+  "40891a533819ef67",
+  "a8a1256190c2ab58",
+  "6c4eaa64965f52d8",
+  "f5babd10d259b262",
+  "518af9e6f7851c47",
+  "fd6161d60863144d",
+  "0558f9d6aa54047c",
+  "b718cc135e5f3b2a",
+  "3a89502cc9519d0d",
+  "d6340ab98be5c2f2",
+  "df6133b97bc5b73e",
+  "d7475fd36698c76f",
+  "3955264d35aead73",
+  "7facb5dbef2bbcf7",
+  "b15059ab94f45515",
+  "fba720deb8707e35",
+  "bf2420728ad29072",
+  "d9666e3d9c5f27b7",
+  "4d156f3285aeb9f2",
+  "982a0456980d7980",
+  "f73d497c4a58601c",
+  "1edb604a68e387bc",
+  "a7f3a8f457a3d8ae",
+  "a59b26f34bfd8992",
+  "232c5cf9622cf622",
+  "ae7ba8b48ab5b61e",
+  "5b0a8875c2407c68",
+  "f9563644a744a4af",
+  "cd437dc3d6ab5bb2",
+  "f213ef55a18cc2be",
+  "1c731ceb6ff75765",
+  "3f71726d7d46a711",
+  "46963d338df559cc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 172,
+  "checked": 172,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.walsallsexualhealth.co.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/walsall-healthcare-trust-walsall-integrated-sexual-health-services-wish"
+    ]
+   },
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/walsall-libraries/our-libraries/streetly-district-library",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/story-and-rhyme-time"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchwalsall.co.uk/volunteer",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/healthwatch-walsall-volunteering"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 26,
+  "plain-language": 28,
+  "resources": 49,
+  "images": 49,
+  "standards": 22,
+  "security": 7,
+  "third-party": 14,
+  "link-check": 49,
+  "sustainability": 6,
+  "lighthouse": 6,
+  "performance-resources": 11,
+  "deprecated-html": 3,
+  "public-interest": 5,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-06T12:53:23.616Z"
+}
