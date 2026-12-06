@@ -1,0 +1,162 @@
+{
+ "runId": "2026-12-06T10-43-43-050Z-153bd0",
+ "week": "2026-W49",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-06T10:43:43.947Z",
+ "scanned": [
+  "7532a7ab9f868287",
+  "5d8f3034be4729c3",
+  "a32b7aa1f5b1d0bb",
+  "27375e899ba89ca3",
+  "61f548a7134df1d1",
+  "5bc4800f1da21b8a",
+  "8ed29ed02219c50e",
+  "737296ffd8a3afe3",
+  "c1a08191c190b30a",
+  "8c67a4794bb8d0db",
+  "13797229ccb6be6b",
+  "78140fbbd001e29c",
+  "2dafc2094a5aa2a9",
+  "5045b34a013085b5",
+  "1a422cd774346b63",
+  "e090bcc501cbe948",
+  "b67c2b8e181c109b",
+  "044e0c1ddf1d8e30",
+  "d446d10bec0d67b7",
+  "b4ec599c60729a65",
+  "5ce4c15e56e40cfd",
+  "1546c40ffdbff64e",
+  "4eaa714706fca4b4",
+  "51ef35e6f22b7d88",
+  "d6b9226142e60a8c",
+  "d429ab2d1b818ab6",
+  "962889d551b2200a",
+  "01112d41c78c43a9",
+  "783745c18fb931f3",
+  "931205a0bdc1ad70",
+  "9ee43c3b23d2477a",
+  "6863a2cc8bc83f04",
+  "2a72241e6dec0f44",
+  "a0dff4ccb6e0f42d",
+  "f1aee47161dbe054",
+  "9868e3cbc95a7c7a",
+  "77ee4f6f11237955",
+  "9b0a3bb8ccfb06ed",
+  "ebb203b253a66e4e",
+  "5cec1676ce57707b",
+  "1bdefd3143ef6b28",
+  "3f82ef6354c6a9bd",
+  "3306f5a9f5e6ad72",
+  "35c2209cf56be944",
+  "89eddbec726108b5",
+  "3704476c71f67191"
+ ],
+ "errors": [
+  {
+   "pageId": "7c982bdf9f0ada3e",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fdecision-making-in-walsall-borough%2Fblack-country-executive-joint-committee%2Fblack-country-executive-joint-committee-meetings%2Fblack-country-executive-joint-committee-reports-and-minutes-18-february-2015&rating=Ok&title=Black+Country+Executive+Joint+Committee-Reports+and+Minutes-18+February+2015",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fdecision-making-in-walsall-borough%2Fblack-country-executive-joint-committee%2Fblack-country-executive-joint-committee-meetings%2Fblack-country-executive-joint-co"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 179,
+  "checked": 179,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fswitchtogether.co.uk%2Fsolar-and-battery%2Fwalsall&data=05%7C02%7CRajvinder.Bains%40walsall.gov.uk%7Cd99b90c608e54aad6ad908de67dfc0fa%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639062407936768665%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=I18Lri80JkTdJhZBNRNaP9TNXJs%2BLKPYrX9WfnnKf1k%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-council-partners-switch-together-support-greener-home-upgrades"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/in/walsall-works",
+    "status": 999,
+    "reason": "HTTP 999",
+    "foundOn": [
+     "https://go.walsall.gov.uk/walsall-works/support"
+    ]
+   },
+   {
+    "url": "https://workwise.networkwestmidlands.com/Home/Step0",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/walsall-works/support"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "alfa": 26,
+  "resources": 45,
+  "images": 45,
+  "link-check": 45,
+  "standards": 21,
+  "sustainability": 2,
+  "plain-language": 21,
+  "third-party": 11,
+  "security": 2,
+  "tech": 10,
+  "performance-resources": 6,
+  "lighthouse": 5,
+  "deprecated-html": 2,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 1,
+  "timeout": 1,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-06T10:56:21.029Z"
+}
