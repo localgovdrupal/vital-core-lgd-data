@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-07T23-21-34-974Z-7babba",
+ "week": "2026-W50",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T23:21:35.466Z",
+ "scanned": [
+  "c2de984016471364",
+  "5702dc5ce890bfa9",
+  "4ee66a1362bb964c",
+  "d42d19f12d2c39a1",
+  "da93d79166390166",
+  "28c89ddc15ee1cc5",
+  "81bd5e80df1d042e",
+  "6ab587cc48421228",
+  "f93f39194c1896c2",
+  "5d8202a08d8c565b",
+  "4e8935c8976e3765",
+  "01fdb23a7c512f3a",
+  "9549fa19a9558598",
+  "e62cb218830639d5",
+  "e33217b1f476079d",
+  "a3e7bc1551ad5ec9",
+  "0ce5a027a11e171c",
+  "3e7ee1ae4c1500bc",
+  "c1c81451362863a0",
+  "20352569801bbeb1",
+  "0aea0b00496b9f6a",
+  "8aea76b2f32f988e",
+  "14f7f1b120707aac",
+  "57b2a88c8a57ac62",
+  "315f770b401543b2",
+  "b7df8390b85f5cf6",
+  "9d1429d06b9182b9",
+  "3cd3fecd8eb57838",
+  "8f185056c5132f3b",
+  "bb973be33b6c44f1",
+  "8ec11588091fb833",
+  "e34459661f928b3f",
+  "76026204b4621c11",
+  "e2b2257cbd5f6745",
+  "bc0ebdfc6e6cfb45",
+  "f72ab7c0e2d6f368",
+  "98b879e7da74b860",
+  "e3baff799c645e62",
+  "0f0f61285458fd25",
+  "d0fb3ed0961508f7",
+  "412da9b9548cd740",
+  "386c241b9a60fc36",
+  "7d3f77a4c2f72b2d",
+  "ba72b0ab419dd5f9",
+  "c3667da12dfd7240",
+  "9e7256088100996c",
+  "ad6923581ffcc284",
+  "be16df9b2aecf2ad",
+  "f7532123e3dc5fa7",
+  "0f373fcecc8dca11"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 565,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "http://www.richardhouse.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/support-children-and-families"
+    ]
+   },
+   {
+    "url": "http://www.awardsforall.org.uk/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/travel-plans/school-travel-plans/school-travel-plan-funding-opportunities"
+    ]
+   },
+   {
+    "url": "https://web-content-api.hackney.gov.uk/wp-content/uploads/Sustainable-Travel-To-School-Grants-application-form.doc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/parking-streets-and-transport/travel-plans/school-travel-plans/school-travel-plan-funding-opportunities"
+    ]
+   },
+   {
+    "url": "https://www.hackney.gov.uk/more-us/+442083564970",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/more-us/contact-us"
+    ]
+   },
+   {
+    "url": "https://www.sih.org/our-homes/supported-temporary-accommodation/bethany-house/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/housing/homelessness/help-if-youre-homeless-or-rough-sleeping/find-somewhere-stay-tonight"
+    ]
+   },
+   {
+    "url": "https://www.london-fire.gov.uk/safety/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/community-safety-and-crime-prevention/emergency-planning-and-response/civil-protection-emergency-planning-and-response"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 24,
+  "resources": 50,
+  "images": 50,
+  "lighthouse": 4,
+  "link-check": 50,
+  "alfa": 25,
+  "standards": 26,
+  "third-party": 11,
+  "sustainability": 5,
+  "security": 4,
+  "performance-resources": 16,
+  "deprecated-html": 8,
+  "public-interest": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 5,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T23:29:03.060Z"
+}
