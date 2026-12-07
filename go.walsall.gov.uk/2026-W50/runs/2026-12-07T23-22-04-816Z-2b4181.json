@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-07T23-22-04-816Z-2b4181",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T23:22:08.575Z",
+ "scanned": [
+  "48c381dcda42a8c2",
+  "f78a21f3ae471f20",
+  "d6d8bb35868b9782",
+  "1c77f72518a70652",
+  "59391c278bd17999",
+  "26b6fbc4acb834d3",
+  "9880ee40c2821d0e",
+  "87fad27ede735236",
+  "b8c35d258a5f168a",
+  "54e5544b5efcd100",
+  "3e155ad81316c87c",
+  "44f3b2a675511994",
+  "446eeb1098c09ef3",
+  "4f8abc753e7e6d42",
+  "22631b01505d6cb8",
+  "ddd183819425d507",
+  "a2ca48b18045a57f",
+  "3de67e9fb40a7e53",
+  "62bce95f43572de0",
+  "26e384a3aecff274",
+  "9b54b963176c54ad",
+  "3c6a3b074613cd03",
+  "17a18eccd1ad2fc5",
+  "a2447ee327612655",
+  "eeb2071a52124d02",
+  "2b1e160c0a698583",
+  "b9ef508a9fe5f6a5",
+  "6c887b33e5affa58",
+  "50e68192b6cecf98",
+  "eb80de0af5ecbd0c",
+  "fa2de99d0229de94",
+  "f25922c0f6e75896",
+  "6d09300ed4df13d4",
+  "d531369d63056ad3",
+  "00b5da1517b59dae",
+  "a4b122accb13cd66",
+  "d2af7412dfa901c1",
+  "aa83ab3c08cda405",
+  "7804702d14bdd06a",
+  "d533b716f0ea7e38",
+  "79e0083871d9fb1b",
+  "c1f971aac7875f4c",
+  "9164326606932221",
+  "c9cf3fec0df916fd",
+  "eebe6ac88a47d48d",
+  "e0f753adbf307a3e",
+  "f73acc6da0df1b4f",
+  "5104a8d41f5610ad",
+  "41ded4c881d6ce75",
+  "ea9da005e280f20f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 215,
+  "checked": 215,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.walsall.gov.uk%2FPSPOwalsall&data=05%7C01%7CRebecca.Morris%40walsall.gov.uk%7Ccec9ce2691ca4b4d882108db5e223e26%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638207273720658406%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=L63ZVvwOp50ON6XAIcoeFrp3LEq6yP0HAzu%2BIk88Rg4%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/residents-encouraged-participate-walsall-town-centre-pspo-consultation-extension"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 22,
+  "resources": 50,
+  "images": 50,
+  "security": 8,
+  "link-check": 50,
+  "performance-resources": 11,
+  "standards": 24,
+  "third-party": 12,
+  "public-interest": 5,
+  "sustainability": 4,
+  "alfa": 26,
+  "tech": 5,
+  "deprecated-html": 2,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T23:33:50.620Z"
+}
