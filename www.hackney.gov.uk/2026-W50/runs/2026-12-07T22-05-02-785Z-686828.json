@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-07T22-05-02-785Z-686828",
+ "week": "2026-W50",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T22:05:06.032Z",
+ "scanned": [
+  "f9fb1bf9770d47c6",
+  "9fddafea454e356d",
+  "c610f0c9289f806f",
+  "179052110b63c632",
+  "9910e99fd864468e",
+  "e45ba39de6f28052",
+  "174cb368a9ebe21b",
+  "ee4bbc69987d72c6",
+  "0fe5908c16817a66",
+  "3421a54fa0f364a4",
+  "547d742aaec22b18",
+  "f0acf6dda243b813",
+  "943c26a0fd5026fb",
+  "31200e87c94c3c96",
+  "1dde517d52aa69c2",
+  "e41ab6eada27d1a1",
+  "4f777b28c98b745f",
+  "b01bd1c753008ffa",
+  "d6faaa6a89da73cb",
+  "33832b4a7c141d4e",
+  "8c117eee787ebe12",
+  "81a574060039faf0",
+  "9b1f35e590947206",
+  "238d50523f7c1df5",
+  "650becc91c7a8754",
+  "35d10ed2c172833c",
+  "ebedaf4cfbbf79dc",
+  "f4b1cf93b8052b42",
+  "0cab4ecc82b50a88",
+  "d8126ce3ecaef997",
+  "dc9948a66aac2a1d",
+  "a2dd07ab94460bcc",
+  "38c9a14a1003dff7",
+  "089fe9813ef3edc4",
+  "e647cd13309ce507",
+  "184ee8c3d37797ef",
+  "c7a7853c4b6b7e5d",
+  "84c335bf4c1d0c1f",
+  "9cbd0ab8ec05ecb0",
+  "26ea0edf88760f90",
+  "d57930e51e6b2a5b",
+  "3eeff22bef250eb7",
+  "01a524492e6bae49",
+  "a23d6fbce489db19",
+  "f2679cb3a9a28b42",
+  "490df0ca0284d4c6",
+  "a7b85b3df0589ab5",
+  "953a443ad317252b",
+  "db88a81f029d3f6e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 576,
+  "checked": 500,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://webarchive.nationalarchives.gov.uk/20130107105354/http://www.dh.gov.uk/en/Publicationsandstatistics/Publications/PublicationsPolicyAndGuidance/DH_094346",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/deprivation-liberties-safeguards"
+    ]
+   },
+   {
+    "url": "http://webarchive.nationalarchives.gov.uk/20130107105354/http://www.dh.gov.uk/en/Publicationsandstatistics/Publications/PublicationsPolicyAndGuidance/DH_095895",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/mental-health/deprivation-liberties-safeguards"
+    ]
+   },
+   {
+    "url": "http://www.lgo.org.uk/",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/children-and-families/childrens-social-care-complaints"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 23,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "performance-resources": 13,
+  "plain-language": 19,
+  "tech": 6,
+  "standards": 24,
+  "third-party": 9,
+  "deprecated-html": 4,
+  "public-interest": 8,
+  "sustainability": 5,
+  "security": 2,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T22:12:20.636Z"
+}
