@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-07T17-37-40-517Z-c60b1b",
+ "week": "2026-W50",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T17:37:44.981Z",
+ "scanned": [
+  "c891b9db83fa7633",
+  "69967671e7501f35",
+  "92374af7ba8b61d6",
+  "88ba04b5d11baac3",
+  "343542640131b618",
+  "e19343191d405a7f",
+  "9b4e733e9c094c7f",
+  "e70d5b612e08eb08",
+  "8199b2543987adf0",
+  "5883e2c05d4af730",
+  "b00e7a9b4437ef00",
+  "01655936e1453676",
+  "118d0f9ce13578f3",
+  "52d26b17ae7ca0bc",
+  "d6a32b44b8fe22e7",
+  "4d9407637e2a6dd1",
+  "7fe1cfa080bba893",
+  "8e2e5d414ac72375",
+  "b714ef69ec536986",
+  "7780abcf0d1a565f",
+  "6c239ad064dab581",
+  "b45bc4a9b167feec",
+  "2e6993c5094f77cb",
+  "d11d9ec47be02448",
+  "16f5b215dd98155d",
+  "25b5c06da8850a31",
+  "1dc17ae7bee4504b",
+  "7010b2e9296ff4fc",
+  "7b1d57758f93334c",
+  "be93d82bfa7c9ed3",
+  "3910a5ed83681f93",
+  "da689a15f10dbe1d",
+  "4e154bd858e54187",
+  "76ff2563e6ae4de1",
+  "802869dc1398ceb4",
+  "d8102fa5e1fa86ad",
+  "e896e935030d051a",
+  "96aa3b2b638d6709",
+  "79e9d1ccb0067068",
+  "ad2411349c1f8c85"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 142,
+  "checked": 142,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/node/4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/occupational-therapy-and-equipment-helping-you-stay-home"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/money-employment-and-training-directory/national-careers-service"
+    ]
+   },
+   {
+    "url": "https://lbc-app-w-corpwebsite-p.azurewebsites.net/births-deaths-marriages-and-citizenship/contact-croydon-register-office",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 38,
+  "alfa": 19,
+  "resources": 38,
+  "images": 38,
+  "link-check": 38,
+  "plain-language": 16,
+  "standards": 17,
+  "third-party": 11,
+  "sustainability": 6,
+  "public-interest": 3,
+  "tech": 6,
+  "security": 4,
+  "deprecated-html": 2,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 38,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T17:41:34.964Z"
+}
