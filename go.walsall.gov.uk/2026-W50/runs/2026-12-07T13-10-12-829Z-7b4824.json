@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-07T13-10-12-829Z-7b4824",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T13:10:16.207Z",
+ "scanned": [
+  "be0428aaa96a8d72",
+  "0018869ca6c189d2",
+  "a469d2602d7fc507",
+  "5e5b8b95d227d6f9",
+  "435797d9df000eb5",
+  "ec4222e045140ec6",
+  "088ac8b6f2a07ba3",
+  "c23d466f76cdf871",
+  "1fb6050fa996fd51",
+  "493475452e7966a8",
+  "79a00c32239b7ce8",
+  "f68bcb8eddf3f9b9",
+  "b9f0c2ed33b5f4e3",
+  "964d57cbd38ef7a5",
+  "19afc6ddc1aa2792",
+  "11b0de67248bdef3",
+  "c31df5b6fd671592",
+  "4d4424d4ec294919",
+  "00553e9b3a4daa04",
+  "b27f72c68c23ff7c",
+  "db202d0dd3d6ba4b",
+  "65eda9e247c032af",
+  "88fee5129c5ae10d",
+  "b78e330148d4af2b",
+  "47e3c04f4b2787fa",
+  "26cd459b1729b142",
+  "f7c4e38df134e8b7",
+  "01b6bac442b48442",
+  "e602ba56252331f8",
+  "cfe638178052831c",
+  "1b5d04c9dd8e3c85",
+  "c6c7d1264b42c1dd",
+  "75fa45c99cc7b242",
+  "fa669e11a94723d2",
+  "5a086a626dd1f15e",
+  "9e559c1dcb35ed41",
+  "db7571e1c4aceefe",
+  "913be6bdd2d573d8",
+  "d3291e3e54db0d4c",
+  "7a740fb197aefeac",
+  "0081857bb44af9dc",
+  "4e70c235e3633328",
+  "7b225f6f9aad140d",
+  "e121191e120af90a",
+  "dfba7031ec6af615",
+  "3c7ab04c21ec7a26",
+  "b1c933e7d5602231",
+  "6d3f7dfadb026a09",
+  "d80a80d6ffa98818"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://go.walsall.gov.uk/",
+    "reason": "homepage"
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-society-artists-celebrates-its-75th-annual-exhibition&rating=Poor&title=Walsall+Society+of+Artists+celebrates+its+75th+Annual+Exhibition+",
+    "reason": "page-family:feedback-form"
+   }
+  ],
+  "selected_in_batch": 2
+ },
+ "linkCheck": {
+  "total": 247,
+  "checked": 247,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://journeyplanner.networkwestmidlands.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/parking-and-travel/travel-and-transport"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fyour-council%2Fdecision-making-in-walsall-borough%2Fwalsall-councils-policy-framework%2Fcorporate-plan&data=05%7C01%7Crebecca.morris%40walsall.gov.uk%7Cf5abfcd1907e4d42c11608dad7a75ae8%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638059411143628633%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C2000%7C%7C%7C&sdata=q7dvqUbhvaPR4M7kJaRxFuoGbtgMOejsJUiHk299KBg%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-council-sets-out-its-budget-202425"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 23,
+  "resources": 47,
+  "images": 47,
+  "lighthouse": 8,
+  "link-check": 47,
+  "performance-resources": 12,
+  "deprecated-html": 7,
+  "standards": 27,
+  "alfa": 22,
+  "public-interest": 1,
+  "sustainability": 4,
+  "tech": 5,
+  "third-party": 13,
+  "security": 2
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T13:22:52.265Z"
+}
