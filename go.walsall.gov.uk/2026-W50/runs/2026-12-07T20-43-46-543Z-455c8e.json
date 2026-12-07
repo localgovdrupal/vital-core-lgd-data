@@ -1,0 +1,158 @@
+{
+ "runId": "2026-12-07T20-43-46-543Z-455c8e",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T20:43:47.948Z",
+ "scanned": [
+  "2aafe6634df4f839",
+  "7f328daf45e6404d",
+  "6267a8637929ba1b",
+  "235d94068b18964f",
+  "48462242ecbfdc06",
+  "72b06d5cb40180ad",
+  "1bfbe5be737898a2",
+  "ecd47363f8b505f3",
+  "c15fe3a9d248cace",
+  "1e1f44bf157301e4",
+  "f6e8894e5e6ea4f5",
+  "df4ebe2f0d89ee0f",
+  "4e00a6688762f76c",
+  "b4e16f614b12be86",
+  "291e294e83660654",
+  "8f877139e881f34f",
+  "22a912e493956fe0",
+  "ee74a1fe8e90e2f8",
+  "ecd59b56dc4c5ac2",
+  "b08a02005c29c707",
+  "cf4041b78e0b889d",
+  "92be1ae463c16c64",
+  "7854cb6063b7e3d2",
+  "4837844530c31c9e",
+  "c66bde1eced59820",
+  "777fd77a346d21a5",
+  "5fc79edd240c1a97",
+  "267558e4b3ca1ec8",
+  "00e1ada781e40a21",
+  "256cd4e99267f71c",
+  "64a05aae17f81866",
+  "0f3c2287e6c85282",
+  "07f2c4040bf14e8c",
+  "e6d4532a5b2ae81e",
+  "3d7d3e6ad87c0c96",
+  "64560e4965d8f3f8",
+  "25124b049c018116",
+  "8e0bc494b2bb232b",
+  "498bfc93403558d9",
+  "7cef57664f0b6ff4",
+  "c9f02f419ff5f0ce",
+  "db55418409fc976b",
+  "1c2e7d48016beda8",
+  "be9707d55c11ead0",
+  "53707e31ef770a46",
+  "e7686d39350adb62",
+  "ffded55a45e14a7f",
+  "e079961d97023dcc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 201,
+  "checked": 201,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/pool-inflatable-fun-session-oak-park-active-living-centre-4"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.walsall.gov.uk%2FNaturalEnvironmentSPD&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C05ff15d54e584fedd88508deb67ef93c%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639148853632744551%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=axGapqNWatp%2BjDIG%2BCwBgYuXbBx5IP8cjAgxYeGqcrM%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/draft-natural-environment-supplementary-planning-document-spd-have-your-say"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/centres/darlaston-swimming-and-fitness-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 24,
+  "resources": 48,
+  "images": 48,
+  "standards": 28,
+  "security": 7,
+  "public-interest": 4,
+  "third-party": 10,
+  "lighthouse": 6,
+  "link-check": 48,
+  "plain-language": 23,
+  "deprecated-html": 5,
+  "performance-resources": 13,
+  "tech": 3,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T20:53:52.508Z"
+}
