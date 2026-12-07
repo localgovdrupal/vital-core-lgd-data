@@ -1,0 +1,237 @@
+{
+ "runId": "2026-12-07T20-43-47-219Z-e51705",
+ "week": "2026-W50",
+ "domain": "www.hackney.gov.uk",
+ "canonical": {
+  "origin": "https://www.hackney.gov.uk",
+  "configured": "https://www.hackney.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T20:43:47.574Z",
+ "scanned": [
+  "6df39ad67782df96",
+  "b95d9a603e363369",
+  "20368d829b0e77ae",
+  "3f6d568dd86565a6",
+  "355bea630dba65a6",
+  "c855ddda5ca50557",
+  "607f67fe68f35f42",
+  "2febc8bcf14f499a",
+  "74d2d89e087283f9",
+  "e9d1cc8742b2c69b",
+  "157bfcd70484c841",
+  "74e111240feb83b5",
+  "03b25806bfba365f",
+  "674948c673a142c0",
+  "bfae1f8b357913ce",
+  "7f5984aae4143017",
+  "21bb14df6f07c30d",
+  "3a975909cd5834a7",
+  "3acdd47c85577f6c",
+  "b2285c2df798a32a",
+  "52247776b0d5aab5",
+  "2394701c5deba6ff",
+  "7490a25b76226711",
+  "e56f53bc109e311c",
+  "895a3ee144af8b42",
+  "444332761d8d3366",
+  "7df77a4854b9fe9b",
+  "e086e17a960015d2",
+  "1f95b8182798c7b3",
+  "982d92ce0da3883e",
+  "1587c59b395afbd5",
+  "8fb0814f83d98175",
+  "ce1c04a1699961dd",
+  "13c59ab89e98931f",
+  "f0d0cb8743864b0d",
+  "1322d48bf5b6cc0b",
+  "83dbe1fb616334cf",
+  "54e36a4beea57a60",
+  "9a7d3976469998d3",
+  "626722985ce8e6fe",
+  "76baafeeb1659363",
+  "76d86718668b74ed",
+  "44677a91e65edf34",
+  "2d0177946b47b34d",
+  "116911aaa11e99f7",
+  "d9517652d25317e9",
+  "b8ddafa05dc976a6",
+  "05dffe008c389835"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 695,
+  "checked": 500,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://olioex.com/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://www.hackney.gov.uk/rubbish-and-recycling/other-ways-reduce-reuse-and-recycle/ways-reduce-waste-and-reuse-items"
+    ]
+   },
+   {
+    "url": "https://www.hta.co.uk/services/planning",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/hackney-building/where-hackney-building/hoxton-west"
+    ]
+   },
+   {
+    "url": "https://bsky.app/profile/greenerhackney.bsky.social",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/rubbish-and-recycling/other-ways-reduce-reuse-and-recycle/repair-events-and-clothes-swaps"
+    ]
+   },
+   {
+    "url": "http://www.map.hackney.gov.uk/Find-My-Nearest-Internal/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/make-planning-application/submit-planning-application/submit-your-planning-application"
+    ]
+   },
+   {
+    "url": "http://mginternet.hackney.gov.uk/ieListMeetings.aspx?CId=125&Year=2012",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/planning-and-building/make-planning-application/submit-planning-application/submit-your-planning-application"
+    ]
+   },
+   {
+    "url": "http://www.map.hackney.gov.uk/Find-My-Nearest-Internal/?CAT=CM03|CM02",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/health-professionals/health-advice"
+    ]
+   },
+   {
+    "url": "http://www.cityandhackneyccg.nhs.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/health-professionals/health-advice"
+    ]
+   },
+   {
+    "url": "http://www.healthwatchhackney.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.hackney.gov.uk/health-and-social-care/health-professionals/health-advice"
+    ]
+   },
+   {
+    "url": "https://www.islington.gov.uk/benefits-and-support/cost-of-living-support/household-support-fund",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/applying-extra-financial-help-council/get-help-crisis-and-resilience-fund"
+    ]
+   },
+   {
+    "url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/cost-of-living/household-support-fund.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/council-tax-and-benefits/applying-extra-financial-help-council/get-help-crisis-and-resilience-fund"
+    ]
+   },
+   {
+    "url": "https://www.teensagainstabuse.org/index.php?q=controlWheel",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230329102040mp_/http://claudiajones.org/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   },
+   {
+    "url": "https://web.archive.org/web/20230329102040mp_/https://www.hackneyicare.org.uk/kb5/hackney/asch/service.page?id=xKLqkZIEk2o",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.hackney.gov.uk/community-safety-and-environment/domestic-abuse/domestic-abuse-support"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "standards": 25,
+  "lighthouse": 9,
+  "link-check": 48,
+  "sustainability": 5,
+  "alfa": 29,
+  "security": 6,
+  "third-party": 14,
+  "plain-language": 25,
+  "public-interest": 3,
+  "performance-resources": 13,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T20:55:02.582Z"
+}
