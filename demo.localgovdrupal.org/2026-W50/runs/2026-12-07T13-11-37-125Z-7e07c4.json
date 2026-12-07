@@ -1,0 +1,172 @@
+{
+ "runId": "2026-12-07T13-11-37-125Z-7e07c4",
+ "week": "2026-W50",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T13:11:38.341Z",
+ "scanned": [
+  "0a25dcecbeb68acf",
+  "b2eae2fb738fbf4c",
+  "632ed1c48f23d9fd",
+  "f3267a274a4d96e3",
+  "21b50b6081ad43a9",
+  "4fda69095aa84d3a",
+  "0e109b47cd0e1c17",
+  "613d283b898e936d",
+  "1f2958623661450d",
+  "bbf981725f71e5b8",
+  "05fa5b9f29cccacc",
+  "65f5cb1838fa8d13",
+  "4144e2c5c128807e",
+  "c8c34cfb2180af5e",
+  "1ec840e7d34a0a0e",
+  "e671c785b08eb06c",
+  "9989a1bc4bff1f5b",
+  "42f82062dc363271",
+  "c2250dfeb64a0a60",
+  "65e2d19e8629cbd4",
+  "cb6fdb1f41179d87",
+  "8e24df8eb5bf04a3",
+  "d877a4e9429433fd",
+  "371000e793cc173f",
+  "988ff955536711ab",
+  "b4428e2b32392eba",
+  "849999029790143b",
+  "2bd5d59de56da8a7",
+  "d3bbc813da23c60b",
+  "a2fbf26fe358937b",
+  "d53c09f78cd5b788",
+  "4472a1ab1066d245",
+  "12fefeabbb70a786",
+  "f97eb2cd58032a7f",
+  "79efcecc283c0ac7",
+  "a4f253815253fc23",
+  "c8a17847bc04441a",
+  "08b2d582d2ed4a8a",
+  "feaf599c280da03b",
+  "b3267d02bfc1bbe6",
+  "6b4d785a3a08bea2",
+  "6edab847a5e75331",
+  "ed92d4eaf63b1076",
+  "7fad6ac2f6b79065",
+  "a0e6e9c4b04579cb",
+  "64d1298a5dfbea3c",
+  "4687a1345935478f",
+  "5ad7e6539e456900",
+  "8d7e16969ad7fc02"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://demo.localgovdrupal.org/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 160,
+  "checked": 160,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities/basketball",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/contact-support-team"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/apply-blue-badge"
+    ]
+   },
+   {
+    "url": "https://test.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "security": 4,
+  "lighthouse": 8,
+  "link-check": 47,
+  "alfa": 22,
+  "plain-language": 28,
+  "deprecated-html": 4,
+  "standards": 18,
+  "third-party": 11,
+  "tech": 6,
+  "performance-resources": 11,
+  "public-interest": 4,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T13:16:54.048Z"
+}
