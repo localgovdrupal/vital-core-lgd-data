@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-07T22-05-14-819Z-65eb9f",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T22:05:16.856Z",
+ "scanned": [
+  "7388dc13a5b0e8c5",
+  "7950293e297760bc",
+  "fdd12d87fbb14366",
+  "e8a4a03c6ac9c6eb",
+  "9eb3df49c6f5276b",
+  "72389c51219b55d7",
+  "bc36e575230a3e35",
+  "a9b98dc7c11eb852",
+  "108066b86f4755d9",
+  "3ed4eaee4c8d8893",
+  "f8939719eb454ef4",
+  "6afa2995e54f1e21",
+  "6788e45af065eb40",
+  "b6d97c531c59ff60",
+  "05ecad60857e01f6",
+  "2cedf493cd5f20b8",
+  "fe81efed13602a92",
+  "6575d4e3debcce59",
+  "6c28bfa63bc5d24f",
+  "37776ec0c93dda6c",
+  "5473a3147adfd461",
+  "3b7f602f44752aa7",
+  "7df582b5b0b8a03c",
+  "960196ccb9da320c",
+  "263a17b859af5785",
+  "670f5610446f9153",
+  "e14553a679d21882",
+  "55a8ce7d8a9f986b",
+  "11c2bab2526e1bdb",
+  "4170643379a8d9aa",
+  "fa694d82a40562cb",
+  "c3da69dba93f8aaf",
+  "ca184b7d07049813",
+  "95f3a5a41d798d12",
+  "986e125c2d54ad57",
+  "5ebe330fafa7aeb8",
+  "b97362e3cd821e13",
+  "b532c9d2f9d72f7b",
+  "1eabec3adbdfd17a",
+  "35cf263f9e838bab",
+  "407384f9c68a25e3",
+  "fce96937fae7d1fa",
+  "861bed29e60d9072",
+  "469db458d6b230ba",
+  "cfb34773ba16d688",
+  "76e833fcbb78992a",
+  "02e21d28cc15aa87",
+  "92c86bffe6a17434",
+  "c40ee9deb0a7237d",
+  "f1ab127357aab674"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 237,
+  "checked": 237,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.walsallfamilyhubs.co.uk/0-2/feeding-your-baby",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/over-40-walsall-venues-signed-welcome-breastfeeding"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 29,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "tech": 8,
+  "third-party": 13,
+  "alfa": 23,
+  "performance-resources": 14,
+  "standards": 20,
+  "lighthouse": 3,
+  "security": 2,
+  "sustainability": 7,
+  "public-interest": 3,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T22:15:52.036Z"
+}
