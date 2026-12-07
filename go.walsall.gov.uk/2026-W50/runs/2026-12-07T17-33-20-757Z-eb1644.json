@@ -1,0 +1,157 @@
+{
+ "runId": "2026-12-07T17-33-20-757Z-eb1644",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T17:33:22.753Z",
+ "scanned": [
+  "f1248eb734425750",
+  "45d6ddb114209194",
+  "dadba916acaad8f8",
+  "ed4363b0f8632e2a",
+  "ad95feeb5164fe82",
+  "2026c853f809a5e6",
+  "57a5c72fe054ea77",
+  "27f17233dd75ff92",
+  "35dd9f671d065f3f",
+  "60d434c91aa93eb4",
+  "c0d0c2b3e206eae4",
+  "54e22ba990330663",
+  "61334c11bf918751",
+  "507df19c199981cf",
+  "2c5886e089d68479",
+  "ce21b3cee2910004",
+  "c8be2aa511b1da7b",
+  "5574f04d26e79bbd",
+  "1c867d48ca2f2a24",
+  "4fd4e3828f082ff0",
+  "ffdebd65b39017b3",
+  "4099893132b70b45",
+  "001470edfd684e86",
+  "75f8a9eb519f6106",
+  "56ac96ad4cedd5d2",
+  "1c158c3a0e827cdf",
+  "3597fb83d2ebd799",
+  "fe43e066c8a50722",
+  "b6b829825c72ceb6",
+  "03aeb540764e748d",
+  "38e8e502fb8c7065",
+  "60291fa84f0e0ba4",
+  "ee7ef774716d04ca",
+  "d640c62d2b3cadd3",
+  "c54a5fc23dedbe84",
+  "f9cfba0229cde331",
+  "02c4872ae158b531",
+  "6ab6766dbda6b718",
+  "0584a829a94c21ee",
+  "bed0340d3dca1096",
+  "aabd2cd95248f9f0",
+  "732fcc39514cc85b",
+  "6cc19d1c02e47eb0",
+  "507542909e453e8a",
+  "1c7b560ece754e69",
+  "d5b09871de43a7df",
+  "71b2393bf3366534"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 228,
+  "checked": 228,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/walsall-libraries/our-libraries/streetly-district-library",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/story-and-rhyme-time-0"
+    ]
+   },
+   {
+    "url": "http://www.bsrsc.uk/",
+    "status": 409,
+    "reason": "HTTP 409",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/work-begins-bloxwich-stafford-road-sports-club-refurbishment"
+    ]
+   },
+   {
+    "url": "http://beaconchurchpheasey.com/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/beacon-church-pheasey-bereavement-support-group"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "plain-language": 22,
+  "resources": 45,
+  "images": 45,
+  "link-check": 45,
+  "standards": 22,
+  "alfa": 21,
+  "sustainability": 4,
+  "third-party": 10,
+  "performance-resources": 14,
+  "deprecated-html": 8,
+  "security": 5,
+  "lighthouse": 5,
+  "public-interest": 4,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T17:46:32.121Z"
+}
