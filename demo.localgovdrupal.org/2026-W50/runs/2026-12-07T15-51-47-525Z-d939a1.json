@@ -1,0 +1,167 @@
+{
+ "runId": "2026-12-07T15-51-47-525Z-d939a1",
+ "week": "2026-W50",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-07T15:51:48.820Z",
+ "scanned": [
+  "0b99a6a233b88172",
+  "247660b2f48c298c",
+  "9a9941741740e4fb",
+  "ae4bbdb55b9cce9f",
+  "6c0bc27e64560d85",
+  "2b5f5eac1195cfd4",
+  "935bd3b8229e8873",
+  "0cac2e0f9ae178ad",
+  "2cc04b8aac63a249",
+  "c9b8a93f1f2e1578",
+  "955d69290d4b8abc",
+  "958d3cdcef570a85",
+  "742e443cb1c50fd7",
+  "bece0126f55374d6",
+  "ee4e6c9938f09fb5",
+  "c1db6567cdd66f1c",
+  "53be60f261cac80c",
+  "876528a9a6d37b1e",
+  "059677ddab57f7cf",
+  "d3026da6c2ac640b",
+  "8e59de57d91fdc46",
+  "ceb992a06cef9a55",
+  "7742ab815d7eb39c",
+  "ca9feac990130b78",
+  "34ba888fa0d2fd73",
+  "d05375fb3f282ce9",
+  "7669317ca198435b",
+  "b783eb63067dce05",
+  "b7abb3c4712c1490",
+  "de7959aa06702daf",
+  "fcfe47aaacae2cac",
+  "434a534384e46722",
+  "4d55d0d4bd3ec409",
+  "75e5c44faf95ac5f",
+  "b122e06b702587a0",
+  "7e37e90498e7b309",
+  "891243f553733678",
+  "933c10c8cf6029b1",
+  "8883e4b1405eb836",
+  "399151c0e14325e2",
+  "9096649ddca25fac",
+  "3a9b1f926474356e",
+  "e88fb750df71de03",
+  "90b7fa220b556fd4",
+  "36d1dec418ac4945",
+  "0b62ac209bda1874",
+  "aa9b0263dc7a1c1a",
+  "21958a718cf76d82",
+  "21bf274e404419e7",
+  "d769e521dd6a0914"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 156,
+  "checked": 156,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.yourcare.org.uk/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/home-monitoring-and-personal-alarms"
+    ]
+   },
+   {
+    "url": "https://croydon.zipporah.co.uk/Registrars.Croydon/CertificateProcess",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/order-copy-certificate/order-copy-certificate"
+    ]
+   },
+   {
+    "url": "http://directory.mindincroydon.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.croydonhealthservices.nhs.uk/patient-advice-and-liaison-pals/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 48,
+  "plain-language": 25,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "alfa": 19,
+  "standards": 22,
+  "sustainability": 5,
+  "security": 6,
+  "public-interest": 8,
+  "third-party": 15,
+  "deprecated-html": 4,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-07T15:55:42.158Z"
+}
