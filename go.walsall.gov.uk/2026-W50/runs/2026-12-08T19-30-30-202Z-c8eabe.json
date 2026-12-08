@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-08T19-30-30-202Z-c8eabe",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T19:30:33.832Z",
+ "scanned": [
+  "977a63b5f7676b55",
+  "499dc237114d44d0",
+  "6a3df54c93623449",
+  "ebfdfdbf178af2f5",
+  "7ed9e5cac57cb870",
+  "5ac15615e59691ea",
+  "64b8be5d23c515f2",
+  "0f5468986cfc383b",
+  "c4781ae0100ac9de",
+  "06efbe636173527b",
+  "7096c2a7c2d2a4e2",
+  "f6b7ab06eebaa0bb",
+  "aaf3d3e83ee2163e",
+  "aab8cf7b867b288d",
+  "4ec3a67a74d8a597",
+  "4b657df5580c6fc5",
+  "811a1f273d5d09c4",
+  "28d421ab6976371b",
+  "6c0cf89a635abef5",
+  "9733a9d0df0e3845",
+  "5e3c34c4d8e78725",
+  "eafeca0ba4bb5a53",
+  "8e20c6df8b6b8b72",
+  "ce174c321ef7c1c0",
+  "038b17767f51df33",
+  "fe8054365066c0d6",
+  "c0a8e9e62dc2a371",
+  "4a466f11bae9d8a4",
+  "8578a2c55cbf08c8",
+  "45e46828a90246b6",
+  "01116116eb7eb0fe",
+  "93644e4395b8d8bc",
+  "ab6f24f4267989e6",
+  "34885d2652e892b1",
+  "3270a558f436b9a1",
+  "fcdd5a48322943a9",
+  "7f49ee728b37a586",
+  "c4b4728790680cf3",
+  "804e75e807acca34",
+  "f4b8b5c9f7b79303",
+  "323e66954aae0a7d",
+  "f7b261aa8810163f",
+  "f4bfc7c35e196c8e",
+  "a461aca27a9931ee",
+  "578917ce0ae04eef",
+  "ffba757207e361f2",
+  "824dbd1dc1ba2d04",
+  "ab7f166b3f585527",
+  "474aebc2d7367ea6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 171,
+  "checked": 171,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.darlastonallactive.co.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/darlaston-all-active-diabetes-support"
+    ]
+   },
+   {
+    "url": "https://www.walsallpride.org/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/walsall-pride-2024"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpopwalsall.co.uk%2F&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7Cc15254190b9841af7c9108dcf376ee9b%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638652939340049823%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=xhBNJD8zWzSUJIF4fB%2FMLZtgCKP7J5f7qFR4KXWOHIk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/wellbeing-service-launches-hub-young-people-willenhall"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fpopwalsall.co.uk%2F&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7Cc15254190b9841af7c9108dcf376ee9b%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638652939340068935%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=1Bs%2F%2FXOooRo3Dt7iYbNFo4qzDsdDPAHCJnhqk5HLhnM%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/wellbeing-service-launches-hub-young-people-willenhall"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Finstagram.com%2Fpopwalsall%2F&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7Cc15254190b9841af7c9108dcf376ee9b%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638652939340094243%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=u5xn2J%2BtQPJe0AOMNYMO8g%2BL%2Bx1KiewXtlt3JVSaFqI%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/wellbeing-service-launches-hub-young-people-willenhall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "alfa": 19,
+  "resources": 45,
+  "images": 45,
+  "tech": 6,
+  "link-check": 45,
+  "standards": 19,
+  "public-interest": 4,
+  "plain-language": 21,
+  "deprecated-html": 8,
+  "performance-resources": 10,
+  "third-party": 13,
+  "sustainability": 6,
+  "security": 1,
+  "lighthouse": 8
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 4,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T19:41:34.398Z"
+}
