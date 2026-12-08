@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-08T21-36-55-460Z-d4dbd3",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-08T21:36:57.500Z",
+ "scanned": [
+  "884fb2e7b9d639c8",
+  "cd04b4eee81ecfe9",
+  "859f5d130234c41b",
+  "3a5a318ef0e90e72",
+  "0ab745c661c651c9",
+  "6fe4a885764f4373",
+  "3b28679bad055e37",
+  "de6c2aea15e7fad3",
+  "96f9559924b52aec",
+  "fe646e8bf38d8a13",
+  "73f9e0690828885c",
+  "8e0dda623f371f46",
+  "592f3f7c2e98ac9e",
+  "7a72a5cf90a4e7fb",
+  "4b1df0be5c36a9ed",
+  "3bed656b7086423e",
+  "b932b079f930883d",
+  "9a2cc02926f91fe9",
+  "77a7809c53788969",
+  "1781c932d3d9e32a",
+  "b229f7b492721f3a",
+  "ea8583e249f32a77",
+  "5dea2da9a86a3fd4",
+  "c5757a1a9a396b62",
+  "36ff896b9a067d19",
+  "89b7243665e94cc2",
+  "824b911e606d32d2",
+  "d88ed9a96fa3150d",
+  "aa197e4e26f30889",
+  "9cf760543607e129",
+  "416d9f025e623fda",
+  "f0ce79573fd4db18",
+  "cf51e89bce9d870d",
+  "f3eb37de2023e546",
+  "a76ba93200048e00",
+  "f6e5f7fe74f8d5a2",
+  "89bf643eafb74f63",
+  "d0fd747ea8c038f6",
+  "3bb8d2dcebeadcdf",
+  "960d1e576d67222e",
+  "6cde86147f57f130",
+  "9f639fe9b51326f8",
+  "469e4746ec740b98",
+  "4f6f865919da8b20",
+  "aa9f4d049a76eb7e",
+  "02df6c36f0825eb6",
+  "1225dcad9f76c999",
+  "9aa4d9473ded0145"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 264,
+  "checked": 264,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/pool-floats-fun-session-darlaston-swimming-pool"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 48,
+  "deprecated-html": 2,
+  "resources": 48,
+  "images": 48,
+  "third-party": 14,
+  "link-check": 48,
+  "alfa": 22,
+  "standards": 20,
+  "plain-language": 24,
+  "sustainability": 5,
+  "public-interest": 3,
+  "security": 8,
+  "tech": 3,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 4,
+  "error": 0
+ },
+ "finishedAt": "2026-12-08T21:50:17.862Z"
+}
