@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-09T19-27-17-080Z-e2c3c8",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T19:27:17.694Z",
+ "scanned": [
+  "069ee8d54df256b5",
+  "d06ba3d2229911de",
+  "48ab56fa6e6a0a77",
+  "66ee54ff9b06bd69",
+  "1f8c1f3c6a9447fc",
+  "9aa43955a03e0e74",
+  "bdd204d1f1e546e4",
+  "a460b994fd967bbf",
+  "5a7feafc33c09fa3",
+  "0fe910590d7ab303",
+  "4cc7c12a8166a734",
+  "7392685ed353db74",
+  "6021d6024e954c35",
+  "1269adc85d5fd114",
+  "55aed73daba1a369",
+  "1bc393b9e8a85114",
+  "4d6eaa14b31d53b9",
+  "0fa23f1082585463",
+  "6788c7a2d5e01efe",
+  "8b5044938468d09d",
+  "3aadf7742f10a603",
+  "48a3d770a0b4e69c",
+  "53336c72127d63c4",
+  "328172fb0df7798c",
+  "9a29bdac6ced0410",
+  "87c7177258f72314",
+  "e5fee622453384d2",
+  "3bd097bb2c5e07f9",
+  "9719173fd12adbca",
+  "5357739d26ebd359",
+  "869dd9539b61ed92",
+  "0e6311e22d499ec0",
+  "9b48127614b483e7",
+  "f054f05bf8a76307",
+  "6ce127a63fa141ca",
+  "c5cdd994afceb203",
+  "5896c6c99966fcdd",
+  "e01cbae06e08275b",
+  "0821d58faba5e5da",
+  "a594e06c5e84068a",
+  "13beb86024095eb8",
+  "94adf9b90d51a5c6",
+  "182542e92f2cde31",
+  "2946bb8fcde2e9c7",
+  "c38f9f192c09a9c9",
+  "bca614cf302b964b",
+  "ffb248328821130f",
+  "098329ab0d7c7e7e",
+  "60f567aa07d8229a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 228,
+  "checked": 228,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://go.walsall.gov.uk/accessibility/list-our-other-websites/webproject@walsall.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-bin-collection-date-checker"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/council-tax-discounts-reductions-and-exemptions"
+    ]
+   },
+   {
+    "url": "https://www.rethink.org/help-in-your-area/services/community-support/sanctuary-community-mental-health-service-walsall/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-enters-new-phase-community-wellbeing-support"
+    ]
+   },
+   {
+    "url": "https://www.rethink.org/help-in-your-area/services/community-support/walsall-sanctuary-hub/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-enters-new-phase-community-wellbeing-support"
+    ]
+   },
+   {
+    "url": "https://www.walsallpride.org/event-details/picnic-in-the-park",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/walsall-pride-presents-picnic-park"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 22,
+  "resources": 48,
+  "images": 48,
+  "standards": 23,
+  "link-check": 48,
+  "alfa": 20,
+  "performance-resources": 14,
+  "third-party": 7,
+  "deprecated-html": 3,
+  "sustainability": 4,
+  "lighthouse": 4,
+  "tech": 1,
+  "security": 5,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T19:38:20.290Z"
+}
