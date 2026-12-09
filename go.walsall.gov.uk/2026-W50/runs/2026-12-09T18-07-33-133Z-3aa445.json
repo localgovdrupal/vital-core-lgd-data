@@ -1,0 +1,166 @@
+{
+ "runId": "2026-12-09T18-07-33-133Z-3aa445",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-09T18:07:34.012Z",
+ "scanned": [
+  "926e4de3d715c50d",
+  "2c6258e5c85eb302",
+  "66605f655afd08cc",
+  "4c2e1bb6b91cfaef",
+  "145b2d28e19abbe2",
+  "24291cde3a5e3972",
+  "cf8460eee15f8581",
+  "477bee2dd93d5a0e",
+  "a43258ac52140808",
+  "840296a2586bf22b",
+  "9608c6a8de7c53e9",
+  "982daa28f7039048",
+  "2e0553723c072504",
+  "9a2ac67886dfc496",
+  "7e96d1f4267ceb04",
+  "874cb247d7df2805",
+  "fcea937cf84ca68e",
+  "3f05e7e4cb5fc39d",
+  "807ebe914cb637d6",
+  "51f193081ce2df88",
+  "bf82769465234e1e",
+  "3f486299ff73c33a",
+  "a2270591bce9817f",
+  "b62d788d47b11a30",
+  "f03444a17276db0e",
+  "f8d5296397a5281a",
+  "1cd1b2805a28cc5f",
+  "12eeb167bc80a818",
+  "52d794c3766f38a7",
+  "8f365a7d3b55b205",
+  "c75930a5280293fc",
+  "71c456058182f138",
+  "5d20d0998b7170aa",
+  "6f667446ec513e38",
+  "4c671f52335a6574",
+  "0cdfe10145771fca",
+  "cc304ba748746eda",
+  "cc259522fd66fd93",
+  "aac49e8088f72066",
+  "d4e9f1642de05a0d",
+  "8a369c93c22d53d7",
+  "a2056576e3f885d4",
+  "aa6231b2ff819b67",
+  "f7569e59c0c0abcd",
+  "39370be1cbdd2f4a",
+  "17b6e188c1f27375",
+  "7991fbee0ace100f",
+  "0d610c4712934579"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 189,
+  "checked": 189,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/roller-skating-bloxwich-active-living-centre-6"
+    ]
+   },
+   {
+    "url": "https://can-digital.net/generating-income-from-council-websites-can-advertising-network/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/doing-business-with-the-council/advertising-opportunities/advertising-our-website"
+    ]
+   },
+   {
+    "url": "https://can-digital.net/contact-can/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/doing-business-with-the-council/advertising-opportunities/advertising-our-website"
+    ]
+   },
+   {
+    "url": "http://www.oldhallschool.co.uk/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/special-school-expands-offer-more-places-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 20,
+  "deprecated-html": 4,
+  "resources": 47,
+  "images": 47,
+  "third-party": 10,
+  "link-check": 47,
+  "standards": 27,
+  "performance-resources": 14,
+  "alfa": 17,
+  "security": 6,
+  "lighthouse": 4,
+  "sustainability": 2,
+  "public-interest": 6,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-09T18:17:56.231Z"
+}
