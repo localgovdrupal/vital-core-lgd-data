@@ -1,0 +1,152 @@
+{
+ "runId": "2026-12-10T18-01-04-434Z-aa5a46",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T18:01:05.209Z",
+ "scanned": [
+  "0752522f884ba6fc",
+  "a80a95e7b0a84eb3",
+  "5594e763de3cb01f",
+  "2a27c8f1608072e5",
+  "6076a19b7625240a",
+  "d8d1119dc20d5704",
+  "ca7c5208fdfa9fca",
+  "3d8f22abfb48bc53",
+  "47a4b32dbe7d3941",
+  "436522e01c8e90ad",
+  "2772cc2dc9c4f161",
+  "1f116ae148b6f315",
+  "b45e385feb218f19",
+  "f157deeaf5896e98",
+  "abe2d13c649a767e",
+  "174b6e6067651c96",
+  "eadd77eb3a35c0ab",
+  "6e761af923064050",
+  "afc570aab9da512b",
+  "b37002ff2fd43167",
+  "feec0289a5caa6ee",
+  "5af878130224dc74",
+  "869bfbe4ee073bf4",
+  "1e0abd6ad5e66309",
+  "4ce8b269d6d40042",
+  "f7b0f8667dd58804",
+  "733c93142a169924",
+  "8e4f81613ac89fbd",
+  "8ebd86b8b020e8c5",
+  "449fcf0be1c7298b",
+  "870557f152549dd0",
+  "115761bffe6477ed",
+  "09de30743feff148",
+  "0b70a18dd6f1f059",
+  "bbef2b7e5ffda85b",
+  "d46007b9f93d3af0",
+  "6eae21430fe02c9e",
+  "e62e58cf39777fd6",
+  "58c12cc35be34e22",
+  "796c2ede48b1f1de",
+  "0f48956f599812b2",
+  "e0263285904575e7",
+  "a6eedb2076438785",
+  "ee2d2ae853aedcd1",
+  "83dc22392a47d17e",
+  "e76b09ef20d216d2",
+  "657ea7b56c8c0a52",
+  "cc688ac31c4693ce",
+  "3b3501cb8b9dbcec",
+  "590e4de7eeee3c9a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 218,
+  "checked": 218,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.walsallhealthcare.nhs.uk/our-services/%3Cbr%20/%3Ehealth-visiting/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/health-visiting"
+    ]
+   },
+   {
+    "url": "https://www.rethink.org/help-in-your-area/services/community-support/walsall-sanctuary-hub/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/gambling-harms-directory-professionals/gambling-harms-directory-professionals/other"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 28,
+  "plain-language": 19,
+  "deprecated-html": 3,
+  "resources": 50,
+  "images": 50,
+  "third-party": 17,
+  "link-check": 50,
+  "performance-resources": 19,
+  "standards": 26,
+  "tech": 3,
+  "lighthouse": 3,
+  "public-interest": 8,
+  "security": 2,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T18:14:03.096Z"
+}
