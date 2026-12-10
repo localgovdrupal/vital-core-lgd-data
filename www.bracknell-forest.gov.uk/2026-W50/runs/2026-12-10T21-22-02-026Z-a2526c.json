@@ -1,0 +1,186 @@
+{
+ "runId": "2026-12-10T21-22-02-026Z-a2526c",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T21:22:02.878Z",
+ "scanned": [
+  "f7ca1ede36a9f5ca",
+  "b5ee326b7f882654",
+  "b8ad88203fa260b9",
+  "56464af8ccfb3f15",
+  "a999759bea9e8c0d",
+  "8c6ccb22edbfb602",
+  "3bc57caf41f1f2b1",
+  "dc5efabae822a403",
+  "8eadca510d020369",
+  "c1e2afa45a92f162",
+  "39db74a198a4fff9",
+  "e8f2a4e7f6afd78a",
+  "a9ca209c91b24a09",
+  "0f518502984947f1",
+  "722c1aa1e012c467",
+  "ff641b7137f1c200",
+  "eeb0ac3dac3101b7",
+  "3a3dbf2e403ba985",
+  "6bca7c31fc1f8349",
+  "04e2708e82897935",
+  "94c48728c21be06d",
+  "6e247df012fbdca9",
+  "3c558dce464dbb08",
+  "06afb6f14919ef7e",
+  "6eda6a16cd7dd9bb",
+  "69a3ac6984a544fa",
+  "128c7547efbaf288",
+  "844f13ffca661cd0",
+  "1580dab2b0cfd5c5",
+  "5615526027d1389b",
+  "2f046c806bc013c4",
+  "f57e5fdb9235a6bd",
+  "01e3fb5f943aecc4",
+  "acd0b79ec997d07f",
+  "2093a4b67a65b826",
+  "f80e56af0d536ae6",
+  "9f72a211964c30eb",
+  "06625da75e3ac4fa",
+  "1cc9c25f4d63aaa6",
+  "ee668ac9180748f4",
+  "0c10da8bdbef4e41",
+  "8f2e4278cd215a4d",
+  "827405262a4c2f3c",
+  "b820351b2200c000",
+  "a7359b35217bc0a6",
+  "0a356b8e37cf3062",
+  "335f1949cef5dcce",
+  "f87ae5f72d0c8764",
+  "fd5e8e636d41a6d5",
+  "8bcbd2ffce4802ba"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 479,
+  "checked": 479,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/bridgewell-opening-celebration",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/council-write-government-about-funding-changes"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/bridgewell-opening-celebration",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/council-write-government-about-funding-changes"
+    ]
+   },
+   {
+    "url": "https://webarchive.nationalarchives.gov.uk/20100528142817/http:/www.gos.gov.uk/gose/planning/regionalPlanning/815640/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/post-submission-documents"
+    ]
+   },
+   {
+    "url": "https://www.thamesvalleyalert.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety"
+    ]
+   },
+   {
+    "url": "https://www.brakenhale.co.uk/sixth-form/welcome",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/elevate-careers-guidance-young-people/options-after-year-11"
+    ]
+   },
+   {
+    "url": "https://www.southwesternrailway.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/trains"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 25,
+  "plain-language": 27,
+  "resources": 50,
+  "images": 50,
+  "tech": 8,
+  "link-check": 50,
+  "performance-resources": 17,
+  "standards": 17,
+  "security": 5,
+  "third-party": 20,
+  "lighthouse": 7,
+  "public-interest": 5,
+  "deprecated-html": 5,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T21:28:58.332Z"
+}
