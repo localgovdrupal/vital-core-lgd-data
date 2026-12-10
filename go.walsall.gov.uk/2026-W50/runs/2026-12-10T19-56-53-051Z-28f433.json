@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-10T19-56-53-051Z-28f433",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T19:56:56.063Z",
+ "scanned": [
+  "e56f074081cc634a",
+  "03c931cd2ada1f0e",
+  "a229330fe691360b",
+  "55236ee96857bc2f",
+  "5278393dfe6da1e5",
+  "254e33b8987a2b2f",
+  "9936f60182745c4b",
+  "2e155bcbb13fe35e",
+  "bb0fd11ffab9e60e",
+  "45ddc6fa4b2b0020",
+  "049b1e6cd40df7a3",
+  "5f3a342bfdfda14e",
+  "272b542376adc012",
+  "1c8d7261c2068f83",
+  "b9afe1214d43f93c",
+  "568521ebfdd3df8d",
+  "6ab9fbf4768b66e2",
+  "739fb0283790b3f8",
+  "fa88f30c04a3505c",
+  "3a50b25aa984c5d5",
+  "a490c8d717a48d71",
+  "12e5167822ce4bb8",
+  "afb2a68b22871ef0",
+  "87fbad7e47b582ad",
+  "75f4d3b2a1279387",
+  "bdb62c3292caad46",
+  "5f64403c7811fbbf",
+  "86f786ef40b395cc",
+  "39f8b7b434101886",
+  "e950e567ef0e666a",
+  "1e76c77851c4b13a",
+  "8e80817c739ef57b",
+  "9d25d3ce59115da3",
+  "01ad5087f36f9c72",
+  "b6e6f363f5475cb3",
+  "80ce5ba660f169fb",
+  "ea713cb2b259c90f",
+  "9085d1abad8cba91",
+  "f9ba8fc03dc0593f",
+  "58679b120aeca806",
+  "840975852df214c8",
+  "6b6a1ab6c8706947",
+  "7be835a5c52e78c2",
+  "aa6813c527657a0f",
+  "27d1788d58ef9aec",
+  "b98117e8c965ef64",
+  "1ee9f5a51ad28841",
+  "5a54f0693e1efb1f",
+  "071aa4285a84e40d",
+  "7d1d53b36b861631"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 270,
+  "checked": 270,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://fingertips.phe.org.uk/profile/suicide-prevention/data",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-marks-world-suicide-prevention-day-call-check-connect-and-learn"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "third-party": 11,
+  "link-check": 49,
+  "performance-resources": 12,
+  "plain-language": 29,
+  "deprecated-html": 4,
+  "standards": 26,
+  "security": 2,
+  "alfa": 28,
+  "public-interest": 7,
+  "sustainability": 5,
+  "tech": 2,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T20:07:58.614Z"
+}
