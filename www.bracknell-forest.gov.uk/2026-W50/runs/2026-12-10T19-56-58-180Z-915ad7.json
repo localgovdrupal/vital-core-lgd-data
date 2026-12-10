@@ -1,0 +1,168 @@
+{
+ "runId": "2026-12-10T19-56-58-180Z-915ad7",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T19:56:58.727Z",
+ "scanned": [
+  "0d52b0d4c4a8af50",
+  "e56e1032511dbd2c",
+  "77ebfc312f22b97b",
+  "78c35120a983ee7a",
+  "1789069062b0f872",
+  "4c8c7f0caee54514",
+  "77ba5cd284df85db",
+  "1b30ab47417e3990",
+  "615032c291952ef1",
+  "a070be62eb0d132f",
+  "9f28e8837c3a4da5",
+  "2a503fa82c5d26f3",
+  "93200fcaa16c8360",
+  "56f6a3c93f3a7598",
+  "301a3f5bbfad1079",
+  "9e19404894bd9d3d",
+  "937d7a28bd468285",
+  "041e2cd044f140e0",
+  "eccf2786972f9b57",
+  "d2a7f7d171bcea3d",
+  "bec1e2a36b979c55",
+  "59d73986e6454468",
+  "4b3cfa340853a5e2",
+  "ba5f905fc6454772",
+  "9ff373a36ea76199",
+  "2ca1dac43c22bad0",
+  "c0c85301d266407b",
+  "754896d2789431cf",
+  "393d57b15a5aedbb",
+  "efb48fc93f30ccf5",
+  "d330a6df301e9846",
+  "2e765e081938e506",
+  "bad668fc03c545aa",
+  "18e01fe43b304b71",
+  "1a5bfdb9280a7606",
+  "cd95b024959060bd",
+  "11c77746438a441f",
+  "c8528a5220ded749",
+  "7b0af4d1b1344620",
+  "d149cc01a4d10ebf",
+  "03c01fac3ef391ae",
+  "7a3b4ed88bb6ebe6",
+  "7ade54097d6e76b5",
+  "3126a99636832360",
+  "b876e4ea02e7ca52",
+  "fc888a6726eac0c8",
+  "445bfe92cff5818d",
+  "5ac9850c8e03498b",
+  "32929e49213db947",
+  "b81ccf2810a4b25d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 401,
+  "checked": 401,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202608",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603",
+     "https://www.bracknell-forest.gov.uk/news/archive/202601",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-land-charges-review-be-discussed",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/tackling-climate-change-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202608",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603",
+     "https://www.bracknell-forest.gov.uk/news/archive/202601",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-land-charges-review-be-discussed",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/tackling-climate-change-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.modctp.co.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/recruitment-policies"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "sustainability": 4,
+  "alfa": 26,
+  "plain-language": 23,
+  "lighthouse": 3,
+  "standards": 28,
+  "tech": 5,
+  "third-party": 16,
+  "security": 4,
+  "performance-resources": 12,
+  "deprecated-html": 2,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T20:03:02.006Z"
+}
