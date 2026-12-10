@@ -1,0 +1,163 @@
+{
+ "runId": "2026-12-10T18-01-25-615Z-275672",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T18:01:26.317Z",
+ "scanned": [
+  "c59c8b701080ca90",
+  "eda714295631ed69",
+  "c4c19905f286a134",
+  "b5e34524d0008d36",
+  "08dcaa734101907e",
+  "341618422d5eff82",
+  "6c97588cac624dd1",
+  "805dd7499795a574",
+  "d3324157e9d11626",
+  "131c426eacbe9b7b",
+  "85a002ef7e9345e7",
+  "b6d3e05c1f7b9665",
+  "173f815b823008ab",
+  "6f9445ab8bb23cad",
+  "152b3a8016497fd7",
+  "510aebd8f59dc198",
+  "80dafdd83a9e6ba8",
+  "31a07b91b17705f8",
+  "44388e35d1ac2cd4",
+  "667748c9b6e88015",
+  "211cd729bd92c67f",
+  "fdc1cb2bbb8e418f",
+  "f691a2b546edda75",
+  "0ca2c364ec83280c",
+  "b4f4b56db1926d6a",
+  "b2b8e0535472a3ad",
+  "f894cd51ea0a26b9",
+  "c6bcc36db63d1b13",
+  "fed7aef736122c25",
+  "9643d04f1849a27a",
+  "ffd658284cfdb0d9",
+  "626e889dd93e97ca",
+  "12accbde086e466f",
+  "008a9600f4819561",
+  "356a02f9d11df501",
+  "288f4d8908684268",
+  "015f46ab2a5400b8",
+  "568ef4249dc850cd",
+  "1acd690cf5001b51",
+  "0114a8f61d75c108",
+  "b9d83a578db161e9",
+  "f2c452e494402d95",
+  "d30cb7b39a2bb5d5",
+  "04245a5a6b5220b2",
+  "7f8a301abca90451",
+  "ff10afaa71f81c10",
+  "1df442f4d5e85007",
+  "c3771746f714c037",
+  "88ff218e21caf0a9",
+  "34429c98e6f787b5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://www.bracknell-forest.gov.uk/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 505,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/04/sentencing-former-mayor-and-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/celebrate-world-tourism-day-beautiful-berkshire",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/land-charges-update"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/04/sentencing-former-mayor-and-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/celebrate-world-tourism-day-beautiful-berkshire",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/land-charges-update"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "lighthouse": 8,
+  "link-check": 50,
+  "sustainability": 5,
+  "alfa": 26,
+  "plain-language": 24,
+  "standards": 22,
+  "security": 6,
+  "third-party": 17,
+  "performance-resources": 13,
+  "tech": 6,
+  "public-interest": 5,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T18:08:52.551Z"
+}
