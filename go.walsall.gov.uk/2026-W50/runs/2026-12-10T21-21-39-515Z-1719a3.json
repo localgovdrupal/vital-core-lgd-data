@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-10T21-21-39-515Z-1719a3",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-10T21:21:40.206Z",
+ "scanned": [
+  "c6d7c3b4ea904489",
+  "6969d11c28ce954a",
+  "370b15d3d3eeabc5",
+  "96975752598ee438",
+  "8c61c3e41967d6b3",
+  "b6bc4f2376f4ab66",
+  "eea095819f5a35d9",
+  "37c5f19db6a7e349",
+  "a72e92cc15e8aea2",
+  "d144e1b1722ead81",
+  "58155165792b03c7",
+  "808f9e021670730b",
+  "3ec3845324122576",
+  "2a969c8b1956dadb",
+  "7f537c96e88a4635",
+  "485a335e2cfb9ad1",
+  "f37c03fb420f3a17",
+  "e4ac0bfb5a2351e6",
+  "ddbc2f764075565b",
+  "659ec2b75bf827bf",
+  "782c88de7b53e573",
+  "d25a8280df62b665",
+  "dad20b9e2ecf71a8",
+  "6fb5a2bf6bfbf916",
+  "7844c1dc950e7005",
+  "5966b59b048af6d3",
+  "a9e9102901809c1e",
+  "656fc9f2f75431c8",
+  "9f55e95322ba3c39",
+  "b6833dcb8dd563f1",
+  "3e0a4a03f0a46b99",
+  "f91f2766517a84ed",
+  "30d5614cb69d8572",
+  "1f0e7a800f51e864",
+  "8a35ade2bfe583fb",
+  "d0550e1124ec31b2",
+  "1f0762300abe61e5",
+  "9d04347804f88132",
+  "e8b38417a07b40f8",
+  "0a321f3e5344eba7",
+  "96ddab5918abca80",
+  "e4b37ca1b20bbc00",
+  "18647c05f4b38695",
+  "6e179312fdeabb0a",
+  "2260e04647cec8be",
+  "9a67f526a9647e41",
+  "382c6001da98a945",
+  "b6758c9f72bdc1ed"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 281,
+  "checked": 281,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 23,
+  "plain-language": 26,
+  "resources": 48,
+  "images": 48,
+  "tech": 3,
+  "third-party": 8,
+  "link-check": 48,
+  "standards": 22,
+  "security": 6,
+  "public-interest": 9,
+  "performance-resources": 11,
+  "deprecated-html": 7,
+  "sustainability": 7,
+  "lighthouse": 6
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-10T21:32:20.467Z"
+}
