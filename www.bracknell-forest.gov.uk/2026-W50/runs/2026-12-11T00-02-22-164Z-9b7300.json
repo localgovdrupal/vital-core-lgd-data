@@ -1,0 +1,162 @@
+{
+ "runId": "2026-12-11T00-02-22-164Z-9b7300",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T00:02:26.700Z",
+ "scanned": [
+  "ba3dffccab8e4b5d",
+  "a0aa79c11f34ba02",
+  "624286bed8c46fc3",
+  "61b794448519e157",
+  "968990756c668986",
+  "6da52eb61b937fa3",
+  "8afa9000b603abe7",
+  "49f0f980791679a1",
+  "35a30d3f0d6a2e63",
+  "0fae4d771898f331",
+  "7f0215debd77cf35",
+  "d5b57e793e1406e6",
+  "1b195a31f4fd3ad0",
+  "4bfc63698a367561",
+  "2a6089d1355bbd52",
+  "75232199a7bcb969",
+  "6b350824100f9298",
+  "d8d38b6004fcd908",
+  "0984466ea95cd209",
+  "5aac8cea9d734827",
+  "05733aa593b6fc88",
+  "4e7af66ec684479f",
+  "70387967ad63a42b",
+  "01011b9f8ba00f1b",
+  "bf70bc3d89e04f0a",
+  "c74fa23e7ab81052",
+  "5fefdc26b207e658",
+  "a687ebf147c91962",
+  "257e358932aa8997",
+  "b3616eaea799361e",
+  "9f2bf184fea11c2c",
+  "0f1b439a70bd00d3",
+  "db344477e5ba63fd",
+  "971a57ebe10b8514",
+  "7c4bfb157b7532c6",
+  "7b389812c8326e07",
+  "5f2d698d59c9bf48",
+  "46f6a1963f8a65f5",
+  "0723f8c2d4c4507b",
+  "0f9e6cb1ea372444",
+  "98a3ffd78697766e",
+  "52f673a50ff60856",
+  "a34b46ff347c4908",
+  "b678bf652e1af1f2",
+  "ea33416587fd4255",
+  "bd2f206ffb3e4f5f",
+  "ad6246a70ac5fcf6",
+  "fd15a430f809d4c9",
+  "12bba4dd8c252b30",
+  "659cffc50d9381e0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 421,
+  "checked": 421,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/eliz2/5-6/31/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/insurance-claims-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/celebrating-7-years-supporting-local-good-causes",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/celebrating-7-years-supporting-local-good-causes",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 27,
+  "resources": 50,
+  "images": 50,
+  "standards": 24,
+  "link-check": 50,
+  "performance-resources": 8,
+  "alfa": 23,
+  "third-party": 14,
+  "tech": 3,
+  "security": 7,
+  "lighthouse": 4,
+  "sustainability": 4,
+  "public-interest": 4,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T00:09:21.629Z"
+}
