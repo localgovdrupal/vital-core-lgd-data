@@ -1,0 +1,158 @@
+{
+ "runId": "2026-12-11T19-24-10-255Z-5fbeaf",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T19:24:11.001Z",
+ "scanned": [
+  "d32c8a826954e6d6",
+  "b5dea4d48f72fbee",
+  "94ddd4a6639bf88e",
+  "6e24d66b2f9e1dc2",
+  "b4dd19481ed32ca7",
+  "919edaf95dab7104",
+  "4ca850f95d4c3ca8",
+  "34f7e4a3404d5b14",
+  "70071ea8bae70b28",
+  "babd70cb6c2ba35d",
+  "abe4d1ba7fcd3c8c",
+  "c66f800028e2df0c",
+  "2c827ff7c36b41ad",
+  "1027e543397ecfee",
+  "9bde139462aaae10",
+  "412fc3660963a334",
+  "1a74c23035fda7da",
+  "1db7f8d95dafacdd",
+  "3e7a75cbfb6ae5f9",
+  "57bf23820a50af0c",
+  "778711fe14512513",
+  "ba133f1c5659d9d1",
+  "3e453c3c9b6135a7",
+  "d269cb66d87bfefd",
+  "6c786998533d2bc2",
+  "8b5d7645d5cbfa45",
+  "65c14dddb0267495",
+  "28a7231c8536dee5",
+  "8fff385b6c6d7038",
+  "69bf55aa631bf6c5",
+  "a3aef838101bce43",
+  "3323d4eb9d05e40b",
+  "cb2966282c095a43",
+  "783535341f876303",
+  "22f4340da7e165d6",
+  "d933b780fba49970",
+  "5ccdfa15c2251cc1",
+  "8a22c664d39ee232",
+  "c3a22baf31fbb280",
+  "65b0e0282ed030af",
+  "14c63f018a095589",
+  "cac34c25e4b40a70",
+  "0a7c042d160e0f72",
+  "45b0eafbf0702ce9",
+  "c627cab9f5d1bcca",
+  "921580fe8e27c3e1",
+  "a9ab0fc81f89d886",
+  "4105606cb30f882d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 222,
+  "checked": 222,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "http://words4weapons/",
+    "status": 0,
+    "reason": "EAI_AGAIN",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-hosts-knife-surrender-van-it-tours-region"
+    ]
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/685d55b362b2e559cbd752de/2025.06.16_-_Public_Guidance_for_the_extended_Surrender_Arrangements.pdf",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-hosts-knife-surrender-van-it-tours-region"
+    ]
+   },
+   {
+    "url": "https://www.walsallsexualhealth.nhs.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-residents-encouraged-know-their-status-and-challenge-hiv-stigma-world-aids-day"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 47,
+  "plain-language": 28,
+  "resources": 47,
+  "images": 47,
+  "link-check": 47,
+  "deprecated-html": 3,
+  "standards": 20,
+  "alfa": 21,
+  "tech": 9,
+  "third-party": 8,
+  "sustainability": 7,
+  "public-interest": 5,
+  "lighthouse": 6,
+  "security": 3
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T19:37:21.617Z"
+}
