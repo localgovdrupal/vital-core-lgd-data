@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-11T01-54-01-770Z-09a8e5",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T01:54:04.340Z",
+ "scanned": [
+  "c04737acb92471a1",
+  "e023ac63920fc388",
+  "c4fa30917c2bdd4c",
+  "ce39b3be82c57d81",
+  "ffe4c96515f2b245",
+  "d48e96391eac9cf1",
+  "0fdc8e9ccc74efc4",
+  "3cf5bb1092c3e30e",
+  "0258b9e436cc98a8",
+  "bbdd31d60c8023a2",
+  "e592e5b2ada9b6cb",
+  "0b3732f90022f502",
+  "e2faa55c1e34bbaf",
+  "725df1645157cb4e",
+  "b29616db85219b05",
+  "5faa6d537ffb95ae",
+  "4d41bb7046293cdc",
+  "9223647261ca9a9d",
+  "61757c50fa4cea2a",
+  "0fa0a4bdbe108c6d",
+  "a49902f7ca635824",
+  "02b6bb322c74787a",
+  "237619850f4e6cfa",
+  "3090a57a6446923e",
+  "c8b4075a6e2c12b2",
+  "001b124468087e32",
+  "fd8e325b7095359b",
+  "a1eeec98b8674ba6",
+  "d9065c712392f5bc",
+  "4085c1592f0020fa",
+  "6913d76be2e43007",
+  "0aff134b3e77ed4c",
+  "00f851a4c95c47ed",
+  "5ac0ad62ebd92f55",
+  "1b86346b3faaeb8b",
+  "4e9eea219b864284",
+  "1777956295f4856c",
+  "c9e26bba24d83541",
+  "bf91ec9d4cb61f2c",
+  "f89f4870cc416e58",
+  "f324553c94dc7f3c",
+  "9a4cef9dbf77b78f",
+  "01e1d3f7ea5e09c4",
+  "657dc4da60bf4f4d",
+  "7febe37000ff9c16",
+  "6978ec448d3dccbf",
+  "d012523198f54415",
+  "eaeaca4438227501",
+  "948b124d76fc54d7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 332,
+  "checked": 332,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.openlensmedia.co.uk%2F&data=05%7C02%7CJoan.Omionawele%40walsall.gov.uk%7C477073cf284543ef83ec08dc2d690627%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638435176308712251%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=DVFuDaiE6egjtuKhZZAPYuFLKGexi%2FpaIIsz0O69ARU%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-documentary-highlights-experiences-young-care-leavers-airs-walsall"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=BR",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/business-rates/how-pay-your-business-rates"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 14,
+  "axe": 49,
+  "alfa": 26,
+  "plain-language": 28,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "standards": 21,
+  "sustainability": 6,
+  "deprecated-html": 4,
+  "security": 6,
+  "third-party": 13,
+  "public-interest": 6,
+  "lighthouse": 6,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T02:06:12.146Z"
+}
