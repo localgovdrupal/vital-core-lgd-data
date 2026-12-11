@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-11T21-07-41-011Z-70d2e8",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T21:07:41.687Z",
+ "scanned": [
+  "bd1c60d547f454f2",
+  "d0c63e6a5978204b",
+  "56e413919a4fcc3e",
+  "31d1964f053638bd",
+  "d3e39435d6b57984",
+  "dcca0667382b831d",
+  "eb21df42c92ca933",
+  "4c353c5b329bada1",
+  "ff6ad5c294ccc06f",
+  "aac01becd107e74f",
+  "58bdb25b3b2753fb",
+  "cc5a1bc8fdf3f431",
+  "cc07446b9af90fb1",
+  "6ed100a32c720029",
+  "02baa6e3ea10c5ad",
+  "da9bb3d4f25f470d",
+  "481e07ad04e84308",
+  "b833cd834609d563",
+  "4c201306701545ab",
+  "5c2f9cf75b151ea7",
+  "c6444373df3d591e",
+  "34e6f02d3c5bc79e",
+  "8ed09f642b1cb9e0",
+  "4d6252e61af4831f",
+  "05c5999f7800790f",
+  "f92dc32243eb1932",
+  "8f3661b794018bb1",
+  "e3347e0972b2f4bf",
+  "e531b09fe9c13158",
+  "719501f5b517ef20",
+  "6463406a6856ce1d",
+  "d88b9ed498274d59",
+  "1c504336ca825ef8",
+  "409f9df5200d83b0",
+  "72299be927cd8786",
+  "3f30191da6d9d1c2",
+  "d372f53c8144f76c",
+  "f0c27c679b35c92a",
+  "53d94cebd04b6b9e",
+  "02b319fecc427a76",
+  "af04e79e0821a3cc",
+  "2408915b89ac1cfe",
+  "083c9a889252468f",
+  "7a9b973d18fd442b",
+  "c14f3b272b42fee2",
+  "db2d0b5f1f23c649",
+  "58b0f41d27a23f75",
+  "86b4a6c0d6cbff39"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 271,
+  "checked": 271,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "http://www.bc-santa.co.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-mayor-walsall-elected-1"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "performance-resources": 14,
+  "axe": 45,
+  "alfa": 24,
+  "plain-language": 23,
+  "resources": 45,
+  "images": 45,
+  "third-party": 14,
+  "link-check": 45,
+  "public-interest": 5,
+  "standards": 24,
+  "security": 3,
+  "lighthouse": 3,
+  "tech": 5,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T21:18:36.632Z"
+}
