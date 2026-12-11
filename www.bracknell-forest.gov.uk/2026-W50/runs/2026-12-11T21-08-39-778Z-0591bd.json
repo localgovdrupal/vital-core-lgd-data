@@ -1,0 +1,188 @@
+{
+ "runId": "2026-12-11T21-08-39-778Z-0591bd",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T21:08:40.398Z",
+ "scanned": [
+  "6d62308f1e919b83",
+  "591bc2a4fb4682ed",
+  "08aa011c3f21a8e0",
+  "904014ca89584c79",
+  "b5df62c5b00df6d3",
+  "bd954089bef4aa7b",
+  "8c68cdc96aa33db9",
+  "6229160391cd2d7f",
+  "a850b6db7e829bf3",
+  "22d65328a9db8fd3",
+  "dc9a2c50cadd7869",
+  "261cb91c2717930a",
+  "e4da64e78e98abc3",
+  "4107a9555b263975",
+  "1e51e3b353707f70",
+  "58bb0822d6941d53",
+  "64be9ccd4d565e80",
+  "608c163474e711e9",
+  "30a869a3920ac584",
+  "573bd41c9795c601",
+  "a3ec62f0204e98dd",
+  "4de39e102aa98a47",
+  "0646581bbe993c95",
+  "6bced0a32f56050e",
+  "14e7f62a57b3652e",
+  "c235031b7a968d8e",
+  "6f2214551c3b50a3",
+  "58b5f4a93bb129b2",
+  "499722b18c2ac7cf",
+  "83208c2a61cb81ad",
+  "f64c995aa5ade152",
+  "e5796c2ccaa5eb12",
+  "252e7d1c80cf0ab5",
+  "62b5e47440317b7f",
+  "60ae12051eeb1394",
+  "b85fbeb50943f0a4",
+  "0f20e0f173da6f91",
+  "c57b8a1d6d9b78e2",
+  "0005231b0e3b0614",
+  "8fb2dcf9dd7361a1",
+  "b096dc791d0efb2b",
+  "f3d9232c0338053b",
+  "dbc98ee42118e159",
+  "bf658a053b2d69eb",
+  "8b9a7b9a731a4349",
+  "1075463aa9cd56d9",
+  "365e5187bf74cc23",
+  "e853d6c72acd0704",
+  "4ac8f95a4069fef4",
+  "400fb1546b499ed7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 383,
+  "checked": 383,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.bucksmind.org.uk/services/peer-support-groups/friends-in-need/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/overview-and-scrutiny/reviews-and-responses/mental-health-review-recommendations-report"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/02/council-agrees-balanced-budget-protect-vital-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/right-school-place-every-child-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/broadmoor-hospital-siren-testing"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/02/council-agrees-balanced-budget-protect-vital-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/right-school-place-every-child-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/broadmoor-hospital-siren-testing"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=2d2fe7a2-2fb2-44ed-a6fa-e24cafd6fdbd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme/apprentice-feedback"
+    ]
+   },
+   {
+    "url": "https://www.birchhillprimaryschool.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/birch-hill-primary-school"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/older-persons-bus-pass"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 28,
+  "resources": 50,
+  "images": 50,
+  "public-interest": 6,
+  "link-check": 50,
+  "sustainability": 5,
+  "third-party": 16,
+  "plain-language": 23,
+  "deprecated-html": 7,
+  "standards": 31,
+  "security": 7,
+  "tech": 4,
+  "lighthouse": 4,
+  "performance-resources": 10
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T21:14:29.563Z"
+}
