@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-11T19-25-07-837Z-f4492d",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T19:25:09.449Z",
+ "scanned": [
+  "d12c59f88df5200c",
+  "c45dbe061b48dbb7",
+  "41bfad1dbcaa837e",
+  "65848e37a657e61b",
+  "9e69409b1ca5aa6a",
+  "3e21bf32f04363d1",
+  "ad7c1f7e56400ed5",
+  "bec38a86c24c8a66",
+  "7a20186d4ba8b014",
+  "dfe06c445fe22497",
+  "11dfb0628247a076",
+  "abe508db49dcc6f8",
+  "4ac2477d34834a27",
+  "8df3b67ed96bd32a",
+  "24b8149cee92c2b4",
+  "64e7eae1bd06a25d",
+  "a2cd2677a35b2dc3",
+  "48645a0dab334c77",
+  "b661c8af5699356c",
+  "6d66a1115fbeef7a",
+  "bbdc6f93e364d1f9",
+  "ce8633b8dc755cf1",
+  "e3a15dc37265bd38",
+  "314bfbf3db18f9cc",
+  "db16b3a2092a8a24",
+  "1e275cb900cdb9d7",
+  "c393b9653512fae7",
+  "53e9d9dda31aa4bd",
+  "e8ec7e1d2777953f",
+  "9f679b08e074f841",
+  "41212216c49ed285",
+  "6ee0ac9593118531",
+  "8c64ab6b49ede5d5",
+  "07468f4a5a428b1a",
+  "8267ea48f0402857",
+  "d9c521baadc0985b",
+  "40206b52feec5ce7",
+  "b6ee8dea2b46ad6f",
+  "ff9e13b5afb57187",
+  "48748bd2d8123245",
+  "99126b7fd07dcf69",
+  "436960f44e720171",
+  "cd0fbf6ae1bc5b65",
+  "dcaaa948047c0856",
+  "a676418dfede9fb3",
+  "65cf2d3327232a3e",
+  "d527e06bf313e68a",
+  "d546e13aa53e1217",
+  "8a92bc04ec06e7d3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 541,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://tpca.maxapex.ws/apex/f?p=127:1:13343387232742:::::",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/parks"
+    ]
+   },
+   {
+    "url": "https://crimestoppers-uk.org/give-information/forms/pre-form",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/domestic-abuse-help-services-directory"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "deprecated-html": 5,
+  "resources": 49,
+  "images": 49,
+  "standards": 24,
+  "link-check": 49,
+  "third-party": 15,
+  "plain-language": 30,
+  "lighthouse": 4,
+  "public-interest": 4,
+  "performance-resources": 14,
+  "alfa": 20,
+  "security": 5,
+  "sustainability": 6,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T19:31:42.996Z"
+}
