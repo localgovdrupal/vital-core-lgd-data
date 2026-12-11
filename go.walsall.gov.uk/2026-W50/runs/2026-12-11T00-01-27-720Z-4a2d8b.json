@@ -1,0 +1,191 @@
+{
+ "runId": "2026-12-11T00-01-27-720Z-4a2d8b",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T00:01:28.304Z",
+ "scanned": [
+  "7a03a62b26e79717",
+  "d07de9fa832a35d6",
+  "806f64a78d668e7c",
+  "32532273cbea9295",
+  "29b0a4b1503277a3",
+  "562ee40c0ba5a72d",
+  "0950e963918b4ccc",
+  "c2592296a9e5d3d7",
+  "6288d2ef337d2251",
+  "b730f7e2045836f6",
+  "664573579fc833e8",
+  "0f690fe1c69073b9",
+  "b6e6c9a1a78f7ebf",
+  "8e8d1e95c3fd8c14",
+  "079ca5943da090b8",
+  "5f24116c9177c60a",
+  "05de3a22ba4502ab",
+  "9786fce3cba09f43",
+  "b3ee0bf7edaf53c8",
+  "697a0914799f09a3",
+  "729aa0cc62370d53",
+  "5951f7a86a503145",
+  "7e198b159b7c781c",
+  "3207410a9eb90119",
+  "8b729f46fe984d87",
+  "c0b338a1518ae5be",
+  "1cf82830b55c27db",
+  "86351f1f39d89e2c",
+  "4541c961040412b8",
+  "68400721a051ef61",
+  "2190749b0e3f7f4b",
+  "389ce4ca8149bcc7",
+  "7b511836b6a11d21",
+  "f7c8b8f7e2264414",
+  "f64d612fca124295",
+  "21d8ba11381c596b",
+  "52eb791c41127766",
+  "533d743c6d730f0c",
+  "5bb4a824ce8cdb11",
+  "3658406e1f9c0a90",
+  "8de812da70f1edcd",
+  "359ae596c4a24f03",
+  "5f3cbcfead204bd1",
+  "b7d4b1a5547a2e3f",
+  "3a903528c5c0aa59",
+  "a9a3b309f6999759",
+  "c3c4e9eeca01a2fe",
+  "d52dfb54abb55709",
+  "6a1c3cea56db0d1c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 223,
+  "checked": 223,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/how-get-your-household-energy-payment"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcmispublic.walsall.gov.uk%2Fcmis%2FMeetings%2Ftabid%2F70%2Fctl%2FViewMeetingPublic%2Fmid%2F397%2FMeeting%2F3734%2FCommittee%2F464%2FDefault.aspx&data=05%7C01%7CCommunications%40walsall.gov.uk%7Ceae856ee0f8f45c54d8a08db2640f3fa%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638145832632498976%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=87iGwN9Bn8Zq9MagyEr3Lbpe8%2F1ZeGkMB7hQST73Xok%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/outcome-licensing-sub-committee-16-march-2023"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Faisapps.sonicfoundry.com%2FAuditelScheduler%2FCreateSchedules%2FPast%2F41&data=05%7C01%7CCommunications%40walsall.gov.uk%7Ceae856ee0f8f45c54d8a08db2640f3fa%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638145832632498976%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=7myB5OiZWDmYT8BbUkfZdv0FyNqN%2BG5%2B%2FuWNfDoxGOk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/outcome-licensing-sub-committee-16-march-2023"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/www.walsall.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/your-council/open-data/datasets/a-to-z-of-services"
+    ]
+   },
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/walsall-libraries/our-libraries/streetly-district-library",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/reading-friends-20"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fchristmas-waste-collections&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7C8a487c29e215442439bc08de373f0dba%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639008941295146650%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BT0ainFFD1lsxI9mkEjvgbJuqQPItOlOOIrzARjAAps%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-waste-and-recycling-information-2025-christmas-and-new-year-season"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchwalsall.co.uk/share-your-views",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/healthwatch-walsall-have-your-say"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 23,
+  "plain-language": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 22,
+  "third-party": 13,
+  "link-check": 49,
+  "lighthouse": 6,
+  "sustainability": 8,
+  "performance-resources": 14,
+  "deprecated-html": 7,
+  "tech": 5,
+  "public-interest": 5,
+  "security": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T00:13:20.764Z"
+}
