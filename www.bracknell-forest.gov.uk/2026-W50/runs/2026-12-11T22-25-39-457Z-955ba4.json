@@ -1,0 +1,172 @@
+{
+ "runId": "2026-12-11T22-25-39-457Z-955ba4",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T22:25:39.867Z",
+ "scanned": [
+  "8c7199161fbb7002",
+  "6e161c3494cb587b",
+  "82176399c13a4fab",
+  "db1536fc0472b5a9",
+  "2eaf3f6b7a5f3187",
+  "98bedc64e79e4ecf",
+  "a38f8b96ac288a21",
+  "46920fb1616dc43e",
+  "8c537e32ce6ca130",
+  "46328cce36e2d72f",
+  "3180b515335b12b6",
+  "8f45229e023cfd9b",
+  "0b13cf5df019c33f",
+  "76fff31416fe9e1b",
+  "12cb087193cef5b1",
+  "296a5bf41ff32f62",
+  "f1b5164a04c91128",
+  "2e01e5e873a31206",
+  "d6562c353869ba96",
+  "a1fd651bea20f49d",
+  "0c969cf992d277d7",
+  "001537c7fc222ac6",
+  "6aa45509e7761168",
+  "492dcb01dd28a2ce",
+  "f98a15775a06af7c",
+  "a4dd83b5154bd4c0",
+  "80df4a56d8d5511e",
+  "799a5e6de65581f1",
+  "eb3664a1fba789cd",
+  "542f90d4d688a8a1",
+  "ab76e8ace2629d9c",
+  "77b8d158cc3a35bf",
+  "70a8e10bd9824e56",
+  "9c7e8df2c131b962",
+  "fcca4d6e207c5240",
+  "1e0ed139128119a8",
+  "f040633342c835bb",
+  "a4a432eb46651898",
+  "7a7185eb2c74d2d7",
+  "baf91bc3f024594c",
+  "6b50a556a2c5e705",
+  "9de37bb8f59dabab",
+  "fcaf44afabfe37b9",
+  "05427341164f1c56",
+  "f3e89313af166198",
+  "69f64a7c942e8a1d",
+  "c730e12a98e211c9",
+  "f67e429f85c3b024",
+  "c7de9637edf502c1",
+  "f6e1fc513e4fc7c0"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 394,
+  "checked": 394,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/open-air-memorial-service",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/bracknell-forest-film-and-tv-hotspot",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/remembrance-sunday-events"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/open-air-memorial-service",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/bracknell-forest-film-and-tv-hotspot",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/remembrance-sunday-events"
+    ]
+   },
+   {
+    "url": "https://www.wildridingsprimary.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wildridings-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/app/fee-calculator",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/fees-and-timescales"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 21,
+  "plain-language": 26,
+  "resources": 50,
+  "images": 50,
+  "standards": 23,
+  "link-check": 50,
+  "performance-resources": 11,
+  "lighthouse": 7,
+  "third-party": 14,
+  "security": 5,
+  "tech": 6,
+  "public-interest": 5,
+  "sustainability": 5,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T22:32:07.356Z"
+}
