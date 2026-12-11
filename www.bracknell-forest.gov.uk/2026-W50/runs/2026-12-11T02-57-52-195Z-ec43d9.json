@@ -1,0 +1,182 @@
+{
+ "runId": "2026-12-11T02-57-52-195Z-ec43d9",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T02:57:55.147Z",
+ "scanned": [
+  "3128439fce30ff5e",
+  "28adf97bd039b219",
+  "c221da17517a3154",
+  "806585bde00e6e09",
+  "7970441e0e77f836",
+  "1b1d9c6d54e847b4",
+  "f29ac329ecef9666",
+  "f34594419eb4ad97",
+  "64db19e675878965",
+  "273d4f0aa583034f",
+  "97140a6fb73cdcb4",
+  "584920b0ef668b45",
+  "c3b8a5cc81c2a3e1",
+  "b812c966d4a598d5",
+  "6192608209399ba4",
+  "bf93ca0e7f9ede6e",
+  "21479c64f9cd4bc9",
+  "2c8e59de224ebd18",
+  "5c99cba915dc60b2",
+  "27274ef8096bff96",
+  "545f4151f2d2a925",
+  "22a310fb841b8068",
+  "abcff7aca05b57b7",
+  "1224bce1c057c0f2",
+  "32c67729baa8635a",
+  "5744d2cef972e7f0",
+  "c476a1c8fe23cc67",
+  "fc053abf30c1adc5",
+  "06ddd7ec3356bd6e",
+  "2a1f688eae5c6f83",
+  "97285756cf263b65",
+  "21464d75a6b82b27",
+  "31226a093d69c823",
+  "e3f3417d7c9aeaef",
+  "85b5f586e762b6c2",
+  "bca01f6eb08dff31",
+  "18d83194f55774eb",
+  "6d233a2550eab57d",
+  "907322e9ea84ad64",
+  "fdd7fe4f93fa1064",
+  "1a15f031c7dd51dc",
+  "1821efa774a4adc2",
+  "5be64f86b0b1ca4a",
+  "ce32dac50a3a4a9c",
+  "fedc7a74f71dde32",
+  "8eb638d49a182560",
+  "b252232650b0705c",
+  "1b2859b5f66c2ed5",
+  "7a93de97d8662428",
+  "b281031220592e89"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 392,
+  "checked": 392,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive?page=1",
+     "https://www.bracknell-forest.gov.uk/news/archive?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/fresh-new-play-fort-look-out",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/summer-holiday-activities-around-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive?page=1",
+     "https://www.bracknell-forest.gov.uk/news/archive?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/fresh-new-play-fort-look-out",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/summer-holiday-activities-around-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.crownwoodschool.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crown-wood-primary-school"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/disabled-persons-bus-pass"
+    ]
+   },
+   {
+    "url": "https://acp.planninginspectorate.gov.uk/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/planning-decisions-and-appeals/appeals"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 32,
+  "resources": 50,
+  "images": 50,
+  "standards": 29,
+  "security": 4,
+  "link-check": 50,
+  "alfa": 23,
+  "tech": 7,
+  "third-party": 11,
+  "performance-resources": 18,
+  "public-interest": 5,
+  "lighthouse": 4,
+  "deprecated-html": 6,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T03:03:53.092Z"
+}
