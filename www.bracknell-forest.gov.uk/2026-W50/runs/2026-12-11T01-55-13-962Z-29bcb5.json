@@ -1,0 +1,194 @@
+{
+ "runId": "2026-12-11T01-55-13-962Z-29bcb5",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-11T01:55:17.089Z",
+ "scanned": [
+  "eea339bdebec5cc6",
+  "5c923a9237559144",
+  "c5cb9318266767e0",
+  "c1667c549b67c760",
+  "4955c102a7c31135",
+  "3afaf266df27ddf2",
+  "4615a8038d66d5b8",
+  "def97a59a745653c",
+  "da07a8a6e604abb3",
+  "7e81a2d0317aeb08",
+  "2349325c34fd70ae",
+  "1152a13a72bb09ed",
+  "24a759242d0e57e1",
+  "2c79b8dae2b48d32",
+  "a4c422701d0ecf06",
+  "720f0faabfef3f49",
+  "e22eb5d50850fd8a",
+  "e69aa8e343c5fb71",
+  "cd0fe342f32ebb1e",
+  "2276040cc1202f2d",
+  "35fc14c0f4f4371b",
+  "09243ea68e29b9bb",
+  "70838c83a6ed9307",
+  "bdb8dfc3bd058108",
+  "840a87ca01126806",
+  "cd554e10b1fff9cd",
+  "55d82b1b48100f7e",
+  "c8f82633c452bdd9",
+  "5fa135ed8b7cf833",
+  "16cf8618bee1fe5a",
+  "26c5b1f4e48bdd95",
+  "1f3901223531b3cf",
+  "5837986a05a3f4fb",
+  "5bf365f8627cf92d",
+  "cc521d57add3da42",
+  "958478c37aafa539",
+  "f461c05fe0a38e20",
+  "561bbb68440ffa94",
+  "a1ef44c60014ff88",
+  "f75f83e67c839d3d",
+  "e79d9d0d444730e9",
+  "877eae28456893fe",
+  "37f41edff25de52c",
+  "0d89b37255343114",
+  "b2c8c8edb51eb6b8",
+  "dfbb485bbfe5012d",
+  "0a8d9e32259acf74",
+  "703e5aee142a82e8",
+  "4b7baa2c36c622ef",
+  "5a7b1ae1269f6921"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 469,
+  "checked": 469,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/221753?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/primary-teacher-job-sharing"
+    ]
+   },
+   {
+    "url": "https://www.stmargaretclitherowbracknell.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/st-margaret-clitherow-catholic-primary-school"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-climate-bond-launching-december"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-climate-bond-launching-december"
+    ]
+   },
+   {
+    "url": "http://maps.nls.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://www.stmichaelseasthampstead.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/st-michaels-easthampstead-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 26,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "sustainability": 6,
+  "performance-resources": 12,
+  "alfa": 26,
+  "standards": 20,
+  "security": 3,
+  "third-party": 8,
+  "public-interest": 3,
+  "lighthouse": 8,
+  "deprecated-html": 4,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-11T02:01:58.833Z"
+}
