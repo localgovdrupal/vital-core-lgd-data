@@ -1,0 +1,195 @@
+{
+ "runId": "2026-12-12T00-27-18-237Z-c25ee4",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T00:27:18.745Z",
+ "scanned": [
+  "186b0035774309dc",
+  "fe45c57119763fa0",
+  "a9abfd67bbd3b2b5",
+  "06b19870b6422694",
+  "47ae0b17e5820350",
+  "679593fb9ef89574",
+  "827395548ddcf7c7",
+  "ad4872a1054a31dd",
+  "0af5547f3b7a7b7c",
+  "729048f05aa6a7e6",
+  "53527baa641e88b9",
+  "c6bbe76a00d67779",
+  "6d39d77be994d7b4",
+  "0dd7c96f744d3eee",
+  "a0b9452a8e064b99",
+  "86ac72a836bc489c",
+  "5c166147f8fd2a0a",
+  "c9ea23e9b648c4d4",
+  "6c188d6926ecfb3c",
+  "63cfefa610cbc64a",
+  "08927036af3616f5",
+  "df9f829476579818",
+  "669916f363ff8650",
+  "c521b5864f1322f0",
+  "4d215ed694993bdc",
+  "99adf50f2b41926e",
+  "725fa9160539cc40",
+  "4beec14f03596977",
+  "dbe81e95b6119ae4",
+  "40faafc5326fe534",
+  "c6a9bf6d674a63ee",
+  "ea8bee07d5908933",
+  "b76c6939c8a1779d",
+  "1b4cc85829a46d6c",
+  "e595a75220620c3b",
+  "411d8109eb1f625f",
+  "b1c483df7640a084",
+  "56a977654b2d6979",
+  "eeb56003cd40986c",
+  "e317d1d6dd4cc980",
+  "4b822b33ccc97909",
+  "9edde9295a0c7c9f",
+  "3f8740fc08e74784",
+  "de2a82a7a6a236a9",
+  "53a2b49f90811f6e",
+  "c46dae319b0a6a86",
+  "ceedcef371683d34",
+  "54fea4055d831969",
+  "324d7dbc3a958634"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 396,
+  "checked": 396,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.st-michaels-school.org/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/schools-and-learning/schools/schools-directory/st-michaels-sandhurst-ce-primary-school"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/making-participation-real",
+     "https://www.bracknell-forest.gov.uk/news/promote-your-organisation-bracknell-forest-residents",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-students-celebrate-key-stage-4-success"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/making-participation-real",
+     "https://www.bracknell-forest.gov.uk/news/promote-your-organisation-bracknell-forest-residents",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-students-celebrate-key-stage-4-success"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchbracknellforest.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/how-give-feedback"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/subscribe-to-libraries",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/using-your-library"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/exam-results",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-students-celebrate-key-stage-4-success"
+    ]
+   },
+   {
+    "url": "https://www.woodenhill.bracknell-forest.sch.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wooden-hill-primary-and-nursery-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 26,
+  "resources": 48,
+  "images": 48,
+  "third-party": 18,
+  "link-check": 48,
+  "alfa": 24,
+  "standards": 20,
+  "performance-resources": 10,
+  "sustainability": 6,
+  "deprecated-html": 1,
+  "tech": 6,
+  "lighthouse": 6,
+  "security": 2,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T00:33:58.984Z"
+}
