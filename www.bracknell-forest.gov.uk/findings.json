@@ -1,6 +1,6 @@
 {
  "domain": "www.bracknell-forest.gov.uk",
- "updatedAt": "2026-12-11T06:08:08.720Z",
+ "updatedAt": "2026-12-12T06:07:26.354Z",
  "findings": {
   "VS-a0bdbdf6": {
    "engine": "axe-core",
@@ -14,10 +14,13 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 2,
+   "lastPagesAffected": 5,
    "lastAffectedPages": [
     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory",
-    "https://www.bracknell-forest.gov.uk/events"
+    "https://www.bracknell-forest.gov.uk/events?category=167&dates=choose&end=&neighbourhood=All&price=All&start=&title=",
+    "https://www.bracknell-forest.gov.uk/events?category=167&dates=choose&end=&neighbourhood=All&page=1&price=All&start=2026-12-12&title=",
+    "https://www.bracknell-forest.gov.uk/events",
+    "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory?page=0"
    ]
   },
   "VS-646b1e0b": {
@@ -32,21 +35,34 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 6,
+   "lastPagesAffected": 19,
    "lastAffectedPages": [
     "https://www.bracknell-forest.gov.uk/children-and-family-services/best-start-family-hubs/best-start-family-hub-activities",
+    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else",
     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else/support-children-and-young-people",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/application-building-control-approval-full-plans",
+    "https://www.bracknell-forest.gov.uk/parks-and-countryside/wildlife-and-biodiversity/wildlife-surveying",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roadworks/renewing-road-surfaces",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/council-plan-2023-2027/engaged-and-healthy-communities",
     "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/care-leavers/care-leavers-community",
-    "https://www.bracknell-forest.gov.uk/council-and-democracy/councillors/councillor-allowances/councillor-allowances-paid-2025-2026"
+    "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme/apprentice-feedback",
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/children-and-young-people-looked-after/worried",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/disabled-facilities-grants-and-other-assistance/mandatory-disabled-facilities-grant/how-apply",
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/information-early-years-providers/early-years-forum",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/forestcare/responder-service/responder-service-agreement-and-terms-and-conditions",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/councillors/councillor-allowances/councillor-allowances-paid-2025-2026",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/council-plan-2023-2027/green-and-sustainable-environment",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/roads-parking-and-transport-strategies-and-policies/highways-winter-service-plan-2024-2025",
+    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/domestic-abuse-information-professionals/resources-domestic-abuse-professionals/domestic-abuse-cue-card",
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/children-and-young-people-looked-after/your-rights",
+    "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/starting-secondary-school"
    ]
   },
-  "VS-cb53cc4d": {
+  "VS-fbf54eba": {
    "engine": "Siteimprove Alfa",
-   "ruleId": "sia-r111",
-   "summary": "Target size is at least 44×44 CSS pixels (Enhanced) (WCAG 2.5.5)",
-   "wcag": "2.5.5",
+   "ruleId": "sia-r74",
+   "summary": "Paragraph font size uses a relative unit (WCAG 1.4.8)",
+   "wcag": "1.4.8",
    "severity": "Moderate",
    "firstSeen": "2026-W50",
    "lastSeen": "2026-W50",
@@ -54,33 +70,50 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 149,
+   "lastPagesAffected": 1,
    "lastAffectedPages": [
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/corporate-parenting-strategy-2025-2028"
+   ]
+  },
+  "VS-cb53cc4d": {
+   "engine": "Siteimprove Alfa",
+   "ruleId": "sia-r111",
+   "summary": "Target size is at least 44×44 CSS pixels (Enhanced) (WCAG 2.5.5)",
+   "wcag": "2.5.5",
+   "severity": "Serious",
+   "firstSeen": "2026-W50",
+   "lastSeen": "2026-W50",
+   "_weeks": [
+    "2026-W50"
+   ],
+   "weeksSeen": 1,
+   "lastPagesAffected": 305,
+   "lastAffectedPages": [
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/information-early-years-providers/resources-early-years-providers/early-years-foundation-stage-and-development-matters-advice",
     "https://www.bracknell-forest.gov.uk/health-and-social-care/emergency-duty-service-eds",
     "https://www.bracknell-forest.gov.uk/children-and-family-services/best-start-family-hubs/best-start-family-hub-activities",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/car-park-directory/larks-hill-car-park",
     "https://www.bracknell-forest.gov.uk/jobs/work-experience-council/apply-work-experience-council",
     "https://www.bracknell-forest.gov.uk/leisure-and-events/community-centre-directory/new-priestwood-community-centre",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/apply-dropped-kerb",
     "https://www.bracknell-forest.gov.uk/help/privacy-notices/look-out-discovery-centre-privacy-notice",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/south-east-plan",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/trains",
+    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else",
     "https://www.bracknell-forest.gov.uk/housing/energy-home",
     "https://www.bracknell-forest.gov.uk/street-cleaning/litter-and-litter-bins",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/what-check-applying",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/annual-return",
+    "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/make-claim",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/council-plan-2023-2027/underpinning-principles",
     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else/support-children-and-young-people",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/road-repairs-and-issues/traffic-lights/report-faulty-street-light",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/care-services-bracknell-forest/care-homes",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/application-building-control-approval-full-plans",
+    "https://www.bracknell-forest.gov.uk/events/after-school-crafts-sandhurst-library",
     "https://www.bracknell-forest.gov.uk/health-and-social-care/blue-badge-scheme/apply-renew-or-replace-blue-badge",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/give-feedback-about-bracknell-forest-building-control",
-    "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/community-mental-health-team-older-adults",
-    "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/private-fostering-information-professionals",
-    "https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/cabbage-hill",
-    "https://www.bracknell-forest.gov.uk/parks-and-countryside/trees/crowthorne-road-woodland-project",
-    "https://www.bracknell-forest.gov.uk/street-cleaning/fly-posting",
-    "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/open-access-land",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/neighbourhood-planning/winkfield-neighbourhood-plan",
-    "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/kennel-lane-school"
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/give-feedback-about-bracknell-forest-building-control"
    ]
   },
   "VS-7430f84c": {
@@ -95,8 +128,10 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 300,
+   "lastPagesAffected": 597,
    "lastAffectedPages": [
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/older-persons-bus-pass",
+    "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/information-early-years-providers/resources-early-years-providers/early-years-foundation-stage-and-development-matters-advice",
     "https://www.bracknell-forest.gov.uk/health-and-social-care/emergency-duty-service-eds",
     "https://www.bracknell-forest.gov.uk/children-and-family-services/best-start-family-hubs/best-start-family-hub-activities",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/car-park-directory/new-road-car-park",
@@ -106,22 +141,20 @@
     "https://www.bracknell-forest.gov.uk/libraries/reading-inspiration/books-month-archive",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/eligibility",
     "https://www.bracknell-forest.gov.uk/leisure-and-events/community-centre-directory/new-priestwood-community-centre",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/apply-dropped-kerb",
     "https://www.bracknell-forest.gov.uk/help/privacy-notices/look-out-discovery-centre-privacy-notice",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/south-east-plan",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/trains",
+    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else",
     "https://www.bracknell-forest.gov.uk/housing/energy-home",
     "https://www.bracknell-forest.gov.uk/street-cleaning/litter-and-litter-bins",
+    "https://www.bracknell-forest.gov.uk/housing/information-landlords/private-rentals/direct-let-scheme",
+    "https://www.bracknell-forest.gov.uk/parks-and-countryside/outdoor-activities/countryside-conservation",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/highways-public-notices/ringmead-speed-limit-zone",
     "https://www.bracknell-forest.gov.uk/events/singing-and-movement-bullbrook-community-centre",
     "https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/frost-folly",
-    "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
-    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/what-check-applying",
-    "https://www.bracknell-forest.gov.uk/leisure-and-events/look-out-discovery-centre/birthday-parties",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/annual-return",
-    "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/deaths-funerals-and-cemeteries/register-death",
-    "https://www.bracknell-forest.gov.uk/news/archive/202608",
-    "https://www.bracknell-forest.gov.uk/news/2026/11/local-climate-bond-launching-december",
-    "https://www.bracknell-forest.gov.uk/housing/homelessness-advice/homelessness-advice-16-18-year-olds",
-    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else/support-children-and-young-people"
+    "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships"
    ]
   },
   "VS-cd69be3a": {
@@ -136,12 +169,14 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 25,
+   "lastPagesAffected": 48,
    "lastAffectedPages": [
     "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/eligibility",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/what-check-applying",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/annual-return",
+    "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/make-claim",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/write-or-partial-write",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/guidance-making-planning-application",
     "https://www.bracknell-forest.gov.uk/business-information/licensing/planning-event-bracknell-forest/event-licences",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/making-planning-application",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/planning-decisions-and-appeals/appeals",
@@ -150,19 +185,17 @@
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/debt-management-plans",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/advice-residents-mobile-home-sites/planning-advice",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/administration-order",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/library-core-documents",
     "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/early-years-funding/more-information-about-funded-childcare",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/disabled-facilities-grants-and-other-assistance/mandatory-disabled-facilities-grant/starting-works",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/resident-parking-scheme/how-apply",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/resident-parking-scheme/permit-eligibility",
+    "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/bankruptcy",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/extended-holds",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/sustainable-drainage-systems/sustainable-drainage-systems-and-planning-applications",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roads-and-street-works-licences/street-works-permit-scheme/about-permit-scheme",
-    "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/debt-relief-order",
-    "https://www.bracknell-forest.gov.uk/benefits-and-support/universal-credit/about-universal-credit",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/post-submission-documents",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/proposed-modifications",
-    "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/early-years-funding/early-years-entitlements",
-    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/business-continuity/business-continuity-training",
-    "https://www.bracknell-forest.gov.uk/council-and-democracy/localism-act/about-localism-act",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/rates",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/bracknell-forest-local-plan/about-bracknell-forest-local-plan"
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/monitoring/economy-and-employment-monitoring",
+    "https://www.bracknell-forest.gov.uk/business-information/licensing/planning-event-bracknell-forest/serving-food"
    ]
   },
   "VS-8806389c": {
@@ -177,12 +210,14 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 25,
+   "lastPagesAffected": 48,
    "lastAffectedPages": [
     "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/eligibility",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/dropped-kerbs-vehicle-access/what-check-applying",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/annual-return",
+    "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/applying-housing-benefit/make-claim",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/write-or-partial-write",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/guidance-making-planning-application",
     "https://www.bracknell-forest.gov.uk/business-information/licensing/planning-event-bracknell-forest/event-licences",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/making-planning-application",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/planning-decisions-and-appeals/appeals",
@@ -191,19 +226,17 @@
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/debt-management-plans",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/advice-residents-mobile-home-sites/planning-advice",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/administration-order",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/library-core-documents",
     "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/early-years-funding/more-information-about-funded-childcare",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/disabled-facilities-grants-and-other-assistance/mandatory-disabled-facilities-grant/starting-works",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/resident-parking-scheme/how-apply",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/resident-parking-scheme/permit-eligibility",
+    "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/bankruptcy",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/informal-debt-options/extended-holds",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/sustainable-drainage-systems/sustainable-drainage-systems-and-planning-applications",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roads-and-street-works-licences/street-works-permit-scheme/about-permit-scheme",
-    "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/debt-options/formal-debt-options/debt-relief-order",
-    "https://www.bracknell-forest.gov.uk/benefits-and-support/universal-credit/about-universal-credit",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/post-submission-documents",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/proposed-modifications",
-    "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/early-years-funding/early-years-entitlements",
-    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/business-continuity/business-continuity-training",
-    "https://www.bracknell-forest.gov.uk/council-and-democracy/localism-act/about-localism-act",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/community-infrastructure-levy/rates",
-    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/bracknell-forest-local-plan/about-bracknell-forest-local-plan"
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/monitoring/economy-and-employment-monitoring",
+    "https://www.bracknell-forest.gov.uk/business-information/licensing/planning-event-bracknell-forest/serving-food"
    ]
   },
   "VS-2cd767ca": {
@@ -235,28 +268,33 @@
     "2026-W50"
    ],
    "weeksSeen": 1,
-   "lastPagesAffected": 20,
+   "lastPagesAffected": 49,
    "lastAffectedPages": [
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/car-park-directory/larks-hill-car-park",
+    "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/get-help-yourself-or-someone-else",
+    "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/highways-public-notices/ringmead-speed-limit-zone",
     "https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/frost-folly",
+    "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/rights-way-improvement-plan",
     "https://www.bracknell-forest.gov.uk/benefits-and-support/money-and-debt-advice/increase-your-income",
+    "https://www.bracknell-forest.gov.uk/schools-and-learning/bracknell-forest-virtual-school/support-previously-looked-after-children",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/dementia-forum-feedback",
     "https://www.bracknell-forest.gov.uk/council-and-democracy/overview-and-scrutiny/overview-and-scrutiny-bracknell-forest",
     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/advice-residents-mobile-home-sites/planning-advice",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/highways-public-notices/amendment-order-2026-no-5-disabled-parking-spaces",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/resident-parking-scheme/permit-eligibility",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/drugs-and-alcohol-advice/underage-drinking",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/copyright-re-using-public-sector-information",
+    "https://www.bracknell-forest.gov.uk/broadband-cabinets",
     "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/health-and-social-care-strategies-and-policies/all-age-integrated-carers-strategy-2024-2029",
+    "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/planning-policy-overview",
+    "https://www.bracknell-forest.gov.uk/schools-and-learning/bracknell-forest-virtual-school/virtual-school-guidance-social-workers",
+    "https://www.bracknell-forest.gov.uk/news/2026/05/right-school-place-every-child-bracknell-forest",
     "https://www.bracknell-forest.gov.uk/leisure-and-events/swinley-forest/playground",
+    "https://www.bracknell-forest.gov.uk/business-information/filming-bracknell-forest/forests-and-woodland-filming",
+    "https://www.bracknell-forest.gov.uk/health-and-social-care/forestcare/range-sensors/medication-dispenser",
+    "https://www.bracknell-forest.gov.uk/council-and-democracy/get-in-touch/complaints/data-protection-complaints",
     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/street-lighting-led-upgrade",
-    "https://www.bracknell-forest.gov.uk/cost-living-support/help-energy-costs",
-    "https://www.bracknell-forest.gov.uk/news/archive/202601",
-    "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/libraries-strategies-and-policies",
-    "https://www.bracknell-forest.gov.uk/council-and-democracy/overview-and-scrutiny/reviews-and-responses/child-criminal-exploitation",
-    "https://www.bracknell-forest.gov.uk/jobs/volunteering/take-pride/guidance-volunteer-litter-pickers",
-    "https://www.bracknell-forest.gov.uk/leisure-and-events/community-centre-directory/new-great-hollands-community-centre",
-    "https://www.bracknell-forest.gov.uk/help/privacy-notices/migration-support-privacy-notice",
-    "https://www.bracknell-forest.gov.uk/libraries/library-directory/binfield-library",
-    "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/suspensions-and-permanent-exclusions/managed-moves",
-    "https://www.bracknell-forest.gov.uk/leisure-and-events/community-centre-directory/bullbrook-community-centre"
+    "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-governors"
    ]
   }
  }
