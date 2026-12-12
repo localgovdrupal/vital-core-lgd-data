@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-12T23-20-44-414Z-c05250",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T23:20:45.649Z",
+ "scanned": [
+  "53628c4815734dea",
+  "581d96d04de93840",
+  "bc11e0b9673a0e2f",
+  "1fee41bb59cb9ef8",
+  "30a73e3c9f77387d",
+  "d382829a98398564",
+  "67644cf3ab0c79e7",
+  "ec5ac880a4c66db1",
+  "b9826d7908856ce0",
+  "62a802547aed81ed",
+  "2c1ead99a6af1a8d",
+  "061f02ef18d90aff",
+  "a644f0c469e0e4ee",
+  "66c2e576766bc009",
+  "8cfe58056875af86",
+  "08da2aa3e2f5b9a5",
+  "a546cf7bd76c4715",
+  "dba384aa49d79f10",
+  "616f5cdb8ed42cba",
+  "db26bab8e652966b",
+  "157aa0a0751c6376",
+  "6d06c1bc3d50a0e4",
+  "03824fa9dbff0807",
+  "d6fb566e66547cfc",
+  "4aff2e16230ffc32",
+  "1095942d210521e1",
+  "b7c4aeb997ef0b68",
+  "5117980b1c2021e1",
+  "4ae0ea11bb3b6fb2",
+  "243856adee7c8e6f",
+  "bbbc670e0b5ef217",
+  "4f681e6cf9460dec",
+  "9dc6452f5f7a1bef",
+  "9a5903c706ce67be",
+  "af1bf3e1a431b1e1",
+  "decd0a129e3d5bcb",
+  "b84ef8164189d1b2",
+  "d7244269c9a49e5c",
+  "a1fbb44fbd9e4e2d",
+  "ca08e42678d7a848",
+  "9cb6e08d65688bd3",
+  "72da03178c6a035c",
+  "4490804492dfa3e4",
+  "3a48a31a25bf6d0d",
+  "69317e39e0a0e114",
+  "7f17e3ba30f3a85d",
+  "bf0e15a453c7dfa5",
+  "060cda5827a22748",
+  "423aa5c81ac29c5a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 298,
+  "checked": 298,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME;NEB",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/online-services-for-housing-benefit-and-council-tax-reduction"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/sites/default/files/2022-09/Strategic%20Housing%20Land%20Availability%20Assessment%202022.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/listed-buildings-conservation-and-environment/compulsory-purchase"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 18,
+  "plain-language": 20,
+  "resources": 48,
+  "images": 48,
+  "standards": 28,
+  "link-check": 48,
+  "sustainability": 8,
+  "performance-resources": 10,
+  "deprecated-html": 6,
+  "security": 10,
+  "third-party": 16,
+  "tech": 4,
+  "public-interest": 4,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T23:31:29.432Z"
+}
