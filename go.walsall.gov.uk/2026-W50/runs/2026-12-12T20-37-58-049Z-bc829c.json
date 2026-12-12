@@ -1,0 +1,165 @@
+{
+ "runId": "2026-12-12T20-37-58-049Z-bc829c",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T20:37:58.894Z",
+ "scanned": [
+  "33e487b2aeebbbb3",
+  "f876638cc41d5988",
+  "df4d34f9ff884a1c",
+  "40c5d40710f90072",
+  "bec06acc831a1361",
+  "fcc169b5560453af",
+  "9cdf556f1c4f615d",
+  "2874ae3a00ada88a",
+  "228b367ddaaa785d",
+  "8a59e854b7656c14",
+  "5a3a2e42793c2975",
+  "9f0b7fb315dd60ab",
+  "04a438640755272b",
+  "e2072f23c0edc2d0",
+  "08bc6fe802afcc79",
+  "5e0ccc86fbbe71f1",
+  "3c9f9f6105dfed8c",
+  "aad548470a5a1dde",
+  "8c511e51351bcbe0",
+  "7ba932fb4ff93ecb",
+  "99af32c8a9f58d98",
+  "89f65b2ae958aa0d",
+  "35dcbe927297bc29",
+  "d4622ca55eb6cef0",
+  "706306f5b2fb3f75",
+  "f7afffa0572c369b",
+  "e54224cb830e22ab",
+  "6a2848ce1852e070",
+  "e83c68ad08931898",
+  "389c04dc2063a96e",
+  "ce5dabe65ffe5b44",
+  "85654facd421cf71",
+  "521ba314a9328b50",
+  "65e08cc05fb087ae",
+  "31bc1493f756d59b",
+  "a7c3fc129994df61",
+  "591c25e2ed6e9ed1",
+  "f67b3de9f8dc5f21",
+  "fa784e1c5191af7a",
+  "ad31259facd0f179",
+  "30a63f64121e0f17",
+  "623f8bc10f5d2f56",
+  "1814bae285b7d168",
+  "62d49a9f4cb6de6c",
+  "19bfa8a4e48d5a90",
+  "528a606a24c22816",
+  "5e7baf3c8924fc25"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 227,
+  "checked": 227,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://www.stepstowork.co.uk/bridges/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/your-council/decision-making-in-walsall-borough/bcta/esf-2014-2020/co-financing/bbo"
+    ]
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/international-recruitment-toolkit-for-adult-social-care-providers/international-recruitment-toolkit-for-adult-social-care-providers-a-guide-to-good-practice.%20GOV.UK",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/guidance-international-workers-care-industry/guidance-employers"
+    ]
+   },
+   {
+    "url": "https://www.wmcaelects.co.uk/results/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/full-elections-results"
+    ]
+   },
+   {
+    "url": "https://www.westmidlandspcc.info/results/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/full-elections-results"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "alfa": 22,
+  "resources": 47,
+  "images": 47,
+  "standards": 30,
+  "tech": 8,
+  "link-check": 47,
+  "performance-resources": 13,
+  "plain-language": 26,
+  "deprecated-html": 7,
+  "third-party": 13,
+  "lighthouse": 4,
+  "public-interest": 9,
+  "security": 5,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T20:50:42.912Z"
+}
