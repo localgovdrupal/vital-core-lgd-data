@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-12T23-21-15-613Z-4da7ec",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T23:21:16.042Z",
+ "scanned": [
+  "c37b15a2687f41f1",
+  "771c1df56a4f2242",
+  "ac2860c58d22a882",
+  "80947b7666ae291a",
+  "9782af08493f2433",
+  "8dab8f3be9092324",
+  "5b4cb685ee4c66fb",
+  "b74c12a2bc829fdf",
+  "5e2cfed2088de951",
+  "97016e353beb7371",
+  "edad50dc535b2081",
+  "eaabb4287401d279",
+  "ca649ba57c3ee64e",
+  "7934f1177b1ae766",
+  "6f3683bbef0d19bc",
+  "1a44a8aaccc747c1",
+  "849622b51225a4b0",
+  "9d8ac7d7e358ddc3",
+  "7ab178d92240e41d",
+  "85f49a404ceffd39",
+  "0bec4849edadc6f5",
+  "eb668faaa85519a9",
+  "1e7cd56ae2caaa2f",
+  "88a8953a175893f7",
+  "18985a338661e13e",
+  "8cbde2f64a242309",
+  "df9c74b1b7d95697",
+  "b91cbc55e04dbc88",
+  "da196954b5d1373f",
+  "4fe232bd0d4f2825",
+  "54a45562405fe2f4",
+  "14bd49c725aaf5d4",
+  "9fe4a78153435f86",
+  "b6bf284212f8e73a",
+  "a13843571a0330d8",
+  "00291e5aacfdc544",
+  "cb69d670124f502b",
+  "40c6abf877d0f5e7",
+  "4c92fb3d7c54e06f",
+  "8f163a5145f41c49",
+  "ecc9d88627285557",
+  "acc4a5953e1ebdb9",
+  "6f16affac4ab0ea1",
+  "cc00733d533204ee",
+  "32460e685d89583e",
+  "080f2d2911dd557b",
+  "577fd6797d7d45c6",
+  "b5728ef6b79c9e4d",
+  "116bc669b2fcba4b",
+  "a508e9ca0ac0ce8b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 423,
+  "checked": 423,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-bracknell-forest-council-leader"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-bracknell-forest-council-leader"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/bracknell-forest-subscribe",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/customer-accounts"
+    ]
+   },
+   {
+    "url": "https://cst.org.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/hate-crime"
+    ]
+   },
+   {
+    "url": "https://cambiumpartnership.com/",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/joint-climate-action-board"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 28,
+  "plain-language": 26,
+  "deprecated-html": 4,
+  "resources": 50,
+  "images": 50,
+  "standards": 21,
+  "link-check": 50,
+  "third-party": 14,
+  "sustainability": 6,
+  "performance-resources": 10,
+  "lighthouse": 6,
+  "tech": 7,
+  "public-interest": 6,
+  "security": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T23:26:54.835Z"
+}
