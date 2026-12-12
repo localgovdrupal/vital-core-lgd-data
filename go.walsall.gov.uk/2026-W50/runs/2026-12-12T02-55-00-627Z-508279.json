@@ -1,0 +1,183 @@
+{
+ "runId": "2026-12-12T02-55-00-627Z-508279",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T02:55:03.298Z",
+ "scanned": [
+  "91c5d28e62faeb35",
+  "328d25f161bed70f",
+  "476b751971f1e93e",
+  "078d790b68450657",
+  "3d05d6c8c2aa5551",
+  "59bdd26e9a176504",
+  "d7765dee00dee3a5",
+  "0801a46e028a1549",
+  "70c371f4067333e2",
+  "709402c934a6eeef",
+  "aeef0c71915297e8",
+  "a54dd0a7dd550bfc",
+  "75a8db2c3e7a6f92",
+  "2e786e4671db205e",
+  "6337256bfffc3b19",
+  "a733e96374b0419e",
+  "4bc178985293630d",
+  "d9f1e19431817321",
+  "8454a8375287719f",
+  "26f27a782a9bfdfc",
+  "d535757dfe620c3e",
+  "c4996637397280fd",
+  "ffb103d5d8707082",
+  "0283ee9376ac1ca8",
+  "419e04a7db3079ee",
+  "1e0b4636b5744392",
+  "7e49020e7847173a",
+  "bd894a3b7a8e009f",
+  "117ffaf5d099b013",
+  "73ed09fe46ab78e0",
+  "e767c552db6200da",
+  "7bac797a3bc04327",
+  "bcfd1cd8d4183c5e",
+  "f99b7357c9a46946",
+  "b16efa1b3ece78d0",
+  "2b73b974a85d55fe",
+  "64500757fa744a1a",
+  "362deb9c701b6dbc",
+  "3561a9ac58cd47f7",
+  "c9598ff87955aa34",
+  "7cda48a18f6111b7",
+  "b2a25a8652b9ccde",
+  "97751a7efd7d3725",
+  "adf3a0a875f9424d",
+  "fc31b3684949d09e",
+  "c9d42cb45931b7f3",
+  "d22a126518fd5f24",
+  "15f7ae4bc65d5c43",
+  "6bfa729e3473d030"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 249,
+  "checked": 249,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/pay-your-council-tax-"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Forlo.uk%2FrafKw&data=05%7C01%7CNatasha.Mann%40walsall.gov.uk%7C5c1aada2f6f3477e46ed08db2eaf5ffc%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638155102977845844%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=0Dsfix1%2BJV%2BiQN9scO5tjUxU15tFJwTnzcwxNIedIos%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/national-emergency-alert-system-launches"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Forlo.uk%2F0lsij&data=05%7C01%7CNatasha.Mann%40walsall.gov.uk%7C5c1aada2f6f3477e46ed08db2eaf5ffc%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638155102977845844%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=WO0bbznvPwvauvZ0SLydGw9tTiHiouXcQzwZSGJsKM0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/national-emergency-alert-system-launches"
+    ]
+   },
+   {
+    "url": "https://www.wmcyclehire.co.uk/beryl/?_branch_match_id=953676953006310483",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/parking-and-travel/travel-and-transport/cycling"
+    ]
+   },
+   {
+    "url": "http://www.wmcyclehire.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/parking-and-travel/travel-and-transport/cycling"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.walsallcommunitynetwork.co.uk%2Fwarm-walsall&data=05%7C02%7CCommunications%40walsall.gov.uk%7C685bcf27c700451c5da608df4ee9147e%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639316435227626571%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=4Me9uS9HXgovwfeVr51kz0r0t%2F2NOQCis54S4IcNpPQ%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/warm-walsall-launches-help-residents-stay-warm-and-connected"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "plain-language": 27,
+  "resources": 46,
+  "images": 46,
+  "standards": 27,
+  "link-check": 46,
+  "performance-resources": 15,
+  "lighthouse": 2,
+  "alfa": 19,
+  "public-interest": 4,
+  "deprecated-html": 6,
+  "security": 6,
+  "third-party": 12,
+  "tech": 6,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T03:04:12.607Z"
+}
