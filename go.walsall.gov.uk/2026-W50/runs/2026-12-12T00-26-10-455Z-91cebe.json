@@ -1,0 +1,152 @@
+{
+ "runId": "2026-12-12T00-26-10-455Z-91cebe",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T00:26:11.615Z",
+ "scanned": [
+  "a995b7eb98d9b6e1",
+  "4046b2e65c2581a4",
+  "a6a70842953a9fb2",
+  "ae9abcb12c4c6ea7",
+  "0eabd6afc922561b",
+  "6f42483a5c938bb0",
+  "95d4206665cda405",
+  "f74119dd6bed1e60",
+  "bc723111951c1b6d",
+  "599d967fe7171f42",
+  "334c888378cbed90",
+  "58d1f376e9f6614d",
+  "b1db5b2cffd681bf",
+  "66336cd2adfa2550",
+  "bb7bba0e704efab1",
+  "26a3ef635a050afa",
+  "efe560d88459e72f",
+  "659a1822a6813776",
+  "27b937594a76c112",
+  "c6a7f8262618678a",
+  "c80838a8965ea7a2",
+  "90a7751daf1a6057",
+  "9f111db611d726f4",
+  "4198f79bd7f43e65",
+  "694c0957f20de917",
+  "1b80216a9791cbab",
+  "6d1104dadb0bc457",
+  "a64b360951519630",
+  "b0f102f7b2b9df74",
+  "dc10df1d990d7d15",
+  "05593bb346174e51",
+  "cb31c77f8f0eaa78",
+  "71a81a962d5848bb",
+  "036dd07705815420",
+  "993410857de2a89d",
+  "4bb2070ab128d094",
+  "9565908622587dc5",
+  "978848c0ecff42ac",
+  "b0f433b6c2961066",
+  "f9e62b13bce49c28",
+  "cb234a2110a83664",
+  "67c24bd2f9c1fe9f",
+  "36dc90017b9363e3",
+  "68d4da0c69226116",
+  "2129df843614b019",
+  "0e5625772cf68997",
+  "72e1106f24620b9f",
+  "8e9761c7d12390be",
+  "50fcaebe8896ad39",
+  "1e667ace2b59957e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 222,
+  "checked": 222,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://send.walsall.gov.uk/help-learning/education-health-and-care-ehc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/schools-and-learning/schools-in-walsall/school-admissions/support--for-send-vulnerable-and-excluded-children"
+    ]
+   },
+   {
+    "url": "https://www.walsall.gov.uk/budgethaveyoursay",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/consultation-starts-councils-budget-proposals-202627"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 11,
+  "axe": 47,
+  "plain-language": 26,
+  "resources": 47,
+  "images": 47,
+  "standards": 22,
+  "lighthouse": 5,
+  "link-check": 47,
+  "alfa": 26,
+  "third-party": 13,
+  "tech": 5,
+  "security": 5,
+  "deprecated-html": 4,
+  "public-interest": 5,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T00:35:26.218Z"
+}
