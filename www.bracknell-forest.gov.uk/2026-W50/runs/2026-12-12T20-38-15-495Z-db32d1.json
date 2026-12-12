@@ -1,0 +1,312 @@
+{
+ "runId": "2026-12-12T20-38-15-495Z-db32d1",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T20:38:15.916Z",
+ "scanned": [
+  "fd625aec0e167bc6",
+  "30922f4b211842c2",
+  "e1330d0535b1fdd1",
+  "fcd4e3d39b140931",
+  "6cba9d0c4cceb76e",
+  "12b200644fea0d98",
+  "004e02e3e811addd",
+  "c89fb2002cc8109b",
+  "4c91e12c4ea8a1fe",
+  "cf945cf7bfd02d9c",
+  "88e66c7a31e05beb",
+  "2bd4b769aa9b55b3",
+  "2cdfa4a7c4e381b9",
+  "e3e5c1d50ac0e606",
+  "62bdbc142d65342c",
+  "85878d080da4b5e8",
+  "19a8d058c0632ad9",
+  "3d9e2ed8f0bf73ba",
+  "938ce04057b87d33",
+  "75314a925c2ed8e6",
+  "52e40eab652c8671",
+  "d32395bb6a81f965",
+  "b7d91206e8b4932e",
+  "82bcbf1ee10a8e59",
+  "33f5dfd47dffd654",
+  "5893a9b9c92faec0",
+  "9de1396429f319bd",
+  "ee5e931e7128f66f",
+  "2178333b1c041081",
+  "918cd0f5e52596a0",
+  "24e5a41e1a16c626",
+  "99c4e00e7e2a1468",
+  "b80cd82880cf05c7",
+  "e6277c8b021557fc",
+  "aa474ea4b6ea3a4b",
+  "2bdffccf4f44e202",
+  "75b6a24489c8ae33",
+  "84dc3cb932079d29",
+  "1fa91594f827216a",
+  "de236acd1821b833",
+  "b93f32dc0b0f3fb2",
+  "376cb13bd46a1519",
+  "cb4e6d17fa1cbaab",
+  "616cde255c218ef7",
+  "ee605fe0159ca5b9",
+  "a4060e2df6866137",
+  "c825838a2c70dd55",
+  "31d4adf52203b411",
+  "2425cdb2200bbd99",
+  "3e8fe9363930250e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 462,
+  "checked": 462,
+  "brokenCount": 22,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/p44-rccee407",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/community-learning"
+    ]
+   },
+   {
+    "url": "https://www.bfcmychoice.org.uk/content/Information/PeopleLeavingArmedForces",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/parks-and-countryside",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside"
+    ]
+   },
+   {
+    "url": "https://www.modctp.co.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/cabinet-agrees-new-steps-improve-send-communication"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/cabinet-agrees-new-steps-improve-send-communication"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchbracknellforest.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/public-health-and-self-care"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/353792?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/351909?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/349777?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/348882?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/348453?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?job_type=Children%20Social%20Care",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/355339?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/354660?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/353773?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/353814?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/352272?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/jobs",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/driving-in-severe-weather",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/gritting/gritting-bracknell-forest"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "standards": 21,
+  "link-check": 49,
+  "public-interest": 11,
+  "performance-resources": 8,
+  "third-party": 17,
+  "plain-language": 24,
+  "tech": 6,
+  "alfa": 23,
+  "security": 4,
+  "deprecated-html": 3,
+  "sustainability": 4,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T20:44:27.449Z"
+}
