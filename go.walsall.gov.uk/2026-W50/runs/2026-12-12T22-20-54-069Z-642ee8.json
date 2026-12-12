@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-12T22-20-54-069Z-642ee8",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T22:20:55.862Z",
+ "scanned": [
+  "675099e4b5bee21e",
+  "eab091a3c12587e3",
+  "52405646facc99c1",
+  "594b6de5373cc0ef",
+  "ef5d0e4f62d32ffe",
+  "6ee7c8060da1ae05",
+  "864cdb5481ce04b5",
+  "f9203b0ef68816e8",
+  "e8c467115c992789",
+  "826debf6bd076e35",
+  "c4e227d095180b9d",
+  "6480e7ba44400cce",
+  "3dd254c69a2342aa",
+  "c1e042da28921693",
+  "286883a181ca7907",
+  "4424ffd6845370ef",
+  "971c4f2861b97577",
+  "816a3526ab3e7c5f",
+  "ade57c43d0d675b9",
+  "a50a03c92b41ff64",
+  "a0e006b63173ced0",
+  "3576fb40029570fc",
+  "bb551e8c3be70a90",
+  "83ae3036e73b066d",
+  "16bb8c5bba6fe7d6",
+  "8505b59e4f27d7ba",
+  "7442be8d2b26fe98",
+  "4e5c0915a2dcc041",
+  "f2cfb1debab5a3be",
+  "f59fecbcfa235693",
+  "05d8434fab33825e",
+  "7d41a97c4751c7c3",
+  "e8be415731de5158",
+  "3a52db392e35884c",
+  "681302349c7c2254",
+  "7b55738e52233abc",
+  "5ce2f14337d78a10",
+  "2515c59c326e8f6f",
+  "f89554a435c6e3a5",
+  "4109e595f778ac4c",
+  "026c40d629e5188e",
+  "72b64379a50db33b",
+  "10e57d5140c76235",
+  "625c09cdb0ced1be",
+  "af193093e054ede6",
+  "0cf8a840b93f08a6",
+  "cb3136a8bda40dca",
+  "27103fa8958e1dd2",
+  "c2b82e251e56f9e2",
+  "f03933f190d3d794"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 207,
+  "checked": 207,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/roller-skating-bloxwich-active-living-centre-4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 23,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "security": 5,
+  "tech": 5,
+  "third-party": 15,
+  "link-check": 50,
+  "alfa": 21,
+  "lighthouse": 6,
+  "performance-resources": 13,
+  "sustainability": 7,
+  "public-interest": 7,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T22:33:24.474Z"
+}
