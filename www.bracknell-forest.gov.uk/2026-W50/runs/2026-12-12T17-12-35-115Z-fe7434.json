@@ -1,0 +1,191 @@
+{
+ "runId": "2026-12-12T17-12-35-115Z-fe7434",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T17:12:37.326Z",
+ "scanned": [
+  "bf30948246b52066",
+  "0ed34027b5c0e775",
+  "73254c4bd57c1f9e",
+  "80b8a5a11560d6e9",
+  "bf57640106557db0",
+  "644dc7263b908b72",
+  "0597d2b53e17bdf2",
+  "3cd3e780e4591d74",
+  "4ee7bacd3fe48953",
+  "4430539275b854c3",
+  "791f83e306587e86",
+  "bf5f846511e448f7",
+  "c620bfb3b4136101",
+  "ef20115443447842",
+  "cbf3a24ad8773667",
+  "19b12d90ace5d4e5",
+  "33d92e2668abf919",
+  "b2dd05a44a509a1e",
+  "05faaa0321e0eef4",
+  "9d3785feebff8e31",
+  "7026757b3e14f3de",
+  "ee21f5c8c6e6ff37",
+  "f00387436bf19a84",
+  "2dfea2db6b78eaef",
+  "8a7ba7dee064dcbd",
+  "56677f28a6e72172",
+  "f8e279a2f7489aea",
+  "4fe21420c1ec57e9",
+  "c1308b6b8b9ed152",
+  "fe1055dd3a4ebcfc",
+  "3f803d53a93bed33",
+  "98ad00b6b2a28271",
+  "48de551f39d2ec64",
+  "1c6c78c8947ff4b4",
+  "cb3d9e06657eda85",
+  "163750c14bc49dc2",
+  "a6d8dbbfeedbe561",
+  "2a0d9fdd791edaac",
+  "1741ed17b678e16d",
+  "f526875fc59a4e4e",
+  "0f28f508e42cb432",
+  "154cb34b1879f922",
+  "6f305381a045f40c",
+  "a94ab8582a582384",
+  "f5d89a1f27b157e3",
+  "87ec128179e18531",
+  "367bde6eb9f44fe7",
+  "71ed2b00a8e4ca7b",
+  "381e2727d1ef39e8",
+  "ecc62706a97ac388"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 430,
+  "checked": 430,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=11",
+     "https://www.bracknell-forest.gov.uk/news?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/month-military-child",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/memory-and-wellbeing-festival-dementia-action-week"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=11",
+     "https://www.bracknell-forest.gov.uk/news?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/month-military-child",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/memory-and-wellbeing-festival-dementia-action-week"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.strongertogether.community%2F&data=05%7C02%7CCommunications.Marketing%40Bracknell-Forest.gov.uk%7Cc142b5bb51644b910f7c08df1fc911eb%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639264620613401834%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBR%2F32dEty%2FUo8N8n8WDXthAocf7JdpxJNxpMuspX9k%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   },
+   {
+    "url": "https://www.libdems.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/councillors/becoming-councillor/how-stand-election"
+    ]
+   },
+   {
+    "url": "https://democratic.bracknell-forest.gov.uk/mgElectionAreaResults.aspx?XXR=0&ID=348&RPID=61690925",
+    "status": 0,
+    "reason": "UND_ERR_INFO",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/elections-and-voting/election-and-referendum-results"
+    ]
+   },
+   {
+    "url": "https://www.bfcmychoice.org.uk/content/Information/PrioritisingApplicants",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/housing/homelessness-advice/homeless-or-risk-homelessness"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "alfa": 24,
+  "standards": 24,
+  "performance-resources": 13,
+  "third-party": 15,
+  "plain-language": 23,
+  "sustainability": 9,
+  "public-interest": 3,
+  "lighthouse": 3,
+  "security": 2,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T17:18:23.578Z"
+}
