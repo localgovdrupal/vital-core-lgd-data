@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-12T18-57-44-748Z-63bc5c",
+ "week": "2026-W50",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T18:57:45.368Z",
+ "scanned": [
+  "301407392f59f27b",
+  "3c392a2e0aafa627",
+  "35407e75b9080663",
+  "2885fb770caee3e3",
+  "f68ebd301c637866",
+  "7f9693836cd58fa6",
+  "19612a5a423b1034",
+  "dd2948cf58b29183",
+  "6123d4c64e2e3ecf",
+  "ad875c6a244c14ea",
+  "9af8668c73527cc6",
+  "e447c29438e1f68f",
+  "978e18c0883cb6cb",
+  "f2eb556be56d412d",
+  "821a8360ed7e9da7",
+  "c68105e6dd89eb16",
+  "65f8ec8a275fdaba",
+  "9f5c0796f0a0c805",
+  "0bce62921f9deed6",
+  "1324c13711f02109",
+  "14b17dab0075b6a1",
+  "ab6a59d0a81da2f2",
+  "72fbcb48d1567f38",
+  "8ca5c0673b508498",
+  "ba9501d0c93c6d36",
+  "238ebe0a7000c0ef",
+  "79604dc2536e39de",
+  "68946a7d92d0434e",
+  "3fa227368073c642",
+  "f208d2e3c164e353",
+  "371078a1182ae5d9",
+  "854c83218de0e5cb",
+  "cfd0da2fbb845bd2",
+  "fabd99ce54da13ed",
+  "3c52a1930cb6a23c",
+  "e80807f6932f7bd6",
+  "d05a395d4f6afa75",
+  "a5c425307fc44637",
+  "c26665bfd6071173",
+  "113745c6127c84c8",
+  "467666dd53c70176",
+  "d3e9633cb4ae0707",
+  "a908e1189e715f02",
+  "4bdafd6b97fa3279",
+  "d70039245d97e22f",
+  "b0924f385edd992b",
+  "ccc087feaea4a4ca",
+  "91efea1b7488467c",
+  "142a868cc6b6e599"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 212,
+  "checked": 212,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.truenorthadventure.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/alternative-provision-directory/sikh-development-academy-ta-true-north-adventures"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fevents%2Ffestive-market-christmas-lights-switch&data=05%7C02%7CJoan.Omionawele%40walsall.gov.uk%7Cb0098036bac042d8250f08de26af8640%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638990732499243456%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0mbwBTj7AEbzy4OG9AA7%2FA0wWAXJKUkpGTYnsc6h2Io%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/make-christmas-one-remember-walsall-makerfest-fringe"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 48,
+  "alfa": 25,
+  "resources": 48,
+  "images": 48,
+  "standards": 19,
+  "link-check": 48,
+  "sustainability": 4,
+  "lighthouse": 10,
+  "plain-language": 20,
+  "security": 4,
+  "deprecated-html": 8,
+  "tech": 4,
+  "third-party": 7,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T19:11:33.280Z"
+}
