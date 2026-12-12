@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-12T01-50-05-572Z-60486d",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-12T01:50:06.023Z",
+ "scanned": [
+  "aa04d4748f21fcff",
+  "d9c8ebd8cd383c2d",
+  "3fe25331501ca0a9",
+  "6e9887107c6b575f",
+  "d90f213ec8d1de77",
+  "bc8ec0d6fdb7ba8e",
+  "fe9f0e4f42f67241",
+  "f7d3cc8cd8eda809",
+  "52ff26acd3441de6",
+  "c9e93ac8f15dcf04",
+  "360f215cac4806c1",
+  "a9453a3e3f957a5a",
+  "670b2af53d5bd95a",
+  "fdf24a0a7348d843",
+  "ca7ca61e4e49857f",
+  "646f979b9ed49e6b",
+  "79a8c6e1cfe372ec",
+  "20e565b046913a5d",
+  "1e5ec256885307e2",
+  "a3291f8601f5d8b6",
+  "c326e5ce5f334aa6",
+  "75eac8285a5a0aa1",
+  "3cdcd3b0527d9de1",
+  "f1d102ab62ab734f",
+  "6ef6f43db0fe140e",
+  "a8c30f983a4ebc45",
+  "c46dea2b88cd68fe",
+  "29fbe4b0e1e1c0bc",
+  "6674be5b8ed34632",
+  "dd7f625b2598b56e",
+  "185181f61c7ce289",
+  "bfa409a65013c918",
+  "4985e11f93dce74c",
+  "099103429c57cd4f",
+  "acf2fcc3ab9db718",
+  "ca6b6d3777a2ca88",
+  "9e84ec17cde280e3",
+  "a3f6eb0a4ec32c9a",
+  "e6a20b62c3a0b8bf",
+  "0b7d3218c06c0964",
+  "a17a1f0965d211a7",
+  "61947bad3a7d7ec0",
+  "c0da914fba1e0e06",
+  "9525d0e21792b2cc",
+  "b36461b2c4727f8d",
+  "76b2c20a55cc19c9",
+  "1c601dd3d27be797",
+  "fd3722ea2f927d33",
+  "3c840b214483ce35",
+  "cb8107bd11369571"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 430,
+  "checked": 430,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.hawthornacademy.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/schools-and-learning/schools/schools-directory/hawthorn-academy"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=cd39aa89-8730-4e56-b037-5ad2db503582",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/look-out-discovery-centre/job-vacancies-look-out"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/09/strong-start-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/drop-session-regarding-daler-rowney-fire",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/give-your-views-local-bus-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/bracknell-forest-backs-no-mow-may-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/planning-permission-granted-new-community-hub"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/09/strong-start-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/drop-session-regarding-daler-rowney-fire",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/give-your-views-local-bus-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/bracknell-forest-backs-no-mow-may-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/planning-permission-granted-new-community-hub"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "plain-language": 23,
+  "standards": 24,
+  "security": 3,
+  "performance-resources": 14,
+  "public-interest": 7,
+  "third-party": 12,
+  "alfa": 29,
+  "deprecated-html": 7,
+  "sustainability": 6,
+  "lighthouse": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-12T01:56:10.724Z"
+}
