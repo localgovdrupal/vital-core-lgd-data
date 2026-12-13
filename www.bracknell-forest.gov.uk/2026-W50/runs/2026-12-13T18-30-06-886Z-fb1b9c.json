@@ -1,0 +1,248 @@
+{
+ "runId": "2026-12-13T18-30-06-886Z-fb1b9c",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T18:30:09.119Z",
+ "scanned": [
+  "a867052233992367",
+  "d8c043d76aaaf02e",
+  "fec12738c1c380dd",
+  "14a20fc1a330229b",
+  "554f912feef67bd3",
+  "da5930a434be226b",
+  "1b7d0dcd7f471c8f",
+  "aa8875de5214bbd5",
+  "9349d1589fb1009d",
+  "64f91ea214bacec0",
+  "7641c6ee3ef26088",
+  "76bca683c7662fb5",
+  "8e628383dc0275e0",
+  "a88707e82a7b85d8",
+  "4fc88c9bbd9a8e80",
+  "62282c427c059d73",
+  "cc4e46b564210d8b",
+  "364e9212d1d3837d",
+  "6af48a886775eede",
+  "660143a278f2e7d3",
+  "424a90b823c43d1f",
+  "06a5322a25d62ad6",
+  "683a07e4ac136f22",
+  "df8e5ca871fdb24e",
+  "c260d4cd36bf1a19",
+  "ceac73fab0bb3ac5",
+  "c6accdebd38617f1",
+  "ddb01a3a96435774",
+  "c291197976725db3",
+  "7fe49db1fb1668f6",
+  "5ae280f7669f207b",
+  "acd0333134fe558c",
+  "99defbf26239a480",
+  "e45a9289f815868b",
+  "d6af076767450c46",
+  "8d3b618878d08856",
+  "e03b623bd6e2735d",
+  "db246aee507cb0df",
+  "c0a19bc59abadde2",
+  "190f77955d67f3e6",
+  "08fa528257b582ba",
+  "8e4ae21c850ca056",
+  "f9a32c703f65cf1f",
+  "dd08f26fddaa70ce",
+  "b43e52623ed47862",
+  "479997a7a8a74d80",
+  "ae9ea04c994efbc0",
+  "a48d2a7143dfa2be",
+  "8059543cee5cc148",
+  "9897118aa9f23b3c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 442,
+  "checked": 442,
+  "brokenCount": 12,
+  "broken": [
+   {
+    "url": "https://can-do.bracknell-forest.gov.uk/Services/",
+    "status": 0,
+    "reason": "ECONNREFUSED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/bracknell-forest-virtual-school/virtual-school-guidance-schools"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/frances-orourke-confirmed-bracknell-forest-council-chief-executive",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/statement-regarding-suspension-2-councillors",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/celebrating-our-local-cadet-forces",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/new-skills-and-opportunities-community-learning",
+     "https://www.bracknell-forest.gov.uk/news/2026/01/ofsted-rates-childrens-services-outstanding",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/free-local-support-available-stoptober-returns",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/government-confirms-ps29m-high-needs-stability-grant-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/major-investment-expand-local-send-provision"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/frances-orourke-confirmed-bracknell-forest-council-chief-executive",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/statement-regarding-suspension-2-councillors",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/celebrating-our-local-cadet-forces",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/new-skills-and-opportunities-community-learning",
+     "https://www.bracknell-forest.gov.uk/news/2026/01/ofsted-rates-childrens-services-outstanding",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/free-local-support-available-stoptober-returns",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/government-confirms-ps29m-high-needs-stability-grant-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/major-investment-expand-local-send-provision"
+    ]
+   },
+   {
+    "url": "https://www.crowthornecofe.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crowthorne-ce-primary-school"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fpublications%2Fnational-cadets-week-2026&data=05%7C02%7CAlayna.Feasey%40bracknell-forest.gov.uk%7C6a467a28e8e5423b238008df2499c122%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639269915823823348%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=lDAqQSWBMlQ0G8c1Yu2fYQGEm4OUSNWWUjL80iF95r8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/celebrating-our-local-cadet-forces"
+    ]
+   },
+   {
+    "url": "https://lha-direct.voa.gov.uk/search.aspx",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/housing-benefit/local-housing-allowance"
+    ]
+   },
+   {
+    "url": "https://fingertips.phe.org.uk/profile/tobacco-control/data",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/free-local-support-available-stoptober-returns"
+    ]
+   },
+   {
+    "url": "https://publicaccess.bracknell-forest.gov.uk/s/register-view?c__r=Arcus_BE_Public_Register",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/view-or-comment-planning-applications/access-online-planning-register"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/easy-cook",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/t3",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/elle-decoration-uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.webenrol.com/bracknellopenlearningcentre/Default.asp?",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/search"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 23,
+  "plain-language": 23,
+  "resources": 50,
+  "images": 50,
+  "standards": 31,
+  "link-check": 50,
+  "sustainability": 7,
+  "third-party": 11,
+  "lighthouse": 6,
+  "performance-resources": 12,
+  "security": 5,
+  "deprecated-html": 5,
+  "public-interest": 2,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T18:36:17.185Z"
+}
