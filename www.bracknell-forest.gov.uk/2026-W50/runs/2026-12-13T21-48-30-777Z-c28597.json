@@ -1,0 +1,180 @@
+{
+ "runId": "2026-12-13T21-48-30-777Z-c28597",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T21:48:31.346Z",
+ "scanned": [
+  "3097fed2eff78b7a",
+  "6ef6f7ae538c68e0",
+  "9084e581e03b65b3",
+  "6472703c4e6202a1",
+  "efff272fff6d3a70",
+  "2233f75f0c75bf8e",
+  "440ef05287a457ae",
+  "fe9c8513d9b209dc",
+  "a70aa534d08a4c23",
+  "a9b1c2776330b40e",
+  "2740c318442b1a12",
+  "c9ed5ccec605042e",
+  "1ac3a631c7a8914a",
+  "01e81aaf8b35a634",
+  "eaafdc1edbbb2fa9",
+  "6185f2182b5f7786",
+  "6db258cc3545ac61",
+  "41a7796513aa9765",
+  "91536b0183b17efd",
+  "b43b298a21034e44",
+  "9e14e9f54f95bcf5",
+  "5213d6838466599b",
+  "8c10e1f9e7fda237",
+  "33920d2da6eb8fba",
+  "3f92ee48a080a1c7",
+  "36cb6562d1c596b4",
+  "d17d1afd1c6ed6d3",
+  "b7d3bd287411bef2",
+  "928a4f4337ee0cf9",
+  "b2f44f81c0f2364f",
+  "92767f77029707f9",
+  "c1f850e418e50886",
+  "186c3e3e89086cf6",
+  "cf12bd304c1f87f2",
+  "2b9ce815da5e30d5",
+  "7c19f38c703f941e",
+  "5209cef6c689c8f1",
+  "81cae125960067c0",
+  "de68c1bdda4a536c",
+  "bc980f9bcc80e02b",
+  "cab07cbb02e28a55",
+  "d402ec3f24924120",
+  "b9ab4f0c84bb9232",
+  "2868a3317c9ad496",
+  "b333b8acd41b414f",
+  "3877213a20aa050b",
+  "74491e32b1bcc5ff",
+  "88a7937217471c3b",
+  "4eca0d19638ccb77",
+  "26db92b62875a7f4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 490,
+  "checked": 490,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=8",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/heat-health-alert-updates-and-advice",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/celebrating-south-asian-heritage-month"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=8",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/heat-health-alert-updates-and-advice",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/celebrating-south-asian-heritage-month"
+    ]
+   },
+   {
+    "url": "https://www.southwesternrailway.com/plan-my-journey/extreme-hot-weather",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/06/heat-health-alert-updates-and-advice"
+    ]
+   },
+   {
+    "url": "https://www.waitrose.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/whos-here-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://csccportal.bracknell-forest.gov.uk/s4s/FormDetails/FillForm?formId=396",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/keeping-adults-and-children-safe/protecting-children/report-child-abuse-or-concern-mash"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 17,
+  "axe": 49,
+  "alfa": 30,
+  "plain-language": 18,
+  "resources": 49,
+  "images": 49,
+  "standards": 26,
+  "link-check": 49,
+  "third-party": 12,
+  "deprecated-html": 5,
+  "tech": 5,
+  "lighthouse": 3,
+  "security": 5,
+  "sustainability": 2,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T21:54:09.152Z"
+}
