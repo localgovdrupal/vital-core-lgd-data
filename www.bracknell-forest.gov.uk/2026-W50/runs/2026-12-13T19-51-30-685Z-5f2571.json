@@ -1,0 +1,202 @@
+{
+ "runId": "2026-12-13T19-51-30-685Z-5f2571",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T19:51:31.687Z",
+ "scanned": [
+  "7152fd797009756b",
+  "139f35485d8ea32f",
+  "927e9344eb057c3e",
+  "769e72a9a2f05558",
+  "2a36ba18cd4e22c1",
+  "40d14fb9b6883149",
+  "c87fc3cf0cf72a7c",
+  "5846434f7d198ab1",
+  "6e74a744b7aec5b7",
+  "cb098041a1c00e1d",
+  "5deb722b1f00d755",
+  "9c2786072b35c923",
+  "fb0967cf5c16d655",
+  "13efda86de893cdd",
+  "3862462ece5db285",
+  "7ed31ac5d68c1057",
+  "e00814d4d05723be",
+  "7ee20042b41806b1",
+  "2c77e1b56c167aec",
+  "f93d32718e42c2de",
+  "ab7999ea5bed3c43",
+  "12cb70d188339d55",
+  "b6b0eef14503f9a5",
+  "a9c02dc228e0fc91",
+  "1f3c99ef272f6151",
+  "044a2b4a2d71187b",
+  "dc47491a78492a30",
+  "f5df36926885aa07",
+  "d5a2b245ccaaba1f",
+  "ac48acf88579a753",
+  "0d1e90a91e973e65",
+  "e1088012fb0fd787",
+  "a55d386ad8324527",
+  "0cf35f61cd31ed10",
+  "b85a92130dd844c2",
+  "556b5e1ab5e89f10",
+  "14791d1fac4aa370",
+  "0c24e6c0e3068a2c",
+  "8c2fd2a2a0371649",
+  "190d09148ad5cdc0",
+  "dee4f82b77480f41",
+  "7553b27f90c20e91",
+  "5de0e6fb032628ea",
+  "a75572c25036a717",
+  "9a1a75d1f0d0eb0b",
+  "954ee57ca06f0e11",
+  "2e5b684ee4d2ef52",
+  "17582012d2c9deff",
+  "27db176a113191d8",
+  "8fc9fcbf6a656fd6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 438,
+  "checked": 438,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://brakenhale.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/brakenhale-academy"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=9",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/bracknell-forest-requests-funding-new-autism-school"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=9",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/bracknell-forest-requests-funding-new-autism-school"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=BRAFR&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-tax/citizen-access-revenues"
+    ]
+   },
+   {
+    "url": "https://crimestoppers-uk.org/give-information/forms/pre-form",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/community-safety-partnership"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/DAB3512E30AAB6EE5585D459656AF5A5741E8991D963A4AB2561A39CACF2AD42/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reading-inspiration"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/subscribe-to-libraries",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reading-inspiration"
+    ]
+   },
+   {
+    "url": "https://bracknellocm.itsvc.co.uk/",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/pay-parking-fine"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "deprecated-html": 7,
+  "resources": 50,
+  "images": 50,
+  "standards": 32,
+  "link-check": 50,
+  "sustainability": 10,
+  "alfa": 28,
+  "security": 5,
+  "third-party": 10,
+  "plain-language": 31,
+  "performance-resources": 13,
+  "tech": 2,
+  "public-interest": 3,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T19:57:46.620Z"
+}
