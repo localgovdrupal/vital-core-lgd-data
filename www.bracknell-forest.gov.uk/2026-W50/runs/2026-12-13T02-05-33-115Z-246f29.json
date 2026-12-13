@@ -1,0 +1,193 @@
+{
+ "runId": "2026-12-13T02-05-33-115Z-246f29",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T02:05:33.468Z",
+ "scanned": [
+  "b7d393080ddb4d4c",
+  "39668073e983b02b",
+  "b1c507ad99807907",
+  "32ef49a2e90672b0",
+  "f4998b1aee7a60fc",
+  "c33f935732cb3557",
+  "c8a65d6d6cb6ee43",
+  "e883f54cba8b810d",
+  "89b83e9f71b9cca0",
+  "f4af1a13e82ac710",
+  "0bb49458fe11a1d8",
+  "aaf8df55fc693acd",
+  "9663d75ca9b60b5a",
+  "799afc9521f1b9b2",
+  "55de33936df58498",
+  "46073443c5b84fd4",
+  "edfa3c5aada6c52f",
+  "8b28a3251802f70f",
+  "0cafa24d6039646d",
+  "2ce6b571383aeaa0",
+  "7f1080eba977e9d0",
+  "fe4cc0fe04ee0fb5",
+  "7e6f243cd73a0357",
+  "ae3c2a49c2a8a77c",
+  "275f656a3a0f5ece",
+  "93926d244d967df5",
+  "ceb8a0cbc67b79a8",
+  "1d298b09e814096c",
+  "64a19fe859bb694b",
+  "45d03e804d52633e",
+  "d976120422330199",
+  "7da6bf35cbe8e438",
+  "7e00b3a9c84b8ab2",
+  "cf30df5dc97a0eb3",
+  "2aa97a0d13549af6",
+  "2961af90e44f9bd1",
+  "e41eddbbc331e05a",
+  "afb7794d8ef59e60",
+  "69138718fa13b324",
+  "293c3869aa6ee428",
+  "f1e8035c3d1b4b43",
+  "0cb52e6e9e9db7b8",
+  "401e189a90195b83",
+  "5ea40b7e9abe9b65",
+  "16cf296c91604cb1",
+  "584cd16ac65717ac",
+  "7f05627469fa1e6b",
+  "c3d5a2b8771062dc",
+  "6e0b394998346e83"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 507,
+  "checked": 500,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202612",
+     "https://www.bracknell-forest.gov.uk/news/archive/202604"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202612",
+     "https://www.bracknell-forest.gov.uk/news/archive/202604"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=BRAFR&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://www.learnmyway.com/explore-the-subjects/using-email/creating-an-email-account",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://www.newscotlandhill.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/new-scotland-hill-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.foodafactoflife.org.uk/recipes/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/holiday-activities-and-food-programme"
+    ]
+   },
+   {
+    "url": "https://sebp.due-north.com/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/tenders-and-contracts/tenders"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 20,
+  "plain-language": 27,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "standards": 25,
+  "tech": 5,
+  "third-party": 14,
+  "sustainability": 9,
+  "performance-resources": 16,
+  "security": 3,
+  "deprecated-html": 5,
+  "public-interest": 3,
+  "lighthouse": 7
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T02:11:40.045Z"
+}
