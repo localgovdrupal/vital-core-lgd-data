@@ -1,0 +1,171 @@
+{
+ "runId": "2026-12-13T00-40-43-864Z-e0829b",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T00:40:44.286Z",
+ "scanned": [
+  "50cfb0fb441404ae",
+  "a793f4714e2b7655",
+  "61783cd85f0b787e",
+  "39c6740329b7d528",
+  "01cbc57220e1e929",
+  "0cc249fd460d79cf",
+  "44f7ba0aecd3b4c4",
+  "1743c668a9c46fd3",
+  "64593e458960f056",
+  "caae1d2cdc52fd1c",
+  "99e3e60decd7095d",
+  "2203a5a449634bd0",
+  "45a1e27af4baea21",
+  "b1feb9a7690f1c9c",
+  "95bd8519ba584582",
+  "9cef33737bb92767",
+  "e706f432d1084dcf",
+  "4351bcc0a4af0f7d",
+  "f4a675789d405c0c",
+  "672bd0bb304280c0",
+  "ca9b98132181383a",
+  "225becb2d8a404c6",
+  "e657d8025e751dc4",
+  "de5811a1738b8361",
+  "559bb1dc357e49ad",
+  "284fba2fc48c914b",
+  "29872e81ef36cee9",
+  "9a216ff2188e91d4",
+  "c80f329f514225f1",
+  "6be43a2a844c0ec2",
+  "39e01227a6596d62",
+  "e131f42412da576e",
+  "a256bd5e2b106244",
+  "4b131b71e9706f99",
+  "a6b2eb90104d84c3",
+  "b11451f39f468365",
+  "c13117e1b5e3ddce",
+  "dd3962ca76555447",
+  "425bc87e761be7ad",
+  "e96b8ac73fdc4a3f",
+  "a860b49788496707",
+  "7dcd73836cc1de33",
+  "74bc491232a4312f",
+  "e1a009a08851ce63",
+  "fa05a8b5f9ff8ddf",
+  "3c210612b3a06ca9",
+  "2f760cf84b79ed91",
+  "262fbbc942ba4102",
+  "a2fb34c2e8e12edc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 516,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/councils-computer-systems-returning-normal",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/joint-statement-bracknell-forest-council-and-berkshire-fire-and-rescue-fire-peacock-lane",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/half-term-activities-around-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/councils-computer-systems-returning-normal",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/joint-statement-bracknell-forest-council-and-berkshire-fire-and-rescue-fire-peacock-lane",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/half-term-activities-around-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://holliegazzard.org/friends-and-family-advice/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/how-help-someone-being-abused"
+    ]
+   },
+   {
+    "url": "https://www.sandylanebracknell.com/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/sandy-lane-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 28,
+  "plain-language": 22,
+  "resources": 49,
+  "images": 49,
+  "third-party": 12,
+  "lighthouse": 10,
+  "link-check": 49,
+  "tech": 9,
+  "sustainability": 6,
+  "standards": 18,
+  "security": 5,
+  "performance-resources": 13,
+  "public-interest": 5,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T00:47:13.307Z"
+}
