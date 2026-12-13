@@ -1,0 +1,191 @@
+{
+ "runId": "2026-12-13T14-25-27-282Z-398cdd",
+ "week": "2026-W50",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-13T14:25:29.332Z",
+ "scanned": [
+  "6f99da099661d596",
+  "99fc2a8dc1999a92",
+  "6a9b40bc11ce596c",
+  "f76b091f9eeef3bc",
+  "2b34f65f78478277",
+  "4b27f2b1bc7d76f5",
+  "072b42a4f6618daf",
+  "b8f1947a8ef2fea0",
+  "7ebdd6726eb5d65a",
+  "88fbad383363a558",
+  "46df4205fefcfe06",
+  "5686eba38c7c264c",
+  "e6cf8a6ba2048e53",
+  "a6d5fc0e81ad962f",
+  "f58e8747dfd1bb46",
+  "f0737e149e0227de",
+  "69ecdc83f97933df",
+  "599804c0684a04a9",
+  "74a06e62a1578fcd",
+  "574e5e980267ef9e",
+  "24495ce95054dd1b",
+  "18aea0bc2f945420",
+  "27523c4f7752d8cd",
+  "b45bf93dd8be629a",
+  "b658d39f3163b3b7",
+  "ca5a580b84da3c61",
+  "ea9b671e273ce8af",
+  "4f6e6dac214c31db",
+  "5b47ea624225f293",
+  "8d49b3928226fa64",
+  "ce0dc1112a8d1f28",
+  "9444636421d5b53f",
+  "1cb57c6bb68ad4cd",
+  "f7f409c08e72a3bd",
+  "1ff3a4fd3f073246",
+  "f5b55c3b69871445",
+  "8a8ed4bf51caff8c",
+  "ac55bfe8cfde0394",
+  "b948de92ea70c3b9",
+  "0ce9c80ceeb0313c",
+  "45912265041aba17",
+  "a3e762647b566d50",
+  "a3832d0c330451dc",
+  "837317ef9cb0c865",
+  "0e13a0390aa7c67d",
+  "667037d4dbd146ab",
+  "66607816c8871614",
+  "bb34c5ca10949e82",
+  "ccc9fb24633041f4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 397,
+  "checked": 397,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/christmas-festivities-across-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/christmas-festivities-across-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=9e16c6d7-b8fe-4628-bcef-c822225783fd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/staff-benefits/employee-referral-scheme"
+    ]
+   },
+   {
+    "url": "https://www.stmichaelseasthampstead.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/designated-area-maps"
+    ]
+   },
+   {
+    "url": "https://www.stmargaretclitherowbracknell.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/designated-area-maps"
+    ]
+   },
+   {
+    "url": "https://stjosephsbracknell.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/designated-area-maps"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/1980/66/section/37",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/road-adoption"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "third-party": 14,
+  "link-check": 49,
+  "performance-resources": 14,
+  "alfa": 30,
+  "standards": 32,
+  "sustainability": 8,
+  "lighthouse": 9,
+  "plain-language": 25,
+  "security": 5,
+  "public-interest": 6,
+  "deprecated-html": 2,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-13T14:32:45.502Z"
+}
