@@ -1,0 +1,216 @@
+{
+ "runId": "2026-12-14T02-40-44-610Z-2cb770",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:40:47.675Z",
+ "scanned": [
+  "83233525bc91a45a",
+  "f94aabb91ce41f0f",
+  "ab36b134914a5cab",
+  "d8c566f1729a74bb",
+  "7e4e3de936a84d10",
+  "92495f43d6821c1b",
+  "a70d0b4e77c825ae",
+  "2308fcde6510a70e",
+  "0c487d5200a8af9c",
+  "5563f8c969be097d",
+  "16593f26a0145028",
+  "d6dedb0aec27faa4",
+  "7b838d82ddf5e524",
+  "3d585435e0dfd884",
+  "6ec378d2a85d5e56",
+  "fb78c644c30324ad",
+  "f3f856d50375ca3a",
+  "88973a0942014f84",
+  "99a909b1fd18904a",
+  "03273358007aedf5",
+  "7f92e9b98a7f6703",
+  "22f655eb80bf0b92",
+  "79a088497fe0947a",
+  "8fe31a88b822c4f7",
+  "dedf24fe53f47392",
+  "2ee2704d5fad32db",
+  "de8f2065c205417b",
+  "02ac55ec0717e06e",
+  "0ac8e6acc9ac8474",
+  "0f188a2bd0cf4ad8",
+  "16f15b89ecd8ffea",
+  "c5c5ef1023bb22dc",
+  "12f259b37294a44c",
+  "27ecd6f3449c4d7b",
+  "4f5db7e106119ac1",
+  "034c7ccdbc651151",
+  "8ded7f65fa098bb9",
+  "ff4a4bccb2ccf5f9",
+  "6ca872b4da2db3a7",
+  "9b38d8e310f2eeac",
+  "db0f4c27ca3dcc42",
+  "a680050d33561e4c",
+  "ee41a607501cf9a9",
+  "97256144a9585696",
+  "c585a1d9620137e3",
+  "92c49e44c4b36e39",
+  "4055d6a1d73ffedf",
+  "47151ab4cb870922",
+  "ce0d68883cc93f53",
+  "b13868fbd6c9cd11"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 390,
+  "checked": 390,
+  "brokenCount": 9,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/local-resident-wins-bracknell-forest-lottery-national-super-draw",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/local-send-reform-plan-approved",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/stronger-together-bracknell-forest-communities-festival"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/local-resident-wins-bracknell-forest-lottery-national-super-draw",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/local-send-reform-plan-approved",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/stronger-together-bracknell-forest-communities-festival"
+    ]
+   },
+   {
+    "url": "https://www.consentiseverything.com/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/events/bracknell-forest-pride-2026"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/app/fee-calculator",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/developers-making-planning-application/fees-and-timescales"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/elevate-careers-guidance-young-people/careers-advice"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/contact-us",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/elevate-careers-guidance-young-people/careers-advice"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/explore-careers",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/elevate-careers-guidance-young-people/careers-advice"
+    ]
+   },
+   {
+    "url": "https://careerpilot.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/elevate-careers-guidance-young-people/careers-advice"
+    ]
+   },
+   {
+    "url": "https://www.bridgeshomecare.co.uk/meal-delivery-service",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/care-services-bracknell-forest/community-meals"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "standards": 29,
+  "link-check": 50,
+  "performance-resources": 11,
+  "alfa": 21,
+  "deprecated-html": 6,
+  "third-party": 7,
+  "plain-language": 26,
+  "sustainability": 2,
+  "lighthouse": 3,
+  "security": 5,
+  "public-interest": 4,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:45:34.500Z"
+}
