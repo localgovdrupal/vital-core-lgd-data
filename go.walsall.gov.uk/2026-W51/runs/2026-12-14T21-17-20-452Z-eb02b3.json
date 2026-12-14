@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-14T21-17-20-452Z-eb02b3",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T21:17:24.256Z",
+ "scanned": [
+  "19e2a5247fbc6adc",
+  "46f7e4cb720fbac5",
+  "14ec8e5a92ebf0fb",
+  "4d5ddc9fdf83bce5",
+  "9f8dd54274ef7855",
+  "ef5a591360a95b33",
+  "bf11af0ba68a624b",
+  "629f3b74ddc1fa10",
+  "6a698337db071e41",
+  "8a15fd023d69420b",
+  "d53aae65d66afe5f",
+  "0d2635e45b0b5753",
+  "f85b0f272b9f2552",
+  "96b666b44aa8cf09",
+  "ac4e562860785a46",
+  "fba95340e86ddff0",
+  "a867957e672fbe1e",
+  "e43870dc1bd5769a",
+  "a0e6246d2f052b0b",
+  "521cd3678c0af72b",
+  "64b560ad76123a33",
+  "8c9746f8b77a7316",
+  "d32d0ae87680a9ba",
+  "1ce75ef60537547f",
+  "504f3c9e3f2c5078",
+  "b43dcc5b58be0063",
+  "8c2a346b1da907b4",
+  "d9981aef810a56a6",
+  "6aa16880c3c99c3e",
+  "ef4be518579b9233",
+  "384aa351ad274f75",
+  "e80a1c997774c12d",
+  "a2dd41838ce31f93",
+  "db486be3c7de6874",
+  "87b1844db10222fc",
+  "86cca5143b369252",
+  "595d699269c1d282",
+  "c0aa7dc5fcf8405e",
+  "6aaf5ab6e88fed18",
+  "61c3074422fffcad",
+  "6e1cdcff1d7f4b38",
+  "2c6f67895615ba6e",
+  "85668b0118c094a5",
+  "0a8a537a3e76f933",
+  "68c4f07bfe3f7ce6",
+  "d917ca623131652f",
+  "a604b579f74739c3",
+  "71dca52d7e8bc272",
+  "3d3f99422870b279"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 172,
+  "checked": 172,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.fightingwithpride.org.uk/get-support/ageuk-veteran-support/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/community-standards-and-strategies/help-armed-forces-community/veteran"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "plain-language": 23,
+  "standards": 20,
+  "public-interest": 6,
+  "deprecated-html": 2,
+  "tech": 3,
+  "third-party": 12,
+  "lighthouse": 8,
+  "performance-resources": 12,
+  "alfa": 24,
+  "sustainability": 6,
+  "security": 6
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T21:28:53.011Z"
+}
