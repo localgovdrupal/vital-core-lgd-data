@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-14T23-26-40-283Z-100b0b",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T23:26:41.138Z",
+ "scanned": [
+  "869e7cc0c857ccd3",
+  "c5f0910aebdda3a6",
+  "28f529652278b6f2",
+  "3a4cd5120cac4392",
+  "8c621d1316360a75",
+  "9467eb796ce62d11",
+  "0eec4486c47fa3ee",
+  "c3b9f17f3db4ad1f",
+  "565009904e1363a6",
+  "c4fbfa4a40891784",
+  "7f4bdd9a875dea3a",
+  "3e2db1a3cd4be34a",
+  "0cffbd624f4dcdc2",
+  "369e9b1fd5a1c646",
+  "9a80c1d2795f8764",
+  "a1b9e17d7e95fec2",
+  "6a71ec3b07f1902d",
+  "7162c2e246f72981",
+  "20b3e162f2690d00",
+  "f50fe6d63107bf31",
+  "1de105e8039bb7fa",
+  "5f6908b82cd72108",
+  "87bfc40119e84211",
+  "2d80659e4fe6eaf8",
+  "234a3a2971f98a3d",
+  "eddc139f4a75f242",
+  "6d2d40d5e3f13ca3",
+  "b8c532f619d65ef7",
+  "577bbb8035755950",
+  "cd0e16a535979e69",
+  "d6b8a9cb53102d7f",
+  "6b9625217c794006",
+  "2a4d2f35b8ab5faa",
+  "85681ac938d12d35",
+  "9f8173c7e63b0153",
+  "d91d2ec5d80bd40c",
+  "e9034373923b9aa1",
+  "8431ebfe62af429a",
+  "9afd4ebe84fb87ec",
+  "b7c606edeb2ad4b6",
+  "ddf489ff8aac7c67",
+  "ead03381fd3e2b74",
+  "0407c29cb40aa526",
+  "0c6a8c7b637d54f7",
+  "89654437783a290e",
+  "b7cde169828ad468",
+  "e9bddeb0f9074c94",
+  "7720997823f094d2",
+  "75010051c18dbade",
+  "8c135118fae1b0e6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 356,
+  "checked": 356,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/06/refugee-week",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/have-your-say-new-planning-guidance"
+    ]
+   },
+   {
+    "url": "https://lha-direct.voa.gov.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/housing/information-landlords/private-rentals/private-sector-lease-scheme"
+    ]
+   },
+   {
+    "url": "https://www.collegetownprimary.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/college-town-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 50,
+  "alfa": 27,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "standards": 25,
+  "third-party": 15,
+  "lighthouse": 9,
+  "deprecated-html": 8,
+  "tech": 5,
+  "plain-language": 21,
+  "sustainability": 6,
+  "public-interest": 3,
+  "security": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T23:33:15.476Z"
+}
