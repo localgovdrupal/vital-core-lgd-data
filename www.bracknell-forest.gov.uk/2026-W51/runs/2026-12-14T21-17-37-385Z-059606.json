@@ -1,0 +1,178 @@
+{
+ "runId": "2026-12-14T21-17-37-385Z-059606",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T21:17:40.139Z",
+ "scanned": [
+  "2638c966aa58ff39",
+  "7a498256f8fcfd49",
+  "fb9244a6612f44fd",
+  "385f387760398dba",
+  "e4ff82944807a0af",
+  "07e1f6d69747948f",
+  "6675bdbad9d020e4",
+  "6dac936b2e292f05",
+  "6030f08862a679b4",
+  "cd72eb66c530dac8",
+  "297a5127e7eb2e43",
+  "c24c807e209fcdc2",
+  "76e7c72f75fa96c7",
+  "2e68a3221b7928b6",
+  "594acb563c9838e1",
+  "10f1ea4d7a9e191b",
+  "68f6aa56aeb52ca5",
+  "4fa0f2257c6ef541",
+  "f2fd16631d8ae97a",
+  "113317e3dbc9a09a",
+  "74383667e02526a8",
+  "588e78d1c6176d15",
+  "0446dd156db60600",
+  "af6e8fdbd1f3c77a",
+  "105453e86ceae5f5",
+  "3553417b89fb803a",
+  "f03dedaad6b4b446",
+  "87d31daf108d70c0",
+  "97bb61c4af66ac6b",
+  "44a2ce6cc92bcc22",
+  "2f6ecf7ab2b419f8",
+  "97b1105a07b89321",
+  "e903f523ef551864",
+  "b27d5224ce3e6ffd",
+  "a751ae85cbab7167",
+  "a8ef9f12739bfd2f",
+  "6d0a9e61151ab76a",
+  "ba8b8f397334ecc8",
+  "75f2e51d1d5bc18b",
+  "c3a84738dedcb62f",
+  "7b0ae240744d72c6",
+  "5ab3523beb3f171e",
+  "17cd284d8db7b4e4",
+  "a08a34a4b9074eed",
+  "6a182b239712244d",
+  "995325c882ae5bb6",
+  "dd50baa3941f1c05",
+  "964033bb73d5e021",
+  "8e51485e52e96e87",
+  "ec02c96bf1b3eb39"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 427,
+  "checked": 427,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/council-takes-first-step-becoming-social-housing-provider",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/cabinet-reflects-progress-send-improvement-work",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-young-people-celebrate-level-3-success"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/migration-support-bracknell-forest/information-migrants"
+    ]
+   },
+   {
+    "url": "https://www.esolcourses.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/migration-support-bracknell-forest/information-migrants"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=2d2fe7a2-2fb2-44ed-a6fa-e24cafd6fdbd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/exam-results",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-young-people-celebrate-level-3-success"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 29,
+  "resources": 50,
+  "images": 50,
+  "standards": 21,
+  "link-check": 50,
+  "plain-language": 25,
+  "security": 6,
+  "tech": 3,
+  "performance-resources": 11,
+  "third-party": 10,
+  "sustainability": 2,
+  "public-interest": 3,
+  "deprecated-html": 3,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T21:24:16.832Z"
+}
