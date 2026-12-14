@@ -1,0 +1,196 @@
+{
+ "runId": "2026-12-14T02-00-43-690Z-151726",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:00:45.218Z",
+ "scanned": [
+  "82895687b26533b9",
+  "d35db14eb4dc29e0",
+  "fe4ab1ddbd712e98",
+  "b84da26e2c480e1a",
+  "4c49fd25ba80c9c0",
+  "02e00903df8c2b11",
+  "ea303fe72adcc957",
+  "7417fc372032ff62",
+  "04658771ff1d383c",
+  "65c79868c1272f4d",
+  "48497490c3287188",
+  "458bcbd25271571b",
+  "b3a1f635e8591c37",
+  "a16bdb50ab7413a6",
+  "b6acc13a91476953",
+  "aa8953bb1d1768ab",
+  "29a86945e56ea86d",
+  "97637897ebe3537f",
+  "19b5c9eac6e92733",
+  "925c06ee2991e1e6",
+  "66214169643a0577",
+  "f936dd102719a86e",
+  "984181a2b82d9b88",
+  "4e074587a3f50461",
+  "08c9d2761115e824",
+  "95457476eb83ad17",
+  "ec91d2c00a1ddf45",
+  "57a28a7264483038",
+  "2505977e482196af",
+  "d798b6ab1e1ceaec",
+  "8b2d6a22cc6df4f7",
+  "e8f082afae62e56c",
+  "1883ff6d897523ea",
+  "ca2ec5af66cfebf0",
+  "5ec1190c2c13b72d",
+  "9b2eec75dec739cd",
+  "9546f4fd23c9e312",
+  "64f92ac1c10e4bfb",
+  "38c9e7be4e899435",
+  "2a231f7fcb0b42ec",
+  "e6d497dc57e353bf",
+  "a6b80514810a9dc6",
+  "402edbb73c907e0d",
+  "04c329ddfa0d8397",
+  "fc2d4ce174c6bb0a",
+  "22dc56ebec9ac904",
+  "e3402a97ebd61c2f",
+  "677d9fd530ce8acc",
+  "435abd15214ba52d",
+  "4c6b7d98806028f3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 463,
+  "checked": 463,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/2956DE917243B2EF27FB9694D7386EBFCAF1177D3ED39A945CD3C22842589605/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/free-weekend-bus-rides-december",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/white-ribbon-day-16-voices-one-mission",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/our-freedom-then-and-now-national-photography-exhibition",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/bracknell-forest-council-awarded-asb-pledge",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/cabinet-review-final-2025-2026-budget-position",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/joint-update-recovery-daler-rowney-site-fire",
+     "https://www.bracknell-forest.gov.uk/news/archive/202607"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/free-weekend-bus-rides-december",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/white-ribbon-day-16-voices-one-mission",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/our-freedom-then-and-now-national-photography-exhibition",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/bracknell-forest-council-awarded-asb-pledge",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/cabinet-review-final-2025-2026-budget-position",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/joint-update-recovery-daler-rowney-site-fire",
+     "https://www.bracknell-forest.gov.uk/news/archive/202607"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/geo6and1eliz2/15-16/31/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/vict/27-28/97",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/vict/20-21/81/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/edw7/2/8/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 9,
+  "axe": 50,
+  "plain-language": 28,
+  "resources": 50,
+  "images": 50,
+  "standards": 19,
+  "link-check": 50,
+  "performance-resources": 11,
+  "alfa": 24,
+  "third-party": 20,
+  "security": 6,
+  "tech": 3,
+  "deprecated-html": 4,
+  "public-interest": 5,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:05:55.410Z"
+}
