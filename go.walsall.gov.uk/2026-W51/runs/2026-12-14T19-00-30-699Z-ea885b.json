@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-14T19-00-30-699Z-ea885b",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T19:00:31.312Z",
+ "scanned": [
+  "44186bb31582b41d",
+  "d7f117895235a1a4",
+  "51cb1a694b75fd19",
+  "929b94af203d737f",
+  "fb34c259782cc343",
+  "e65a03f33d543930",
+  "4d22c0ccbdb3c72a",
+  "c49db54b9fe07795",
+  "8f068590be901da5",
+  "c7d8b20489a7748c",
+  "5ed8b46dd0cf21b5",
+  "f1c2600de0aa619f",
+  "e19169bb775b58b0",
+  "3fd2e98c98145a4f",
+  "0df23afb988a82fa",
+  "2ec10c40c31a2f45",
+  "43f056ad5a2d0534",
+  "f344582b2fda83e4",
+  "cbdd61e42d0adaf9",
+  "92b6472c83e2f54f",
+  "ba4dc409767775b2",
+  "06b7f099635a6015",
+  "3e049e478c217f92",
+  "5238c5ea2e4bc7b6",
+  "0ec85b5368350147",
+  "71c8d13833c77fa8",
+  "fd6924a668c6f49f",
+  "b0aad37b301d8855",
+  "a14127b685730e96",
+  "0b054d97dfd64db4",
+  "b43417b97c766195",
+  "ef15c3e14141d0bd",
+  "616b9323b32ff1a2",
+  "4150d4f2c1d46bc6",
+  "945203e3ce305020",
+  "5293a3ba2414c916",
+  "a64e6bcf90684204",
+  "882680272da89047",
+  "3b4e2456a1b25f7f",
+  "398c74fcf9e0ab22",
+  "1bc80e47647cf81a",
+  "1aa97200cd1d757b",
+  "1f7e16478f6b6a7c",
+  "50406650660bb387",
+  "d3acb54fcac59cda",
+  "dd8d27e9020ecdc9",
+  "0357687d2bfa3dae",
+  "7df55a1a62405070",
+  "7dfd92cb708f8987"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 233,
+  "checked": 233,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/acti-kids-sports-bloxwich-active-living-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 6,
+  "performance-resources": 9,
+  "axe": 49,
+  "alfa": 26,
+  "plain-language": 27,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "standards": 27,
+  "third-party": 14,
+  "lighthouse": 11,
+  "tech": 4,
+  "deprecated-html": 5,
+  "public-interest": 4,
+  "security": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T19:15:03.895Z"
+}
