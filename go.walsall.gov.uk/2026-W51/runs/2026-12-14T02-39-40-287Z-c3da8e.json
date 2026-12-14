@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-14T02-39-40-287Z-c3da8e",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T02:39:40.956Z",
+ "scanned": [
+  "f6fa5284ee073f20",
+  "4c4aecb9391590f0",
+  "3a561ab1b29e3d7e",
+  "1b04faaf1a6231e3",
+  "2dfd4d6413b38971",
+  "74d61991f0848063",
+  "54160d00b9b9f466",
+  "f1b4e9b88e2265f6",
+  "431dd7ad4246a5b9",
+  "cb1b047a1af52a2a",
+  "85ef08e3a8e6efd2",
+  "e1cc04e68579713a",
+  "7c5253c7ac88b2dc",
+  "435b5200cf45b38d",
+  "747e8766aeea0901",
+  "e28ddec5ef7d2774",
+  "8ba150da087492f9",
+  "fe8ea93e52f9943d",
+  "e70bd67b88c85112",
+  "63df976020c0e546",
+  "f0a67b6a841c7263",
+  "026c3e1ab2c6ad99",
+  "651026fa37b8af15",
+  "ee6d004586a0bb3c",
+  "39b2a78e9716dc18",
+  "f8b4ec9404f1931c",
+  "05391ca79cdcfeef",
+  "ef2becd00bd8e583",
+  "c9420a6458d3bbb0",
+  "7bc4b6def4636d4f",
+  "c4d7af9718494ccf",
+  "a86ccbd30c17cb5b",
+  "09302572d2e48fc9",
+  "580402a7ce828131",
+  "e9cda7db57912e56",
+  "baf66b240a54232c",
+  "f7ddfb9090a0f83c",
+  "6d0b19c7f00c39a1",
+  "a62e1cd7e9faad72",
+  "b6a427d9f581aeb4",
+  "98f2d319c6f6f53b",
+  "3fcc93b7521c5c75",
+  "1d23fe2609da297a",
+  "6b2f7db94d457087",
+  "abc342fc22395d31",
+  "785c6bb472d251bd",
+  "6a21bb68d4890658",
+  "430707c2d225ad1f",
+  "41e0a1fbeb2a2633",
+  "22a030898ab3175f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 160,
+  "checked": 160,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/roller-skating-oak-park-active-living-centre-4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 48,
+  "plain-language": 28,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "alfa": 24,
+  "third-party": 13,
+  "tech": 4,
+  "standards": 28,
+  "performance-resources": 13,
+  "deprecated-html": 3,
+  "public-interest": 8,
+  "lighthouse": 5,
+  "security": 8
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T02:52:06.273Z"
+}
