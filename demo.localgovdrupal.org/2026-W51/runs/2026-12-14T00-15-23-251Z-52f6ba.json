@@ -1,0 +1,180 @@
+{
+ "runId": "2026-12-14T00-15-23-251Z-52f6ba",
+ "week": "2026-W51",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-14T00:15:24.454Z",
+ "scanned": [
+  "0a25dcecbeb68acf",
+  "21b50b6081ad43a9",
+  "f97eb2cd58032a7f",
+  "d769e521dd6a0914",
+  "c9b8a93f1f2e1578",
+  "ed92d4eaf63b1076",
+  "c8a17847bc04441a",
+  "de7959aa06702daf",
+  "42f82062dc363271",
+  "2cc04b8aac63a249",
+  "aa9b0263dc7a1c1a",
+  "d3bbc813da23c60b",
+  "e896e935030d051a",
+  "b783eb63067dce05",
+  "6edab847a5e75331",
+  "ad2411349c1f8c85",
+  "ca9feac990130b78",
+  "b45bc4a9b167feec",
+  "849999029790143b",
+  "4144e2c5c128807e",
+  "955d69290d4b8abc",
+  "d53c09f78cd5b788",
+  "65f5cb1838fa8d13",
+  "371000e793cc173f",
+  "c891b9db83fa7633",
+  "2e6993c5094f77cb",
+  "c2250dfeb64a0a60",
+  "802869dc1398ceb4",
+  "247660b2f48c298c",
+  "0b99a6a233b88172",
+  "4e154bd858e54187",
+  "8e59de57d91fdc46",
+  "988ff955536711ab",
+  "fcfe47aaacae2cac",
+  "52d26b17ae7ca0bc",
+  "f3267a274a4d96e3",
+  "4687a1345935478f",
+  "be93d82bfa7c9ed3",
+  "399151c0e14325e2",
+  "958d3cdcef570a85",
+  "96aa3b2b638d6709",
+  "6b4d785a3a08bea2",
+  "4d9407637e2a6dd1",
+  "88ba04b5d11baac3",
+  "2b5f5eac1195cfd4",
+  "e19343191d405a7f",
+  "9a9941741740e4fb",
+  "8e2e5d414ac72375",
+  "6c239ad064dab581"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://demo.localgovdrupal.org/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 176,
+  "checked": 176,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://test.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care"
+    ]
+   },
+   {
+    "url": "http://directory.mindincroydon.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.croydonhealthservices.nhs.uk/patient-advice-and-liaison-pals/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://lbc-app-w-corpwebsite-p.azurewebsites.net/births-deaths-marriages-and-citizenship/contact-croydon-register-office",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   },
+   {
+    "url": "https://www.yourcare.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/home-monitoring-and-personal-alarms"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 23,
+  "resources": 47,
+  "images": 47,
+  "standards": 20,
+  "security": 9,
+  "third-party": 16,
+  "lighthouse": 7,
+  "link-check": 47,
+  "alfa": 26,
+  "performance-resources": 7,
+  "tech": 5,
+  "deprecated-html": 4,
+  "public-interest": 7,
+  "sustainability": 6
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-14T00:20:36.976Z"
+}
