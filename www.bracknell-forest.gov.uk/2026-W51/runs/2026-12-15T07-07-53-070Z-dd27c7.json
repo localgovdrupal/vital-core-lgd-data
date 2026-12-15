@@ -1,0 +1,152 @@
+{
+ "runId": "2026-12-15T07-07-53-070Z-dd27c7",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T07:07:53.423Z",
+ "scanned": [
+  "a998fe398722f6e3",
+  "60f4821f31a2b72e",
+  "011bc90c3d87e8e8",
+  "52857cb9e12ac6bd",
+  "14d088a76532d44f",
+  "7b41824f80446a7d",
+  "b56aba73ad73cf6e",
+  "b14557fb5891f9db",
+  "dee4f82b77480f41",
+  "a07a19c2e96d1e68",
+  "7fe874e2c05d3e28",
+  "cf54dbd822bb600c",
+  "93252a3af88b956f",
+  "d8e5befbc418016a",
+  "981e2f46bbdbfeaa",
+  "2b617b30f7c8bc2b",
+  "06d015c232374172",
+  "fddff5881c004691",
+  "b292ec5802d56cf2",
+  "807bc1e7548ac63e",
+  "9f456476489f1743",
+  "7f0df1bdbfe2602b",
+  "e67486c63dcea438",
+  "9563a5075dc4bc7f",
+  "acc297314cc2f22e",
+  "9ff5715fd46e388f",
+  "2831d7ab6c667939",
+  "40ebb0cc42c5a9dc",
+  "a41cfbccea6c4c65",
+  "b9dfa925b53aea0b",
+  "2571fa8bb32e52bf",
+  "632c32b2cf97b55e",
+  "a3e51e20982f725b",
+  "1c05b836645b4eab",
+  "04f5795bd2069a03",
+  "5ba9c778525eabf9",
+  "f894cd51ea0a26b9",
+  "40009238c5106da2",
+  "52f673a50ff60856",
+  "3931372b80840c0c",
+  "e71da2f13b31604a",
+  "09f303fa61b1e4e1",
+  "f62d2f21f521f626",
+  "4fa24d1ec3191ef0",
+  "4219cea9b0546a5f",
+  "28336f387f77ec41",
+  "bdd0b78f49fd4d0b",
+  "c72e6d705590fc4b",
+  "c646a999d19bd6f7",
+  "6b6b6262e64fba4d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 507,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://modern-slavery-statement-registry.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-and-diversity/modern-slavery-act-statement"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "standards": 23,
+  "link-check": 50,
+  "sustainability": 7,
+  "plain-language": 31,
+  "lighthouse": 7,
+  "security": 3,
+  "alfa": 28,
+  "tech": 4,
+  "deprecated-html": 5,
+  "public-interest": 5,
+  "third-party": 11
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T07:14:52.557Z"
+}
