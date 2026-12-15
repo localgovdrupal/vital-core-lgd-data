@@ -1,0 +1,154 @@
+{
+ "runId": "2026-12-15T05-34-06-677Z-e6bc49",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T05:34:07.356Z",
+ "scanned": [
+  "05ffa90a77d30886",
+  "ad1599d7a412fcab",
+  "010bcc123691e658",
+  "49b12c2c1c750194",
+  "79c118b800ef0393",
+  "4b9e7fcb951d7e3a",
+  "9531317f3351f7e7",
+  "166b951e094e7c8c",
+  "52889dc3c3f8ecea",
+  "e00104f31c231ee4",
+  "df64b3bf3c3868ef",
+  "d4b8b06361e601ac",
+  "416b290a71d0a6bd",
+  "a9b5167169a850da",
+  "cce0fd217bac5078",
+  "222a89291d7c83a1",
+  "a0a3bad9000a90ba",
+  "b93d091ee03c3985",
+  "14bafe1fb397fc45",
+  "dab90dc4c94c8b7e",
+  "144c6d69594e220d",
+  "5c19bde0449ca319",
+  "18503da2afac9ee6",
+  "bc1260bbf01c10a6",
+  "d795c20eca78e443",
+  "36d75666077fc6c5",
+  "f4db5f524049821e",
+  "bd644ca9ef1f97fe",
+  "fd77a3b9f3512b54",
+  "9250b4ff85907bfb",
+  "c54a96ebeea2ee1c",
+  "eac40bb3aa17e26a",
+  "9e750b433c320a4c",
+  "d582b310c6b2052e",
+  "659fe3615ecfdf14",
+  "365c1f03e1fb94eb",
+  "461f4b60012f124c",
+  "42aec631592d4f59",
+  "9a7a26a14f379124",
+  "e23a3e3887700625",
+  "bf32487c07079f8a",
+  "a7d37a0ff06f567e",
+  "12a48a59e72b5ebd",
+  "779e63f2a924dff4",
+  "a4c473ad6e5bdd0f",
+  "e8d497a0ff514263",
+  "07b38880e708af1a",
+  "876d8153b407922e",
+  "62eec2cbcfe6b345"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 402,
+  "checked": 402,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/02/update-send-funding",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/new-campaign-urges-more-people-consider-fostering",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/council-commended-providing-good-quality-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/st-josephs-catholic-primary-school-receives-eco-rewards-award"
+    ]
+   },
+   {
+    "url": "https://www.ciria.org/ItemDetail?iProductCode=C753",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/sustainable-drainage-systems/guidance-developers"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 20,
+  "plain-language": 21,
+  "resources": 48,
+  "images": 48,
+  "standards": 26,
+  "third-party": 15,
+  "link-check": 48,
+  "performance-resources": 19,
+  "security": 5,
+  "tech": 5,
+  "sustainability": 7,
+  "public-interest": 7,
+  "lighthouse": 5,
+  "deprecated-html": 7
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T05:39:38.167Z"
+}
