@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-15T03-32-36-145Z-542c4d",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T03:32:36.921Z",
+ "scanned": [
+  "c69d44ff633bc7f8",
+  "c14aba1ccf085beb",
+  "785cccc2dede3533",
+  "1790248eb2b0a520",
+  "9ced118b10155152",
+  "979b1142c95852f2",
+  "76b46741e94029dc",
+  "d978814d97feb2a9",
+  "daa7e8d049d7b5aa",
+  "c42136f73fc83562",
+  "9b906bab6f81faab",
+  "7fdbc67bc1158c11",
+  "7c00e1d47b5863e1",
+  "b7942156bdf7e61c",
+  "ee25cf93b40d8d7d",
+  "52d540747cbff58d",
+  "b1b703da3f4a6dc8",
+  "a4e78ebcf00c78d6",
+  "6b0fe3f82592cdce",
+  "3bdd6256bb60c13b",
+  "8bbcf4a3975b2922",
+  "72b5552922cbe06f",
+  "f3165283acf74cc4",
+  "1c05ee99cc25627e",
+  "ca720dd2f93ec7af",
+  "e9e8dfb4ca476fe0",
+  "c626713628201f16",
+  "170f34caf75f86a4",
+  "d7b3b8467eaa6983",
+  "21ba040711b0d43b",
+  "603113ef5e23f134",
+  "4ff678be461fb7c1",
+  "7dc97aa967698a83",
+  "c5a5ffde75eae3f9",
+  "8943ba64ade016b9",
+  "241554238dac6b53",
+  "f8b0bd2f574c2084",
+  "7e2714f2ebb6aee5",
+  "362d5f99a171aa8e",
+  "735fa54197d04d3b",
+  "cdd717e4c892d0af",
+  "b269872786ef6fc9",
+  "03cbb956738f64b6",
+  "b91e844a29ae97e5",
+  "b9f23d5aff36e8c1",
+  "138a68da7ea64368",
+  "c73762b196477aa6",
+  "09a79c1770c5553d"
+ ],
+ "errors": [
+  {
+   "pageId": "81a418297ef11e16",
+   "url": "https://go.walsall.gov.uk/newsroom/walsall-salons-targeted-underage-botox-exercise",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/newsroom/walsall-salons-targeted-underage-botox-exercise\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 206,
+  "checked": 206,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.walsallcollege.ac.uk/enterprises/the-hub/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/walsall-works-expo"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 27,
+  "resources": 48,
+  "images": 48,
+  "security": 7,
+  "link-check": 48,
+  "plain-language": 31,
+  "tech": 3,
+  "lighthouse": 7,
+  "performance-resources": 14,
+  "standards": 22,
+  "third-party": 14,
+  "sustainability": 8,
+  "public-interest": 3,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T03:46:35.971Z"
+}
