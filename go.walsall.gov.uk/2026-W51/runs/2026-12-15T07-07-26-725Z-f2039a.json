@@ -1,0 +1,163 @@
+{
+ "runId": "2026-12-15T07-07-26-725Z-f2039a",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-15T07:07:27.347Z",
+ "scanned": [
+  "bb1e85b24ca3958c",
+  "270acedcd9918327",
+  "35920f961a483fcf",
+  "2cb4b25ed867c593",
+  "c9e6bd2e765a1815",
+  "51591a6419bcdbba",
+  "1f2b06f8dd131c1b",
+  "6ca6d5bc613f9c66",
+  "e37f728e8a069694",
+  "1b99e947eba55aef",
+  "c1d0b8d670de8d92",
+  "1d5adab30ceb65e6",
+  "e91969726aec6004",
+  "c1c4fdc62be1af44",
+  "87acaf39580f9fdb",
+  "273f0eae8db820b8",
+  "01991bc36be200be",
+  "db5972166fb05fc2",
+  "07679a1ede6a8261",
+  "53068faadba8a001",
+  "053f5ca4264399a8",
+  "f8c7de721ca0991a",
+  "c7bebfa4d47da9e3",
+  "4cadf4a63d1fae55",
+  "0e9d9e3aaadc0191",
+  "3a57160f9eddca3d",
+  "0b6836b360f5fada",
+  "d87743381d9c1321",
+  "d56f2fe2b80de854",
+  "e68f517c1c727706",
+  "eb961469980b6d19",
+  "3ae755fe2b44cbfb",
+  "0097f4a7d834c6e8",
+  "7048d55293f0f8ef",
+  "f786be9be4d0d9cf",
+  "67ff7878913bc2c9",
+  "77a30faa12ec69db",
+  "9dbf2f69b3d2e4ab",
+  "f7ab70d7dc13bc00",
+  "a17abf3c6952ecf4",
+  "cad616297cc05940",
+  "fa2631ff3cb94ce3",
+  "a369957f8b68d544",
+  "33d4a5f7d7bb52c2",
+  "206cb6b080aa2332",
+  "041b093a5d75449a",
+  "4b46e4d2e72e2d8f"
+ ],
+ "errors": [
+  {
+   "pageId": "a16b5b027f5a97a7",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fconsultations%2Fbudget-consultation%2Fcouncil-tax-proposal&rating=Good&title=Council+Tax+proposal",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fconsultations%2Fbudget-consultation%2Fcouncil-tax-proposal&rating=Good&title=Council+Tax+proposal\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 220,
+  "checked": 220,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://apps.apple.com/gb/app/quit-with-bella/id1328877265",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/council-enforces-disposable-vapes-ban-quit-smoking-support-offer"
+    ]
+   },
+   {
+    "url": "https://play.google.com/store/apps/details?id=com.bella.Solutions4Health",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/council-enforces-disposable-vapes-ban-quit-smoking-support-offer"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.birminghamsolihull.icb.nhs.uk%2Fhealth-information%2Fvaccinations%2Fflu&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7C555976c7f76447e9df4008df4ef16047%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639316470802654028%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YWZLLEtsA9wwK8OyvlFPchzmYbhNokaXdZRcKxsMPcw%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/dont-let-flu-put-you-hospital-christmas-getting-vaccinated-now"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 16,
+  "plain-language": 27,
+  "resources": 46,
+  "images": 46,
+  "standards": 26,
+  "link-check": 46,
+  "performance-resources": 12,
+  "public-interest": 5,
+  "tech": 5,
+  "third-party": 9,
+  "sustainability": 9,
+  "lighthouse": 3,
+  "security": 3,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 1,
+  "timeout": 1,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-15T07:19:52.359Z"
+}
