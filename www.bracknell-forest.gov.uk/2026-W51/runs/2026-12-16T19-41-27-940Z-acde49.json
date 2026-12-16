@@ -1,0 +1,152 @@
+{
+ "runId": "2026-12-16T19-41-27-940Z-acde49",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T19:41:28.490Z",
+ "scanned": [
+  "341ece12cb4d9b4b",
+  "cdde9f0a6595825c",
+  "fb6f1cc7845fef5a",
+  "a5aa44b35b0a870b",
+  "1c88f3c2a054a9f3",
+  "31f43495f4e4cea8",
+  "db869997377b42b7",
+  "f20b2b2a74e4b121",
+  "bd0839e6ff8edddc",
+  "ef36d6ade3bfd7fc",
+  "e5895a8fc71b2cf5",
+  "068ad61f142737b7",
+  "ed500d48ebeee737",
+  "9a82a1882d94f74a",
+  "04e6d7c523ecdb25",
+  "f1b0799af3ad3458",
+  "7565251403b00232",
+  "a182caf53313e2ff",
+  "63e57ba5aa56143a",
+  "bd69a3436a138dfa",
+  "d11b4ffe6da1defe",
+  "bd67c4be629fcdd3",
+  "e46415dd96da5ceb",
+  "d68edcd69219641a",
+  "190f77955d67f3e6",
+  "1fc75ea429a2f6c0",
+  "8b4cd67b179a04b9",
+  "aa23a08eb8ff907b",
+  "538e0a4797a187b0",
+  "789f4bbab36599c2",
+  "42ba52a3a7df7685",
+  "8c42758ac602925c",
+  "1666df4e6e5af662",
+  "528ad01a3f7b7a67",
+  "2d65a3a1e59bba06",
+  "4662d5414af5560d",
+  "feb29d77932956a8",
+  "1558de9c86fe51cc",
+  "49190033ac31b163",
+  "add8fec48c4bd80a",
+  "186181d49d1b1093",
+  "f91cd2d903def57e",
+  "c23a5f6f150bfec4",
+  "def3ccecdfc4eb88",
+  "15147e3adb7ec779",
+  "e5d609d0d58e892d",
+  "2da874d8265edeb5",
+  "e8c29fb44f0b115f",
+  "ca979a193623cf05"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 528,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/private-fostering",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/taxi-licensing-investigation-and-recommendations"
+    ]
+   },
+   {
+    "url": "https://publicaccess.bracknell-forest.gov.uk/s/register-view?c__r=Arcus_BE_Public_Register",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/view-or-comment-planning-applications/access-online-planning-register"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 49,
+  "plain-language": 27,
+  "resources": 49,
+  "images": 49,
+  "standards": 24,
+  "public-interest": 3,
+  "link-check": 49,
+  "alfa": 25,
+  "lighthouse": 9,
+  "third-party": 10,
+  "security": 3,
+  "sustainability": 5,
+  "tech": 8,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T19:49:00.643Z"
+}
