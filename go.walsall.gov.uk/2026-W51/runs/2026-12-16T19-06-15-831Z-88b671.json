@@ -1,0 +1,152 @@
+{
+ "runId": "2026-12-16T19-06-15-831Z-88b671",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T19:06:16.610Z",
+ "scanned": [
+  "f487a7f81e3b061c",
+  "ba2ba8cd0134c32b",
+  "6d9583417643b13b",
+  "2cea9ebfca4fa3f2",
+  "1b4c37860efd40d1",
+  "6e05bd6a93a5d08c",
+  "36c06b7f0c207609",
+  "5adde033458be85f",
+  "3614e992b5d207df",
+  "9da79d3b7b1db363",
+  "0ad53d5dd64b823c",
+  "38a2f4d894129b5e",
+  "f9b2f63f472d42fd",
+  "ecacaef572bb8ab8",
+  "fd55ae185064236b",
+  "80efad10936830da",
+  "e223d4ce24c39ee2",
+  "23266584ee4f6f2c",
+  "2897b03fb7929374",
+  "4f1e0eed27401a7e",
+  "0cf4a38592bfeb2d",
+  "9a0e40726cd1b5e8",
+  "b301df3aef806e50",
+  "e1c757faf3e8ed11",
+  "de3765e82c09bae8",
+  "cebc7f7d66b927f8",
+  "0250cd4a23fb1cf0",
+  "177b47e1fd58a587",
+  "31c43ff78cecba39",
+  "57585dd161fb6019",
+  "0aaa820087dbfee6",
+  "81ba42e3f69dc1ec",
+  "88c511d6e9c82fd6",
+  "ae547cb8d524c0be",
+  "44570f9d31f49bc6",
+  "c728280a1ce6fb52",
+  "84acd3aca110b2b4",
+  "463018369b733dd1",
+  "83e5e8ad3966da5f",
+  "7d74431235fe6fa2",
+  "54807d6af4f5d11f",
+  "13e5425b09ea5248",
+  "3571c9e299467a61",
+  "1eb93981858f4eb9",
+  "5af6035baf9f773b",
+  "ac03d28b4c57cff0",
+  "42cef3bafc316f08",
+  "f20a407483eb74fb",
+  "107c879c09d3374c",
+  "15f5162109e8c05d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 214,
+  "checked": 214,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/pool-inflatable-fun-session-bloxwich-active-living-centre-12"
+    ]
+   },
+   {
+    "url": "https://www.walsallsexualhealth.nhs.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-residents-encouraged-stay-well-during-world-cup"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 17,
+  "axe": 49,
+  "alfa": 24,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "tech": 7,
+  "third-party": 13,
+  "lighthouse": 2,
+  "plain-language": 22,
+  "standards": 24,
+  "sustainability": 9,
+  "deprecated-html": 3,
+  "public-interest": 4,
+  "security": 8
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T19:18:53.560Z"
+}
