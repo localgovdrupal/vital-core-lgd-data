@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-16T19-06-37-002Z-223380",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T19:06:37.472Z",
+ "scanned": [
+  "e61133068cf56656",
+  "2318e6a01a1bd48b",
+  "ba0bf55925600f72",
+  "9ac3fd41a11814bf",
+  "d524771de7f22a56",
+  "daa03f446c8a4db3",
+  "354b2bd4dd46fe77",
+  "c6e6e28ec357b66a",
+  "dfbbe478af0970e7",
+  "512042645758a035",
+  "5f57783b80282feb",
+  "a91af69099caa0a7",
+  "be74ff09ba37f6d6",
+  "7c27af3273da7a2f",
+  "f4e28753790c6c24",
+  "a3195faa9f140058",
+  "9a88bf8dcd0e997a",
+  "a3cddb49e6041416",
+  "eca9cd03ab36880c",
+  "03155f5e0df2536d",
+  "b69ed772903be16a",
+  "a70c4310811e8748",
+  "d64a817ca1551010",
+  "eba69f8bd1cada4b",
+  "413f13801710c47c",
+  "5eb869823b7bcf41",
+  "87dc03022b557780",
+  "a628192833fca9be",
+  "b9dcb48ddb31adf2",
+  "d021f4ba9adbdf37",
+  "3811a325278f2e31",
+  "63966bd35b828cdc",
+  "b4872e3b8847097a",
+  "bab1f0eb65cb1b42",
+  "7160fc9ce19382a5",
+  "b2fd9f37a8ccf009",
+  "b31c0a27eb497df4",
+  "5cf552794092d69b",
+  "a3327ca0f1a1e351",
+  "d5f6c1ce9eb4182e",
+  "6ee7ec11623efc6f",
+  "3258326311ba2cd1",
+  "615f84ff946d1a78",
+  "efd9e0a0610c7412",
+  "2d8743cd58df672a",
+  "87eadadd6c448409",
+  "d0599bce4b175151",
+  "1ff2aa0184e60900",
+  "2ba3892bd913e87b",
+  "da77abb84e058d22"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 373,
+  "checked": 373,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.association-of-noise-consultants.co.uk/wp-content/uploads/2023/03/ProPG-Gym-Acoustic-Guidance-Document.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/noise-guidance-planning-applications/noise-guidance-note-planning-applications-html/appendix-5-useful-references"
+    ]
+   },
+   {
+    "url": "https://www.association-of-noise-consultants.co.uk/wp-content/uploads/2020/05/ANC-BS-4142-Guide-March-2020.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/noise-guidance-planning-applications/noise-guidance-note-planning-applications-html/appendix-5-useful-references"
+    ]
+   },
+   {
+    "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20110504042220/http:/www.dft.gov.uk/pgr/regional/buses/concessionary/informationlocalauthorities/eligibleservices/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/roads-parking-and-transport-strategies-and-policies/draft-travel-concession-scheme-older-and-disabled-people/1-legislation-guidance-and-background"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/weatherready",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/seasonal-advice/travel",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/christmas-opening-times-21-december-2026-1-january-2027"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "standards": 22,
+  "link-check": 49,
+  "performance-resources": 11,
+  "public-interest": 6,
+  "tech": 4,
+  "sustainability": 3,
+  "plain-language": 29,
+  "alfa": 21,
+  "third-party": 14,
+  "security": 6,
+  "lighthouse": 3,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T19:12:43.824Z"
+}
