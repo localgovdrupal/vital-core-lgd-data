@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-16T02-56-31-265Z-98f2f0",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T02:56:32.177Z",
+ "scanned": [
+  "45eb5b796b597e7f",
+  "edbe290f0a962339",
+  "c97ae2788d9d9316",
+  "7099c0f1112c7d43",
+  "a2ca0a6e88bfe8ce",
+  "ee00df802135afb9",
+  "8d9dc68fff70e0f8",
+  "6f52a6fb9b9c1288",
+  "785d215bcd0c25a7",
+  "28fef2a3f7066697",
+  "1e76c32e46d2e5f6",
+  "73f5a06b2fd72aac",
+  "e1a7fe99617a0804",
+  "9e8ac7d849ee2f2a",
+  "704b9911f0591d8a",
+  "fe9cde23cd8c6fa0",
+  "913ef1e694f0f72d",
+  "d66a04562d64271a",
+  "eed7cab395521073",
+  "c7a347696e169e4a",
+  "76bde4e51c32173b",
+  "bc79988f7e797d79",
+  "30e0a4e740767af2",
+  "35c6374a7a9f3bdf",
+  "1b22d9d98f666ea7",
+  "10057b80af0bbfc2",
+  "603e919773bac85e",
+  "144d59961b957458",
+  "27f0a5d8c01325d2",
+  "3fc5651f7e33b958",
+  "44e224913113cd47",
+  "9a3e35b038485d7c",
+  "c5fdfff83d10e3fb",
+  "b23b1b31ad1e5bd1",
+  "eddb6f6d7279a37b",
+  "6467a1bba3eb02b3",
+  "5e377d4c6080a417",
+  "5fa1c4989d819606",
+  "1144f606ef17a87d",
+  "225209d12a83346d",
+  "d7c74a5d2b951a5f",
+  "473f737db008fc5a",
+  "ba1e462376b885b0",
+  "e4ba7486b27d076a",
+  "279c838ae68e1ef5",
+  "f88d00c75642c799",
+  "aacc46aeb69061ea",
+  "c389f2915c413c7e",
+  "93eb3cc3f0d6de4b",
+  "f7ca0b5d8f513951"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 421,
+  "checked": 421,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=4",
+     "https://www.bracknell-forest.gov.uk/news/archive/202605?page=1",
+     "https://www.bracknell-forest.gov.uk/news/archive/202605?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/01/no-change-bracknell-forest-council-elections",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/plan-further-reduce-homelessness-and-rough-sleeping",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/afghan-resettlement-programme-statement"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=c7d562b9-6ded-4efb-b417-05ed47da541e&job_type=Adult+Social+Care",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/jobs-adult-social-care/find-career-adult-social-care"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/cost-living-support/help-employment"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 21,
+  "axe": 50,
+  "alfa": 23,
+  "resources": 50,
+  "images": 50,
+  "standards": 23,
+  "link-check": 50,
+  "sustainability": 5,
+  "plain-language": 23,
+  "deprecated-html": 7,
+  "third-party": 12,
+  "lighthouse": 7,
+  "security": 2,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T03:02:44.470Z"
+}
