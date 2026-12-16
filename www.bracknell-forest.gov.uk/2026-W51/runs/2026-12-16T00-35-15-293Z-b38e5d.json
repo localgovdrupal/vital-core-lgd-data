@@ -1,0 +1,162 @@
+{
+ "runId": "2026-12-16T00-35-15-293Z-b38e5d",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T00:35:15.794Z",
+ "scanned": [
+  "883035f46d771b8c",
+  "6f86039c7ced503d",
+  "ee51a04c254eebb8",
+  "3e463ff1e1c2c89e",
+  "a00c9502bf4ce411",
+  "4210e4b8eb256255",
+  "ed6615e417db6719",
+  "40a02325d4696261",
+  "39a12c171409b062",
+  "9a963844ba8dd6d5",
+  "f55407bdbf26e047",
+  "05a60f4da51b008d",
+  "6d194aa7e05b0c0c",
+  "64a7cdeb7a00a2c3",
+  "b5f6e8a9a0439318",
+  "45632b866df56191",
+  "9d2a177993a36150",
+  "8104e061e28322d4",
+  "7c588604bc0ba9ab",
+  "18f573545fe30ebe",
+  "a8f58971b5d6d66d",
+  "e76fbb14491f0ca2",
+  "4f3f7df679f97571",
+  "2f1760e35e51b9cc",
+  "0c0990e451cba2ea",
+  "90afe53e13b3264b",
+  "b3dd1048dbeb6276",
+  "586175206c2fca28",
+  "2016cc9313d49f63",
+  "34c87a8cfa4bc270",
+  "7dcc360c2152f82d",
+  "f904aca993173365",
+  "437e4c1b958e6a79",
+  "530f3b2e2acb78c4",
+  "ead59c86197d5f3a",
+  "01de738c448df9bf",
+  "b6782431a938d183",
+  "150e34b3cc739977",
+  "bbc7c5e37838bb1b",
+  "cba0e884c6523257",
+  "83c716e792a29e69",
+  "dbe2b7a6c82add6a",
+  "c17f7dd12a6273d4",
+  "5159ea50cd0608d4",
+  "c02f2b60fefc7bf6",
+  "a58b5d794f5ff600",
+  "80986df45635bd78",
+  "22bfde30eda5521a",
+  "9471a2e108a63f14",
+  "adaf419e0c94c407"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 437,
+  "checked": 437,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://publicaccess.bracknell-forest.gov.uk/s/register-view?c__r=Arcus_BE_Public_Register",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/view-building-control-applications",
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/view-or-comment-planning-applications/find-and-comment-planning-application"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/updated-climate-change-action-plan-approved",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/urgent-update-public-health-advice-fire-debris"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.hse.gov.uk%2Fasbestos%2Ffaq.htm&data=05%7C02%7CKatie.Stephens%40bracknell-forest.gov.uk%7C3fb5235ea6304f4118d408debce50ab0%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639155889070165753%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=TLSDarS0omG8H%2Bv8yiLhkxcF2rIL5N7mmEuepK6wOo0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/urgent-update-public-health-advice-fire-debris"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "axe": 50,
+  "alfa": 21,
+  "resources": 50,
+  "images": 50,
+  "third-party": 9,
+  "link-check": 50,
+  "plain-language": 22,
+  "security": 6,
+  "performance-resources": 12,
+  "standards": 23,
+  "lighthouse": 6,
+  "deprecated-html": 6,
+  "public-interest": 5,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T00:41:58.709Z"
+}
