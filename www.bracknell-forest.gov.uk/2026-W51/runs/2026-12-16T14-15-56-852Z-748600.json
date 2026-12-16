@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-16T14-15-56-852Z-748600",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T14:15:59.682Z",
+ "scanned": [
+  "83ce815b46cc9404",
+  "d25734c496117d02",
+  "b339b2d006c71cd0",
+  "7cdb6179a027126f",
+  "515b21602d809a9f",
+  "3b5af14f2de16cbf",
+  "f8cda5c513c35648",
+  "d990c4ac8811f526",
+  "7bb1cdb337369395",
+  "b713693cfc4e9339",
+  "e6e16377915b6ae8",
+  "dfb18f3dfd306ac0",
+  "81fcd0ee43f29171",
+  "dd806f4d33c60425",
+  "2c22cae3dab64bb8",
+  "f0de3d11291abf35",
+  "ab2e395940f1305b",
+  "bccdddae0441905c",
+  "010ee3c3eba05721",
+  "fbfe6ce4b123b1da",
+  "c32fc4a9e51dfb43",
+  "e65267364869e395",
+  "765e070f03b889b5",
+  "99978cae43ebd8e2",
+  "8ffcca2430c7cf7a",
+  "9272cdbfed32f0d6",
+  "1e106ccde7de952f",
+  "f3bc54bb78745b80",
+  "3952a3214bb4d9b6",
+  "7db58e5151babaf6",
+  "65592ccedb4c9e3e",
+  "dbc0fc3e57fd8a1e",
+  "ef895c144cf67f99",
+  "471880f2a6c6c131",
+  "e3a585c6e3ef4bad",
+  "3d13734565241f91",
+  "300011bef5696971",
+  "997865fa7cef9351",
+  "92c3816ef0687921",
+  "f96a2e72a9376d7a",
+  "f00a5348b2048694",
+  "77363c764a201678",
+  "9782701a504de0e1",
+  "03eab6419d13f565",
+  "eb3fa7dc0c25cfcc",
+  "3ad030f9b8e0d37c",
+  "52339f35f21852ad",
+  "5da4255568380297",
+  "bce88c1bca3204c4",
+  "f4eeb2a912bbd679"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 492,
+  "checked": 492,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://tpca.maxapex.ws/apex/f?p=127:1::::::",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/community-centre-directory/parks-community-centre"
+    ]
+   },
+   {
+    "url": "https://www.lgo.org.uk/make-a-complaint",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/get-in-touch/complaints/adult-social-care-complaints"
+    ]
+   },
+   {
+    "url": "https://democratic.bracknell-forest.gov.uk/mgParishCouncilDetails.aspx?ID=194&LS=3",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/location-directory/town-and-parish-councils/binfield-parish-council"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 28,
+  "resources": 49,
+  "images": 49,
+  "standards": 22,
+  "third-party": 10,
+  "link-check": 49,
+  "plain-language": 29,
+  "performance-resources": 14,
+  "lighthouse": 4,
+  "sustainability": 5,
+  "deprecated-html": 7,
+  "public-interest": 7,
+  "tech": 5,
+  "security": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T14:23:44.134Z"
+}
