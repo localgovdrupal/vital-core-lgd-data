@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-16T02-55-59-689Z-bac9a8",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T02:56:02.178Z",
+ "scanned": [
+  "fd0953d4cbaceaeb",
+  "db20d530934c8e39",
+  "2f79dec95a773866",
+  "40060cb364a5a314",
+  "8f282ba0fa61b311",
+  "8f1d261a218943da",
+  "66a6ddbd76e4e61d",
+  "4e2dc3f264dba9d9",
+  "4fba388cb8cd0e90",
+  "44035910d3abd73c",
+  "2a0db97e618ca1f4",
+  "5220a060aadb5b88",
+  "e817bf7cadb34b1a",
+  "46afe7ea368ba9bb",
+  "9d81f7ec44117b1a",
+  "eb3d7e4815919670",
+  "c5292661a6a18f1a",
+  "675eb9339926244a",
+  "cff0b1d0c0b32256",
+  "d88133dbf7e24476",
+  "35b9b84fbb09ec40",
+  "6e5ff86a0fd9775f",
+  "713b76058ce6fb48",
+  "64458f8773186509",
+  "5c3bf39c6774cabe",
+  "d208269afbe2c155",
+  "a9fd8cee582087ac",
+  "c082e4681ab94971",
+  "f669c38bfe88b95a",
+  "901edfdb85abbd2d",
+  "707d14a65721d210",
+  "12118477d6feb290",
+  "8118179958b1919c",
+  "dca01b26e7acec6f",
+  "bd53fd7c0c80d2ed",
+  "d33f72fd6fd6a8ec",
+  "ad7ff035979b6f0c",
+  "bdd144dc473396a7",
+  "daf93008ed55b74c",
+  "eae526fe32c14c9b",
+  "84346d6d60a28cd7",
+  "80a2d738cc004058",
+  "a2913be7952394c4",
+  "9c8ffa3fd43ff56b",
+  "858f79d4860bffc5",
+  "afe853a02366308f",
+  "3925954726300a3e",
+  "52e51ef4a371047b",
+  "921c9749e5c1fa2e",
+  "16d74321c770ecd2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 255,
+  "checked": 255,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://ohpp.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/old-hall-peoples-partnership-carers-kinship-cafe"
+    ]
+   },
+   {
+    "url": "https://www.go.walsall.gov.uk/parks-and-green-spaces/visit-our-parks-and-play-areas/walsall-arboretum",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/all-aboard-miniature-railway-returns-walsall-arboretums-150th-anniversary"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/your-council/comments-compliments-and-complaints/complaints/make-complaint-about-adult-social-care",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/help-live-home/community-reablement"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/health-and-social-care/safeguarding-adults-walsall",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/help-live-home/community-reablement"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/health-and-social-care/disabilities-and-sensory-loss/help-vision-impairment-and-dual-sensory-loss",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/help-live-home/community-reablement"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Good&page=%2Fhealth-and-social-care%2Fhelp-live-home%2Fcommunity-reablement&title=Community%20reablement",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/help-live-home/community-reablement"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 6,
+  "performance-resources": 12,
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "standards": 24,
+  "link-check": 49,
+  "alfa": 25,
+  "security": 5,
+  "public-interest": 4,
+  "third-party": 12,
+  "lighthouse": 6,
+  "plain-language": 24,
+  "deprecated-html": 5,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T03:07:30.110Z"
+}
