@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-16T14-15-11-230Z-c5f25f",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T14:15:12.409Z",
+ "scanned": [
+  "96ead36c06d29708",
+  "0d3375a837b9f4b5",
+  "7cccebc54f898cbe",
+  "116e196e7fe8cc87",
+  "2124b4b5108c92c0",
+  "e5c749ee9285bb88",
+  "2b513e607e231a6d",
+  "811c740161e362e1",
+  "9675104923396589",
+  "34b8d629c99b6f53",
+  "2f67c4213411fc6e",
+  "195ce9be5984acb8",
+  "5f0fd79710b4e27b",
+  "47e5ecd7c9348674",
+  "fa97fc61551867c1",
+  "cd3203dfa91a2811",
+  "f25f5e6c30982055",
+  "3b3d0e8700bf9822",
+  "9fd1face813da9bd",
+  "13ff42dafee2801f",
+  "29899c72227a54b8",
+  "1ec857b027e6e7d4",
+  "6000d5b6e4902344",
+  "356cd7c720fb6424",
+  "623ee7a9f6c2422a",
+  "aed63693510683b9",
+  "09b2d41dd73e0743",
+  "199119810e9f4ab0",
+  "f0097d159962e4a5",
+  "a2253af2846977f7",
+  "ffc8ad334aa456e6",
+  "ad3f6b56046f4446",
+  "9c3e6368f3376a8c",
+  "a27dde4e5e204f44",
+  "f706c2832a9157f1",
+  "2f455812baaa57c9",
+  "e1499da467668ba7",
+  "7df0d6fc49bc7bec",
+  "a57597dfede9174b",
+  "7cf940a7a4a3fbc9",
+  "1aac419201d038aa",
+  "c6aed18a1befa771",
+  "4dcd6e5bc77b6c58",
+  "0938a959859f8345",
+  "a5e218df21e6ece9",
+  "4aca4dee887d8f23",
+  "c54dab9b077e358f",
+  "98bbbcc670e9eb5c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 192,
+  "checked": 192,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fpublications%2Flevelling-up-partnerships-methodology-note&data=05%7C02%7CNatasha.Mann%40walsall.gov.uk%7C624e2ef426cc4dfdc99e08dd581da04e%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638763606487018333%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=3upceWhOcuighwbHjaDNsQtfUFn%2BRw5yxz1EqCNMsPk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-receives-ps20million-regeneration-and-growth-partnership"
+    ]
+   },
+   {
+    "url": "https://www.heritageopendays.org.uk/about-us",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/free-heritage-open-days-bookings-now-open-walsall-archives"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 48,
+  "alfa": 23,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "plain-language": 20,
+  "standards": 25,
+  "public-interest": 4,
+  "third-party": 7,
+  "security": 7,
+  "sustainability": 7,
+  "deprecated-html": 1,
+  "tech": 10,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T14:28:35.189Z"
+}
