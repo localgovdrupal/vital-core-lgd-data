@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-16T17-57-05-349Z-48cb06",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T17:57:09.083Z",
+ "scanned": [
+  "e40aa3a03e621dcb",
+  "875b8f089544a4c8",
+  "6c67ef3f590db05d",
+  "1ef193d700c02d0c",
+  "f11ce8dfaa230d98",
+  "5f0829f1d75a190e",
+  "93cc8b0f6f1799e1",
+  "e691fa7d11193c36",
+  "be89bb1c2b4598b7",
+  "d8d903ec08c031fe",
+  "333d4592083cee1b",
+  "7873764d7624373f",
+  "c9b435710e983012",
+  "01191f91ef58e625",
+  "68b3fcc1e4ac71e3",
+  "5e07ce3d1152c022",
+  "34b8d559fcda1a0e",
+  "699539a152172ad5",
+  "b141faa0ec13139f",
+  "af616c19f80b372c",
+  "b1db409ad5fc0d77",
+  "fe2fc6972b9d3e06",
+  "9e589dde4feb81f1",
+  "53bf47f2b77986bc",
+  "7c0f64ab9d52933e",
+  "4f633b53e0070710",
+  "aef5f2464be95ffb",
+  "702b097ac2bfe15e",
+  "2defe4530a79259a",
+  "6d4b706aeda75795",
+  "01d8e92bab293028",
+  "2293e349be74ea90",
+  "75e7211715713bdc",
+  "19fff83bc5199438",
+  "54aac2b4250ad23e",
+  "daad76e234718683",
+  "f6ba461532a416c6",
+  "4083a71032bba51c",
+  "e639183f31ca5ef0",
+  "4842e16ebbaf398a",
+  "c08040a0ad4de77b",
+  "41212216c49ed285",
+  "0c046f707606d83f",
+  "4a7fcd6a67971d0f",
+  "d6f5137fdebcf190",
+  "7cc4ab48ec50d5e9",
+  "94fe0506b0033091",
+  "a88475cb34bf6ceb",
+  "a7a3778f720a7d26",
+  "23a1750a1d421f17"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 591,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://brakenhale.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/secondary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/ps7-million-highway-improvements-across-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/st-georges-day-2026",
+     "https://www.bracknell-forest.gov.uk/news/2025/12/update-leader-10-december-2025",
+     "https://www.bracknell-forest.gov.uk/news?page=5",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/larchwood-rated-outstanding-ofsted"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 28,
+  "resources": 50,
+  "images": 50,
+  "third-party": 11,
+  "link-check": 50,
+  "standards": 22,
+  "lighthouse": 6,
+  "plain-language": 23,
+  "performance-resources": 8,
+  "security": 5,
+  "sustainability": 8,
+  "deprecated-html": 5,
+  "public-interest": 5,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T18:05:02.759Z"
+}
