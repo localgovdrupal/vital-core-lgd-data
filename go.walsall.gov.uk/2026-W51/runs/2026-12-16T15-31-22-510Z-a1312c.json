@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-16T15-31-22-510Z-a1312c",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T15:31:24.435Z",
+ "scanned": [
+  "f890337e8b5d277f",
+  "72597f7fa78a217d",
+  "4294966941dfe9f1",
+  "bd2ac8e25387358b",
+  "7ef4e91189c738ba",
+  "48a1cd2e6ef5d2ff",
+  "b572502080550da8",
+  "4572701381e4c1c0",
+  "bb781d9a3ee58ff4",
+  "8203da294ea742c2",
+  "941e780fc448e368",
+  "c3db0cd5c2be697e",
+  "eee6150d118fc68b",
+  "ec9a8c059f3c6f3c",
+  "6395918e32bc82e9",
+  "fad911160873085d",
+  "90762b8821d2aa6d",
+  "14e11b6c68079215",
+  "9cc65bfb729f091f",
+  "be58aa90991e5924",
+  "7f1ba9e5425bd8a3",
+  "04876d4a21c9c132",
+  "30555de5b0992a4a",
+  "d421b08e71ace3c5",
+  "3ccbe1af0f25da67",
+  "a09d9488ed313bbb",
+  "b0ca9083c5fe0122",
+  "8268ff2b0b388bdb",
+  "e08d3522af109da0",
+  "78bfe6d5ab792574",
+  "fb71fa982b8c76cc",
+  "8b0128247d8a09df",
+  "351e9d32eb98a71b",
+  "d8f6692dc5d8039b",
+  "e8829f0c76ac66a5",
+  "9dc0d72934ffdd00",
+  "f837e121df9c98d0",
+  "eafffde45d43c888",
+  "73d3efc443d91c71",
+  "ebb1149aa5ef22ca",
+  "068c5cd184e11930",
+  "1efb065146228a2f",
+  "31019b5df8ba41c2",
+  "3234e81537c7ff03",
+  "e174d3b8a06d39db",
+  "24d21bc9d31cb4a6",
+  "357c1aaa5973c6de",
+  "7bbe5f2513448267",
+  "2f4d0ed1c1c8cea1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 193,
+  "checked": 193,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.walsall.gov.uk/people_and_communities/walsall_connected",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-connected-helps-more-20000-residents-get-online"
+    ]
+   },
+   {
+    "url": "http://www.twitter.com/wolvescouncil",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/police-hail-positive-impact-interim-street-racing-injunction"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 4,
+  "performance-resources": 12,
+  "axe": 46,
+  "alfa": 20,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "plain-language": 21,
+  "standards": 25,
+  "security": 5,
+  "lighthouse": 8,
+  "third-party": 13,
+  "tech": 6,
+  "deprecated-html": 4,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T15:42:02.462Z"
+}
