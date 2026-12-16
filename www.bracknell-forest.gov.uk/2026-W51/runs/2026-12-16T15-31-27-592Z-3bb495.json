@@ -1,0 +1,153 @@
+{
+ "runId": "2026-12-16T15-31-27-592Z-3bb495",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T15:31:27.968Z",
+ "scanned": [
+  "3de6bfe47f3d5ea9",
+  "d57106a028311f72",
+  "d523799587c335fe",
+  "05bfd66c1ab5b92c",
+  "ac32fef43fa3d563",
+  "c20f33028a6d3ca7",
+  "283a11032b9086d5",
+  "a93c23def09ef70e",
+  "a3ef3716be5e67d4",
+  "af6ab14d51c2ae4c",
+  "b0564032b0dd4e17",
+  "2d47676f691a3ce7",
+  "977565b82c9577a4",
+  "eb86f73211820fe2",
+  "e5767f3c6b33f88b",
+  "11e7219905f9d309",
+  "1137ad18829a7b94",
+  "597ca8c305cad8b4",
+  "692e70f0304ba871",
+  "3568bb75d5a3c5c4",
+  "b3cfdf3b22df1f88",
+  "5ceff0dc69adccd0",
+  "fdb22197491ba680",
+  "e1981993a3a00817",
+  "8726eef7266e886b",
+  "610b728295cf57c9",
+  "dc3456b41bd49fa2",
+  "7c9657321cd8b5e2",
+  "1fac72277e08633a",
+  "272f9b66d086157a",
+  "14ec1aeed0a3d80b",
+  "dbfdea7cdf85f52e",
+  "a9411af1c917127e",
+  "1363d208fa4947cb",
+  "8adf5eca52ed71aa",
+  "9f3cbd2bc5ec518c",
+  "45aa47b58280a9da",
+  "7860b8041e6063f0",
+  "d223175b453ffe71",
+  "7ed3b583a936f263",
+  "3c6b7ee0ae92e490",
+  "56142beb67adf83d",
+  "3b6874388377d589",
+  "1a81f63252232ae3",
+  "b381e2221ceb1d03",
+  "1f747f634049bc4b",
+  "0ec76c537cb48dc0",
+  "89c36b436c84510c",
+  "8414cca0d4303958",
+  "f26231ae23513936"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 417,
+  "checked": 417,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.sagehomes.co.uk/find-a-home/shared-ownership/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/housing/find-home/shared-and-low-cost-ownership/shared-ownership-housing"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/make-town-centre-travel-easier-christmas",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-autism-school-funding-confirmed"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "performance-resources": 11,
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "tech": 6,
+  "link-check": 50,
+  "alfa": 23,
+  "plain-language": 23,
+  "third-party": 9,
+  "deprecated-html": 3,
+  "security": 4,
+  "standards": 19,
+  "public-interest": 6,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T15:37:29.373Z"
+}
