@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-16T17-56-17-079Z-28d5c9",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T17:56:17.841Z",
+ "scanned": [
+  "7b4d9c80ec6762c4",
+  "81decaab747ca700",
+  "26edc4e7cd1547b6",
+  "a53ea46aa0f47967",
+  "f79efba5b893b1f8",
+  "cb3a3592afdcafd3",
+  "525f5a4079e9bd09",
+  "143173a53d679e19",
+  "a5e53186f582e570",
+  "306d6a1801c91177",
+  "068da0a47f442547",
+  "2589f7c3eaf37ab1",
+  "c93b742bb0ee82cb",
+  "075686d40fa6abd8",
+  "5c38bea02c44fe5b",
+  "a34c1933382c3831",
+  "184586d25c3dbdba",
+  "5e3d87e80068e6c3",
+  "14a05bed8698e1d8",
+  "75cf042cbea963be",
+  "d594e0a2136a8f28",
+  "bdf14be169101971",
+  "805d8065bafb8298",
+  "ac8960f1b8f83e4e",
+  "b704afe782299137",
+  "3b5eca41673eb3e8",
+  "9f582d2056521c82",
+  "4cbbeca5ad8d38a8",
+  "3b995c83281d70bc",
+  "a54452707bfdfb86",
+  "0dc3f48bb1b201a3",
+  "87fabfa3ad578aec",
+  "0824545b9daa101d",
+  "16b0d615e5036ab2",
+  "09c950d919d67aeb",
+  "9a71e61b96fc6468",
+  "2d1e1984b62d372a",
+  "c6acfcfc8850918b",
+  "f84211e7e6363944",
+  "e5fe2044b7e60d5c",
+  "6847797db3207a28",
+  "03dde47320d262d9",
+  "e4b8a6e7a95fabcb",
+  "a033d0d664a8941d",
+  "52d6638fb4d4b23c",
+  "525cff9190eccc37",
+  "9cf1c316827720cc",
+  "72197a010edc7e4f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 188,
+  "checked": 188,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://fingertips.phe.org.uk/profile/tobacco-control/data",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsalls-stop-smoking-providers-unite-boost-quit-attempts"
+    ]
+   },
+   {
+    "url": "https://myaccount.walsall.gov.uk/bulky-waste/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/myaccount-online-services/book-bulky-waste-collection"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 13,
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "standards": 23,
+  "link-check": 47,
+  "sustainability": 6,
+  "alfa": 27,
+  "plain-language": 16,
+  "third-party": 14,
+  "public-interest": 5,
+  "tech": 5,
+  "security": 6,
+  "lighthouse": 5,
+  "deprecated-html": 6
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T18:09:20.153Z"
+}
