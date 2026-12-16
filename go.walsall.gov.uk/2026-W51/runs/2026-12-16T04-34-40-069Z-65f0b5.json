@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-16T04-34-40-069Z-65f0b5",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T04:34:40.791Z",
+ "scanned": [
+  "a8ea021d3777f7ab",
+  "13f765046effa301",
+  "1d10ac47b8bed2c0",
+  "7cb0d2f5a4399780",
+  "427a773421606f0b",
+  "ff0b8dfb444cc6e7",
+  "4fe825982e12f180",
+  "3fb3489cc9ac4dc8",
+  "524035032fb6f604",
+  "25fdf257c4063166",
+  "914d6a670c2c9eda",
+  "399d9263db577ea9",
+  "cd01060ec6a375ad",
+  "41d389f42897652f",
+  "b4f7f702fea0fd6b",
+  "14d9a19a563a24cb",
+  "a247085a821ad4a0",
+  "a285d3e36567346d",
+  "324afc10defd51b8",
+  "c8532d3ab759e59a",
+  "f43f74ba49344328",
+  "37f4c3924e674bd6",
+  "41105aeb95e71cd3",
+  "61787ca7fadd55e4",
+  "164aece211bc1987",
+  "019a1c25b910a1d5",
+  "befcfe9ea14f58cc",
+  "5071e5fd677583ff",
+  "d8376b7e3f7fe82c",
+  "5026df818b5e6e8e",
+  "1317f56b87211fe9",
+  "c8507b9ff58918dc",
+  "4ddecc21f1a5916b",
+  "5d1b5bb8c30e6086",
+  "09315d017152ea94",
+  "1be0cfd835400925",
+  "d81771eee56be8a9",
+  "55c2235e2ca62d3f",
+  "d8571f2527ad09f5",
+  "fe88095aeed5023c",
+  "324b4e1fc67c7f4d",
+  "09a703be174a1d2b",
+  "1c35004d58e8cfab",
+  "98c0df5eca88242b",
+  "c3bd377965b265b4",
+  "68809c424835b330",
+  "653338123ad818cc",
+  "c975e178a2c20d6a",
+  "58f0d81aeb2856bd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 189,
+  "checked": 189,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.wmcaelects.co.uk/results/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/declaration-result-west-midlands-mayoral-election-borough-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 27,
+  "plain-language": 25,
+  "resources": 48,
+  "images": 48,
+  "standards": 17,
+  "link-check": 48,
+  "security": 5,
+  "third-party": 4,
+  "lighthouse": 5,
+  "performance-resources": 9,
+  "tech": 4,
+  "public-interest": 2,
+  "sustainability": 3,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T04:46:52.957Z"
+}
