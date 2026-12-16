@@ -1,0 +1,194 @@
+{
+ "runId": "2026-12-16T01-34-12-050Z-f38702",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-16T01:34:12.664Z",
+ "scanned": [
+  "ac2ff1eefb390424",
+  "4004bc517dcc7280",
+  "22c257e3088fd27f",
+  "f315a990d638fe1f",
+  "309d69b5e937c0ba",
+  "6702cc73b773e128",
+  "ef95a3a924136bb8",
+  "2fa5e7f9b7147e69",
+  "5851df1a346fe320",
+  "9f2f59e6f7e1238d",
+  "2cdf7d2fe95ec0cc",
+  "babea1964844823a",
+  "2900958cb3542f5c",
+  "0a18518f05c8e6ec",
+  "7a22efd97ccf206d",
+  "d41f0dfe6c96e3e5",
+  "b39057f2ec3af64b",
+  "2616bf42bd092839",
+  "490a32b06cbb5907",
+  "87f66d7234864048",
+  "a3a4df3142c05824",
+  "02b9a722f96b0edf",
+  "56c908826357588d",
+  "56257a9615cfce18",
+  "9f39dc5548f7290a",
+  "f6aebca81852bca4",
+  "baf733007ea498b5",
+  "de3c742da5766fcd",
+  "e4d2c89152594399",
+  "4ebee7067c03262d",
+  "bb099889e0a480f8",
+  "c13eae4d9b06a84b",
+  "8d4085d275ffaa18",
+  "cd2c4779b05dfc11",
+  "f2d8e3cbe3888370",
+  "e6cfa51962fac640",
+  "e649d74553e4b09d",
+  "9f090938ffac0575",
+  "37fe9f1fe4cdd184",
+  "17fc561db8b0a071",
+  "5100742bb6e5a259",
+  "006b99846eae39eb",
+  "cb4d635e4324dacd",
+  "e29839e5f50464a5",
+  "2539f68556876ac1",
+  "322e5476ef01773d",
+  "591ab27bbbbc8aa3",
+  "798b0913b565151a",
+  "c5c5cf10fd9e000e",
+  "911c0f7b6705909d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 493,
+  "checked": 493,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202605",
+     "https://www.bracknell-forest.gov.uk/news?page=3",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/government-announces-plans-progress-thames-valley-mayoral-strategic-authority"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/e-card/change-your-e-card-details"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/waste-and-recycling-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/bins-and-recycling/reduce-and-recycle"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/the-network",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/mental-health-and-wellbeing"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/community-learning/free-courses-jobseekers"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2007/13/contents",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/e-card-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/recruitment-process"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 27,
+  "resources": 50,
+  "images": 50,
+  "standards": 26,
+  "security": 6,
+  "link-check": 50,
+  "sustainability": 11,
+  "performance-resources": 11,
+  "alfa": 21,
+  "third-party": 13,
+  "deprecated-html": 6,
+  "public-interest": 8,
+  "lighthouse": 6,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-16T01:41:11.213Z"
+}
