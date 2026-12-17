@@ -1,0 +1,165 @@
+{
+ "runId": "2026-12-17T11-55-48-189Z-049126",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T11:55:50.069Z",
+ "scanned": [
+  "3b4e84c40b3e4f00",
+  "3219f974f373a3ec",
+  "67cbdc67007bd2e0",
+  "e9554f5834e739c6",
+  "4002ffda8e398a1d",
+  "4a02770a2c85048a",
+  "1a72dfc8d938a054",
+  "e6e0956f6d4996ce",
+  "b9ee0d0bb296c161",
+  "5dd180fbc4d56468",
+  "35675c41f7b2abcc",
+  "7c966b0c323c3a18",
+  "cf478b3f8e6771bb",
+  "ef222f7388898811",
+  "504c31bca813f4f0",
+  "5409b782eb162bc0",
+  "2a74767c92a964bc",
+  "bb1be8a1d3dd018d",
+  "db377344ebc1cee0",
+  "b18ab75b820c57cd",
+  "7f254fcea9faf27f",
+  "4e184d972f8a54be",
+  "b8c75ea6c974884d",
+  "9988cd3a9c731be0",
+  "c2ec7462e4c93638",
+  "85c62ba565894046",
+  "5a4a94bad7915069",
+  "26d2f99e48979e8a",
+  "89a408409eb4abd7",
+  "11774986cc8acb23",
+  "e2c167c4323d1d12",
+  "89074a0a50654b05",
+  "9332b63f701be276",
+  "c7f6bc0376f2122a",
+  "e5ca7180f9e2c184",
+  "14384d7cd4f6bc02",
+  "ed3996ddb08c8554",
+  "f23038890b6498f1",
+  "a364e2992e4b0e39",
+  "253b135c8d294b19",
+  "6d0198d1a59f7f7a",
+  "a4e97f33ac2ce578",
+  "c5d745e116cdda29",
+  "64b3f81c6cc80fb8",
+  "d03da12a530a245c",
+  "6461b5e28c4cee7b",
+  "0d0e830dc85b0e12"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 199,
+  "checked": 199,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://walsallsp.co.uk/contact-us/concerned-about-an-adult/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=CT",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=BR",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://noapws.necsws.com/ords/pwslive/call_initial_apex_page.noa_selfsrv?service=CAL&la=WAL&language=ENG",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "plain-language": 21,
+  "resources": 47,
+  "images": 47,
+  "standards": 28,
+  "security": 4,
+  "third-party": 11,
+  "link-check": 47,
+  "performance-resources": 15,
+  "alfa": 17,
+  "tech": 6,
+  "public-interest": 5,
+  "sustainability": 4,
+  "deprecated-html": 4,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T12:07:24.127Z"
+}
