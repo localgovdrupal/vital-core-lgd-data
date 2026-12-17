@@ -1,0 +1,141 @@
+{
+ "runId": "2026-12-17T09-41-45-019Z-6f5146",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T09:41:47.239Z",
+ "scanned": [
+  "28af0ddb7489e6eb",
+  "7cc4c0ccc3868ce7",
+  "e63abd9ac5e20830",
+  "89227c0874cb2c6a",
+  "c8f2f7c43f4bb2fa",
+  "d896ecfeca821701",
+  "366d08edb372fc10",
+  "6613cdfd7d6b576d",
+  "e0b5678166177bca",
+  "44a4a4588cd2fdc0",
+  "75fcd8528708ae7a",
+  "0e00d9250865132a",
+  "c2a2efdad9f419f2",
+  "51f3d8bfb8b98bd2",
+  "cc34c7e3c8431338",
+  "516137b6ee71eec6",
+  "af21148e2e58953a",
+  "c0d70cb626b5149f",
+  "7b089260e803ac54",
+  "93d4e1eceea8a5c6",
+  "d3b1bd1092b6e468",
+  "2544591d42f74f32",
+  "3fbce7c6827f2c62",
+  "e03b510a7d2fc97b",
+  "5c843ce9cb1d67b5",
+  "25a936f5d45579c3",
+  "5d64e2bfe07a1cdf",
+  "31cdb107474e665a",
+  "ab5d459008039a77",
+  "4d82dad9298e476a",
+  "b1eb5499a33fffb0",
+  "9c0e88e0cc64c758",
+  "b7fbeeb02d8973f8",
+  "b96c633372c5f3b9",
+  "5f4567e9406d790e",
+  "25225590b1ce1ba0",
+  "54f5eafe0a902a81",
+  "288bd81e22e02dfd",
+  "357e8a956f7b1c07",
+  "168c2f079b8540a1",
+  "4e8985552b3188c2",
+  "8b4314ce2c92c21b",
+  "b2d71b382fc20898",
+  "a31230dc456ab2aa",
+  "aa38b77a0064ffe9",
+  "5572c6b405b72a5d",
+  "20248f1432770216"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 275,
+  "checked": 275,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://myaccount.walsall.gov.uk/bulky-waste/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/bins/find-household-waste-recycling-centres-tips/fryers-road-household-waste-recycling-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "alfa": 26,
+  "plain-language": 24,
+  "resources": 45,
+  "images": 45,
+  "standards": 19,
+  "third-party": 16,
+  "lighthouse": 6,
+  "link-check": 45,
+  "performance-resources": 12,
+  "deprecated-html": 7,
+  "sustainability": 8,
+  "security": 4,
+  "public-interest": 3,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T09:54:29.273Z"
+}
