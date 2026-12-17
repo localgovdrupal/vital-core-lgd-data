@@ -1,0 +1,180 @@
+{
+ "runId": "2026-12-17T09-41-55-427Z-60779a",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T09:41:56.063Z",
+ "scanned": [
+  "9bcf45588bb95a2b",
+  "abd8b772f0bad882",
+  "0e804797e83f97b2",
+  "f9d5e4651558383d",
+  "adafd6b3526f0033",
+  "3ebd4bf04f7e27cc",
+  "24022a21d44ab34c",
+  "d0e512787f10deca",
+  "9fd24d1b831bf2eb",
+  "7523340f5d53055f",
+  "b144e60c95b9196a",
+  "22e73e088ab3c030",
+  "cd5f7fe5208d14b0",
+  "2471d85dafdbbfe2",
+  "007617efe23ac042",
+  "db009ef65e33c0c0",
+  "6d4e854ec3848bd8",
+  "2be0926833e4fd6d",
+  "4c742b80ec57e40f",
+  "724a2636fa754e28",
+  "aad9939a32b47c14",
+  "d0e4ae9e562f3f87",
+  "0041cbce434f36ec",
+  "c886d86c93f0b8d4",
+  "e6bce559296bd00c",
+  "0f1722859ae66f5b",
+  "6ff787a449feb37b",
+  "2d07e666dbe7a582",
+  "82f4f7c3955577d8",
+  "ee3cc28f80ad883b",
+  "23e1cfdf6a8ccb82",
+  "372e11922764b302",
+  "79e5c96fcf3a2119",
+  "44fc8bde1e172e7f",
+  "b54885a6122ab6f4",
+  "2543e4e52a982027",
+  "c76b5ee2e8f632ae",
+  "ba87e2e09aba0459",
+  "e4fc338ead000721",
+  "549bc16af2715211",
+  "68edfd7455c667e9",
+  "198d671bafdf2886",
+  "ebc431ae78a92e95",
+  "9a5c6c347e0ca29c",
+  "759a33ee31c97697",
+  "5fbef5f596c178a5",
+  "5a425f161e3c2e92",
+  "4c92fb3d7c54e06f",
+  "54073f71b2982b8a",
+  "2f5eabc43b4768c8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 572,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2025/12/preparing-adulthood-roadshow",
+     "https://www.bracknell-forest.gov.uk/news?page=7",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/calling-all-authors-join-our-book-fair",
+     "https://www.bracknell-forest.gov.uk/news/archive/202606",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-youth-employment-hub-opens-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://secure2.sla-online.co.uk/V3/Resources/PageSetup/33280",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/schools-and-learning-strategies-and-policies/arrangements-providing-suitable-education-children-unable-attend-school/3-process-accessing-section-19-provision"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/344499?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775&type=list",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/early-career-teachers"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/344516?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775&type=list",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/early-career-teachers"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1990/8/contents",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/changing-right-way/guidance-submitting-public-path-order"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 29,
+  "resources": 50,
+  "images": 50,
+  "lighthouse": 6,
+  "link-check": 50,
+  "plain-language": 23,
+  "standards": 22,
+  "third-party": 11,
+  "performance-resources": 13,
+  "security": 5,
+  "public-interest": 3,
+  "sustainability": 4,
+  "tech": 3,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T09:49:58.245Z"
+}
