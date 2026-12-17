@@ -1,0 +1,181 @@
+{
+ "runId": "2026-12-17T15-24-53-920Z-3c3607",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T15:24:54.643Z",
+ "scanned": [
+  "42def738bdf8c63d",
+  "e8274dfef8df054b",
+  "e83bd81e2e3f146b",
+  "dcd9b664ec939c12",
+  "bea57a5e8fced54f",
+  "fe24d12e2612e679",
+  "de20399539ff3625",
+  "30653bdcd17ed89f",
+  "3a911d57b764583d",
+  "ab716d0d275f94fe",
+  "977f1ef169d6c182",
+  "7dd10118470332d7",
+  "482837df554e649d",
+  "caa43b2e7a8fb297",
+  "b831b7c65e4fa053",
+  "4e4add6a1d14f0a7",
+  "bf2283debd36e3d4",
+  "475f6bc01e9ced19",
+  "af4f27003333901d",
+  "56684e91517dcada",
+  "a1463d1a2bfe3426",
+  "e472c87875980045",
+  "5f6c3d330d100323",
+  "3686617b2d1c037a",
+  "dff806f2ee68d7c1",
+  "9255597a7d169333",
+  "1728a9b1e8762912",
+  "1f2d998001bcf821",
+  "34e11f61001a05c7",
+  "be7be2b0f4cca283",
+  "16c01b87dbb6dac7",
+  "d855b538ca5dadd4",
+  "5aaebca0353abb33",
+  "c86790d2e6fc5ec1",
+  "a009c329dfee045a",
+  "59a903bf4ac7626d",
+  "50dfb5880e2368b8",
+  "1896b9ccd679fabc",
+  "88365c3bbdf5155c",
+  "f6921c534dd9c83f",
+  "758d1bc5b564a07f",
+  "0ca6b603b3448d36",
+  "e7d9b6d60b252d80",
+  "f037e3ef598d50ac",
+  "90a131f29f59d1f5",
+  "197b574248d9a3dd",
+  "c562df76cf53e014"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 148,
+  "checked": 148,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fthestreetlink.org.uk%2F&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7C16c8005d98274802df5b08ddd8c12579%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638905046259331455%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ryuKu%2FiVu3%2F00p17wwz%2B7ebnWpZ5EAp7rf%2Foyrokv%2B0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/amber-heat-health-alert-issued-west-midlands-1"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstreetsupport.net%2F&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7C16c8005d98274802df5b08ddd8c12579%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638905046259374483%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vgO2gumEgScb3MVICqwHLmhWXysissRuVzVTLMIdxY8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/amber-heat-health-alert-issued-west-midlands-1"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/public/weather/heat-health/?tab=heatHealth&season=normal",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/amber-heat-health-alert-issued-west-midlands-1"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.bumblebeeconservation.org%2F&data=05%7C01%7CJoan.Omionawele%40walsall.gov.uk%7Cdc87a093657e4224f56b08db5797285f%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638200078950296359%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=dg%2BjZFjjl719cb9b68wpl20%2BNPkZ2z0Gd5%2FpIXfd6Mo%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-become-community-bumblebee-champions"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.bumblebeeconservation.org%2Fbee-inspired%2F&data=05%7C01%7CJoan.Omionawele%40walsall.gov.uk%7Cdc87a093657e4224f56b08db5797285f%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638200078950296359%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=lftA35cllKEHYZjf0wJmgVlJkeIDyEL3d2FLMRAlkh8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-become-community-bumblebee-champions"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F18ZUybH_-bp_0yjzDPM0LY943N9xIo55v%3Fusp%3Dshare_link&data=05%7C01%7CJoan.Omionawele%40walsall.gov.uk%7Cdc87a093657e4224f56b08db5797285f%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638200078950296359%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=EQ6fgeYFzHm5C7EJkLelLBpJGFxuE5hoCFDHMVKImf0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-become-community-bumblebee-champions"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 44,
+  "alfa": 24,
+  "resources": 44,
+  "images": 44,
+  "standards": 19,
+  "third-party": 11,
+  "link-check": 44,
+  "plain-language": 18,
+  "public-interest": 6,
+  "deprecated-html": 2,
+  "security": 5,
+  "performance-resources": 9,
+  "sustainability": 2,
+  "lighthouse": 5,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 44,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T15:37:25.171Z"
+}
