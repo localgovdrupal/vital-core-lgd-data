@@ -1,0 +1,226 @@
+{
+ "runId": "2026-12-17T15-19-56-658Z-686e90",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T15:19:59.123Z",
+ "scanned": [
+  "1f5ca2c466683352",
+  "0debc0ba14d0110f",
+  "6aba098d5ec030e1",
+  "e1330d0535b1fdd1",
+  "1d231a32e04b7208",
+  "dbc98ee42118e159",
+  "ab76e8ace2629d9c",
+  "804a58a0747b8580",
+  "c146495db5d889be",
+  "88a8953a175893f7",
+  "99fc2a8dc1999a92",
+  "c4c19905f286a134",
+  "b85fbeb50943f0a4",
+  "b7d3bd287411bef2",
+  "ba2df287894a586d",
+  "65848e37a657e61b",
+  "ee5e931e7128f66f",
+  "84dc3cb932079d29",
+  "9edde9295a0c7c9f",
+  "1075463aa9cd56d9",
+  "7a4207e2236178fa",
+  "55d82b1b48100f7e",
+  "004e02e3e811addd",
+  "17b3fa397b8bf547",
+  "f3e89313af166198",
+  "a34b46ff347c4908",
+  "efff272fff6d3a70",
+  "4ebdff404187a998",
+  "72e1c54e74aba567",
+  "19a8d058c0632ad9",
+  "fec12738c1c380dd",
+  "cd554e10b1fff9cd",
+  "6ef6f43db0fe140e",
+  "1b2859b5f66c2ed5",
+  "e4da64e78e98abc3",
+  "7970441e0e77f836",
+  "bed3ce7f1b200ed1",
+  "c230ed29277782e5",
+  "827405262a4c2f3c",
+  "fc053abf30c1adc5",
+  "da196954b5d1373f",
+  "fcaf44afabfe37b9",
+  "5b47ea624225f293",
+  "24568c02aa13488a",
+  "6192608209399ba4",
+  "e657d8025e751dc4",
+  "5744d2cef972e7f0",
+  "88ff218e21caf0a9",
+  "f7f409c08e72a3bd",
+  "e6f29d6f00a7f1c1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 538,
+  "checked": 500,
+  "brokenCount": 11,
+  "broken": [
+   {
+    "url": "https://www.wildridingsprimary.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wildridings-primary-school"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/353792?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/351909?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/349777?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/348882?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://www.woodenhill.bracknell-forest.sch.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wooden-hill-primary-and-nursery-school"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies/348453?type=feed",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?job_type=Children%20Social%20Care",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/childrens-social-care-jobs"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/fresh-new-play-fort-look-out",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/remembrance-sunday-events",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/land-charges-update"
+    ]
+   },
+   {
+    "url": "https://www.nhs.uk/services/service-directory/the-garden-clinic-bracknell/N10509804",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/care-leavers/health-wellbeing-and-relationships-care-leavers"
+    ]
+   },
+   {
+    "url": "https://berkshire.liliehub.health/Lilie-BHFT/Hub/home",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/care-leavers/health-wellbeing-and-relationships-care-leavers"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 26,
+  "deprecated-html": 7,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "performance-resources": 11,
+  "security": 6,
+  "third-party": 15,
+  "plain-language": 25,
+  "standards": 29,
+  "public-interest": 7,
+  "sustainability": 4,
+  "tech": 6,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T15:27:03.786Z"
+}
