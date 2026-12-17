@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-17T11-07-22-260Z-12b943",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T11:07:23.047Z",
+ "scanned": [
+  "d93843952e9854c0",
+  "ab2c7f15c9c33b3b",
+  "b7f01ae3db263bb2",
+  "26dbc456c9e5f005",
+  "d4126d22666f3905",
+  "dc610431de16c9cd",
+  "bfe8aabd05e372e2",
+  "1720fb4f881da349",
+  "b5c8aefe0012724b",
+  "2d7471c8bff1b7fd",
+  "efe7167c2245f9fd",
+  "68acccaa195f39a6",
+  "93bb617d5a3ed9be",
+  "ba58701c77989b31",
+  "7636f70d31d52fe2",
+  "a226e9310fa52f82",
+  "cf614b2d44554ea1",
+  "b5e388971d7297a9",
+  "ab16cbd9009f3009",
+  "1173a61992216757",
+  "6bcf7fc5d9b76471",
+  "513d9c8e41b4ae0c",
+  "6daff74e486ad43e",
+  "af9e5bce19fc8929",
+  "c29ee6b90270b2f2",
+  "be60cbe65db852f0",
+  "abf7a192ddb976f1",
+  "e79e03300b183398",
+  "099ab8ed777a7ecd",
+  "f2891d793d8ae5c7",
+  "cc5f14d78c953328",
+  "042fbedfdedca5ca",
+  "8ba08c1f429c5318",
+  "106dca1482c2ab5a",
+  "755c9aea68736375",
+  "980682f98ee2a30a",
+  "cd68f95b65f2c427",
+  "821e60c48beb2430",
+  "62ee501a263006c6",
+  "61dad4b2ae63989e",
+  "4cd059e04ef7e344",
+  "075b11061f059152",
+  "fe253be548af5c25",
+  "fdecc9eedf8b0edf",
+  "a9280e0c73fd6755",
+  "4c96257f8fbc7b65",
+  "0e227e1ba622b3c6",
+  "cc8ca156ca5871a5",
+  "78848dcb324853e8",
+  "4b377c1bbee846f1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 196,
+  "checked": 196,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.rethink.org/help-in-your-area/services/community-support/walsall-sanctuary-hub/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-parent-support-group-launches-walsall-support-families-neurodivergent-children"
+    ]
+   },
+   {
+    "url": "https://ohpp.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/old-hall-peoples-partnership-tai-chi"
+    ]
+   },
+   {
+    "url": "https://secure.crbonline.gov.uk/crsc/apply?execution=e1s1",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/licensing-and-regulation/taxi-licences/apply-private-hirehackney-carriagedual-badge/get"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 34,
+  "resources": 50,
+  "images": 50,
+  "third-party": 9,
+  "link-check": 50,
+  "plain-language": 19,
+  "performance-resources": 13,
+  "standards": 21,
+  "deprecated-html": 6,
+  "sustainability": 8,
+  "lighthouse": 6,
+  "tech": 5,
+  "public-interest": 4,
+  "security": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T11:20:55.888Z"
+}
