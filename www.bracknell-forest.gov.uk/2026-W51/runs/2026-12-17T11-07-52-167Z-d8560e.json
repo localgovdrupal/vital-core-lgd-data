@@ -1,0 +1,155 @@
+{
+ "runId": "2026-12-17T11-07-52-167Z-d8560e",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T11:07:53.399Z",
+ "scanned": [
+  "7d142f98e9cfaa19",
+  "8963eba6a46aaedf",
+  "b9eb6589580fd5f3",
+  "5d422fedc3b84755",
+  "5cf9a323e4ea20c5",
+  "4bec2122077b6cdf",
+  "b60018aa1420bbaf",
+  "e76e49e78c2ef1b7",
+  "fc59daa0725a0578",
+  "4f062545e9881aa5",
+  "d6b41cfaef459345",
+  "32979eb0f99bfaad",
+  "125c119284703c5e",
+  "3d3bf85893460276",
+  "ffe9962feb1a0b3b",
+  "e16d9293ffd790ac",
+  "dada7ccea283c48f",
+  "c2558f6464fba0cd",
+  "e0909fff289c9f89",
+  "38b7cb43a547c71a",
+  "7e260c9875fb4e38",
+  "c19271c3d0972bd0",
+  "c8757e86aae8a419",
+  "2b581fe12e4835fa",
+  "9f1af86d46f78d9e",
+  "90543ec33f0ba388",
+  "15d17c95448aba91",
+  "8ca6e3c39636e9ec",
+  "b17ffecf8c9af15a",
+  "d99deab4a0b16812",
+  "6b34f1988dfb7fb9",
+  "bbfe462d325efc32",
+  "3cc533ee45cefb3f",
+  "37d3d1bc2f4463c2",
+  "805be53a8ee6fa29",
+  "f2fc224b0a049014",
+  "1867d4aef70357c7",
+  "aebdba6e5b42f1e6",
+  "4bbd113bcc3531cb",
+  "5678ea5f7764b58a",
+  "ba345c93395d25c6",
+  "c6c8ec6a987de36c",
+  "4ad96f8f7e6d5834",
+  "bb8e93a1843f92e7",
+  "223910a4268a6144",
+  "ccfb64d80652e739",
+  "6aca027ab1c70121",
+  "d149cc01a4d10ebf",
+  "849622b51225a4b0",
+  "4430539275b854c3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 454,
+  "checked": 454,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2025/12/cabinet-discuss-draft-2026-2027-budget",
+     "https://www.bracknell-forest.gov.uk/news?page=10",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/resignation-2-councillors-cabinet-roles",
+     "https://www.bracknell-forest.gov.uk/news?page=6"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/1977/204/contents/made",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/cemeteries-and-crematorium-retention-schedule"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 31,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "performance-resources": 12,
+  "tech": 7,
+  "sustainability": 7,
+  "deprecated-html": 3,
+  "standards": 19,
+  "alfa": 21,
+  "security": 1,
+  "third-party": 14,
+  "public-interest": 2,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 1,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T11:15:03.975Z"
+}
