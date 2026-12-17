@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-17T14-17-44-410Z-dc5bb1",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-17T14:17:46.872Z",
+ "scanned": [
+  "99215e130dd6336e",
+  "fba51efa5883b34a",
+  "f428ac59ddbf3ee1",
+  "3196822cec2d173f",
+  "69e85ccdec3261b1",
+  "509a6ad01a390c22",
+  "517b77a953698337",
+  "2936394b1515a8c4",
+  "ff0e057f8a3bc067",
+  "abd676c8e39429fb",
+  "f4e0501b9b944a90",
+  "698045822b89dbfc",
+  "13ca763df875edb6",
+  "9b5c74cc62cc39d2",
+  "c116b2f9124df094",
+  "4656bb02dfafee16",
+  "448a1f01ca3adec7",
+  "684f3dcc6f899dda",
+  "825512970dbc946b",
+  "3f401595294741ce",
+  "f1fa7c0bcec6dfa4",
+  "a74b6155c24451ed",
+  "5a694f271d23db0e",
+  "5ffaf3309002d623",
+  "27b80d802e666da0",
+  "19a1f2e1e789bad4",
+  "786a677cabc28f0c",
+  "8a39bc5711b6fd51",
+  "1efefbb5207c4a35",
+  "dbf56cd3e70b09b5",
+  "fe494ba97c1b418b",
+  "1e642c319426ea75",
+  "7f5983b26ea56801",
+  "f399142cac660cee",
+  "b87593fbe83e59b2",
+  "16280c9ec785122c",
+  "4643a69e7393e544",
+  "7883692245abf2e2",
+  "17bd997492d31117",
+  "22d09cac0cd17acc",
+  "2aed79bdfd15ebb3",
+  "da8cc7777b372f54",
+  "d49c1a42bad90a98",
+  "1973e51cb1507bda",
+  "6b477d8cfac94f9e",
+  "57a7c2b222618eed",
+  "10ff84e4e2cce51b",
+  "b405c469849c3173"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 283,
+  "checked": 283,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://services.pinpointdevon.co.uk/kb5/devon/services/site.page?id=xyiBiVCW2cU",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/where-can-i-get-independent-financial"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/health-and-social-care/accessing-and-paying-youradult-social-care/your-financial-assessment",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/how-can-i-find-out-more-about-social-care"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 48,
+  "plain-language": 24,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "sustainability": 5,
+  "alfa": 24,
+  "deprecated-html": 6,
+  "standards": 32,
+  "third-party": 15,
+  "tech": 3,
+  "public-interest": 5,
+  "security": 8,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-17T14:29:00.366Z"
+}
