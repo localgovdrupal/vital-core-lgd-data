@@ -1,0 +1,137 @@
+{
+ "runId": "2026-12-18T13-48-27-124Z-5dc5d6",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-18T13:48:29.121Z",
+ "scanned": [
+  "4076116cac48c354",
+  "6669db63a68d9a08",
+  "598b6b8629a90357",
+  "bdbcc767ba35d255",
+  "5fa76cd3e03dbbda",
+  "4bca71954ce0b543",
+  "161e729ebc6d0518",
+  "0a48eb4ea3381a7c",
+  "4098f544aa600cf0",
+  "84cffacea7fa52de",
+  "b8783e05d8099b24",
+  "8aff12cb5620a17d",
+  "a09fddbca454ff79",
+  "4097d16c2ebcda22",
+  "09bd3aa75e3d9a3f",
+  "e96af0fe41562b40",
+  "6e1a01cb2fb2b903",
+  "3bbb407fabe6d41e",
+  "6bbbe3303070e711",
+  "140cbd47f95e414a",
+  "6e4e29da8418a1dd",
+  "b6e1cfc27809d703",
+  "e4bb3a700808ac09",
+  "a8c40fbacb57f887",
+  "2282e3ed418f2749",
+  "8bea400a14d73e00",
+  "22be9d9a6844a8c0",
+  "fa1d12a1cff0e641",
+  "ea0574429c7ea713",
+  "011c7905498cb31e",
+  "fcf659c83332aa7a",
+  "82386b57d316eddc",
+  "16904c23cb841257",
+  "5e082f4d221a0897",
+  "cd19125455cbcda9",
+  "31efd2b11d13f894",
+  "44ab96bce4f90353",
+  "02f8074b8bccded7",
+  "dbe2d65aa5f5e01d",
+  "c79eeb1a7bf5051c",
+  "20db6bd9e60e9254",
+  "fc7aa3b941e79c94",
+  "41c63c8ba3e2e72e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 217,
+  "checked": 217,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/floats-fun-session-bloxwich-active-living-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 43,
+  "alfa": 20,
+  "resources": 43,
+  "images": 43,
+  "standards": 22,
+  "third-party": 8,
+  "link-check": 43,
+  "plain-language": 19,
+  "performance-resources": 11,
+  "public-interest": 4,
+  "deprecated-html": 9,
+  "sustainability": 3,
+  "lighthouse": 8,
+  "tech": 1,
+  "security": 3
+ },
+ "tally": {
+  "ok": 43,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 6,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-18T14:00:14.803Z"
+}
