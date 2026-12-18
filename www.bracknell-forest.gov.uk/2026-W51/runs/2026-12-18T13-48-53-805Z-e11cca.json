@@ -1,0 +1,177 @@
+{
+ "runId": "2026-12-18T13-48-53-805Z-e11cca",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-18T13:48:54.745Z",
+ "scanned": [
+  "72c41bfebf8d9c76",
+  "bf2995def897b999",
+  "b7d393080ddb4d4c",
+  "db1536fc0472b5a9",
+  "730bca00d6ba2979",
+  "577fd6797d7d45c6",
+  "9d8ac7d7e358ddc3",
+  "e5796c2ccaa5eb12",
+  "7ed31ac5d68c1057",
+  "2348e13a107ff3e6",
+  "c8f82633c452bdd9",
+  "6f2214551c3b50a3",
+  "f5be8c1a09ba4b8a",
+  "1789069062b0f872",
+  "98a3ffd78697766e",
+  "1743c668a9c46fd3",
+  "927e9344eb057c3e",
+  "f5cc8b9efc6dfa93",
+  "2b9ce815da5e30d5",
+  "c393b9653512fae7",
+  "21479c64f9cd4bc9",
+  "7152fd797009756b",
+  "152b3a8016497fd7",
+  "06625da75e3ac4fa",
+  "6dba83c77ff7f676",
+  "fa49ce999c60ef08",
+  "4cb0266cefed5f45",
+  "371e7a249e042189",
+  "5b4cb685ee4c66fb",
+  "4b822b33ccc97909",
+  "7b02f94e37435c51",
+  "46df4205fefcfe06",
+  "9c80d57e2993bc7b",
+  "44f7ba0aecd3b4c4",
+  "072b42a4f6618daf",
+  "89b83e9f71b9cca0",
+  "1ff3a4fd3f073246",
+  "01e81aaf8b35a634",
+  "a687ebf147c91962",
+  "45a1e27af4baea21",
+  "b74c12a2bc829fdf",
+  "c1e2afa45a92f162",
+  "3f071b876031b870",
+  "03c01fac3ef391ae",
+  "78daaa4e4a73f7e5",
+  "5ac9850c8e03498b",
+  "6cba9d0c4cceb76e",
+  "69138718fa13b324",
+  "c7dbbeb5e508ca37",
+  "305253f5aab94123"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 413,
+  "checked": 413,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/09/statement-school-issue",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-students-celebrate-key-stage-4-success"
+    ]
+   },
+   {
+    "url": "https://www.greathollandsprimary.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/great-hollands-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.thepinesschool.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/pines-school"
+    ]
+   },
+   {
+    "url": "https://www.crownwoodschool.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crown-wood-primary-school"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/exam-results",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-students-celebrate-key-stage-4-success"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 9,
+  "axe": 50,
+  "deprecated-html": 6,
+  "resources": 50,
+  "images": 50,
+  "standards": 22,
+  "tech": 5,
+  "third-party": 11,
+  "link-check": 50,
+  "performance-resources": 16,
+  "alfa": 28,
+  "plain-language": 25,
+  "public-interest": 7,
+  "security": 9,
+  "lighthouse": 6
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-18T13:56:21.335Z"
+}
