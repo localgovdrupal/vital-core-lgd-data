@@ -1,0 +1,178 @@
+{
+ "runId": "2026-12-18T10-41-31-670Z-1c975c",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-18T10:41:32.446Z",
+ "scanned": [
+  "5b9f5995fe1a750b",
+  "47a06a2984997750",
+  "0ce3e9e839742604",
+  "edb59e496c8a2326",
+  "f6e3d70e2a90aceb",
+  "4f6e6dac214c31db",
+  "2bd4b769aa9b55b3",
+  "31226a093d69c823",
+  "2a36ba18cd4e22c1",
+  "4914b6fd9e7e9db6",
+  "40c6abf877d0f5e7",
+  "22d65328a9db8fd3",
+  "314bfbf3db18f9cc",
+  "8f45229e023cfd9b",
+  "d6562c353869ba96",
+  "cbf7d0de58fbca92",
+  "29fbe4b0e1e1c0bc",
+  "252e7d1c80cf0ab5",
+  "46073443c5b84fd4",
+  "85b5f586e762b6c2",
+  "91ec749906ad35f1",
+  "4fc88c9bbd9a8e80",
+  "39db74a198a4fff9",
+  "62282c427c059d73",
+  "0b3b713d66365913",
+  "9fe4a78153435f86",
+  "b4f4b56db1926d6a",
+  "769e72a9a2f05558",
+  "0855ae727cf4e77c",
+  "c3b8a5cc81c2a3e1",
+  "1f3c99ef272f6151",
+  "18e01fe43b304b71",
+  "60bebe6960dcc46c",
+  "393d57b15a5aedbb",
+  "4fe21420c1ec57e9",
+  "82536320155a5ec0",
+  "1e0ed139128119a8",
+  "0cc43615a5b5ee8e",
+  "ec631fbf163a33a9",
+  "877eae28456893fe",
+  "ff10afaa71f81c10",
+  "1a4753d792d65e36",
+  "dd08f26fddaa70ce",
+  "bf70bc3d89e04f0a",
+  "3180b515335b12b6",
+  "8cbde2f64a242309",
+  "a6b2eb90104d84c3",
+  "a3e762647b566d50",
+  "a867052233992367",
+  "1152a13a72bb09ed"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 460,
+  "checked": 460,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.lgo.org.uk/make-a-complaint",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/get-in-touch/complaints/childrens-social-care-complaints"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=BRAFR&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://www.learnmyway.com/explore-the-subjects/using-email/creating-an-email-account",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202609",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/summer-holiday-activities-around-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/celebrate-world-tourism-day-beautiful-berkshire"
+    ]
+   },
+   {
+    "url": "https://storelocator.payzone.co.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-tax/pay-your-council-tax"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 10,
+  "axe": 50,
+  "deprecated-html": 6,
+  "resources": 50,
+  "images": 50,
+  "standards": 27,
+  "link-check": 50,
+  "security": 3,
+  "third-party": 12,
+  "alfa": 28,
+  "plain-language": 23,
+  "public-interest": 4,
+  "sustainability": 4,
+  "lighthouse": 5,
+  "tech": 6
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-18T10:49:00.201Z"
+}
