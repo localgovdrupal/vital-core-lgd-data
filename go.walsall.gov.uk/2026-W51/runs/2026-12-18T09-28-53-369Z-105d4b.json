@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-18T09-28-53-369Z-105d4b",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-18T09:28:54.427Z",
+ "scanned": [
+  "340f5088677fdf20",
+  "c78b9b276f4c1f0a",
+  "7f6df22a93a66b44",
+  "1e41c5d3253baa4a",
+  "4cfcf5c13a97261e",
+  "d918d11ddad0fab3",
+  "bad084b96a90f459",
+  "046f00735c2b5b2f",
+  "273be76becbcb47e",
+  "cd38dc1a6bc0e1d0",
+  "8e021f4a31a52ab4",
+  "125492e42a8c604a",
+  "d13bf8e5b13b8520",
+  "0b47834e3e0a2cba",
+  "c2f7a53ce6f5115c",
+  "62463bd6236b8804",
+  "6636a335cc83914c",
+  "af13dd9b2f4af58e",
+  "32619fa13d6f6e3d",
+  "02f5beb7af00b169",
+  "d03003488dc83ba4",
+  "bbfa87b2a6fb49b8",
+  "94a297171cb98a2b",
+  "53367a2a11808bfa",
+  "03d4f3e22cbdad89",
+  "bd0a9cc2b51d5f2e",
+  "0fae2b2b9fe611d6",
+  "a80e6d1adf118623",
+  "ccef22f430cd1095",
+  "92f8a103df090e6b",
+  "a88457b38e9ae75f",
+  "5825b867f80963a3",
+  "46bb95f4f3d5bcc4",
+  "33605cf246dc603e",
+  "62c8aa5c0a511df4",
+  "d54204635d67844c",
+  "6a086237d5700653",
+  "5cab6d68b6d31a3f",
+  "217aa95271383a29",
+  "6a50ba68bb63d5f3",
+  "444fdd78b4fd43bf",
+  "eb0af804bf2c88cd",
+  "850c310da762dff5",
+  "8600467146004a87",
+  "8ba740148265d947",
+  "43d7d1bd8b367966",
+  "9b1d3cf14922da79",
+  "8824153b203021c0",
+  "6c546c964fff4127",
+  "b0fd956c9188d515"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 383,
+  "checked": 383,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://myaccount.walsall.gov.uk/bigger-bin/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/bins/what-goes-your-bins"
+    ]
+   },
+   {
+    "url": "https://walsallchildcare.proceduresonline.com/index.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.whiteribbon.org.uk%2Fwhite-ribbon-day&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C7bcdca1e35934438433608df4acf72f5%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639311927074696677%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=OKuWag4adA758UwM0rycCTDUfsp45vaSrcn1IwEMQgY%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/it-takes-all-us-challenge-misogyny-says-councils-white-ribbon-champion"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.whiteribbon.org.uk%2Fwhite-ribbon-day&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C7bcdca1e35934438433608df4acf72f5%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639311927074756581%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=DKrVJpvAtnpS3Pm6BiZBRCUI03TlhdnmXoney3P7tXI%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/it-takes-all-us-challenge-misogyny-says-councils-white-ribbon-champion"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcampaign.unwomenuk.org%2F16-days&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C7bcdca1e35934438433608df4acf72f5%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639311927074727365%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8gGvmXd58qf%2B6qcv3riAtzu%2F4g0OHMr6dsEBAY0Y9UI%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/it-takes-all-us-challenge-misogyny-says-councils-white-ribbon-champion"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstatic1.squarespace.com%2Fstatic%2F5965f0e9e58c62e0520e1d7b%2Ft%2F6ab3f4abc0e2e7231394ebce%2F1790178475859%2FSupporter%2Borganisation%2Bpack%2B.pdf&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C7bcdca1e35934438433608df4acf72f5%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639311927074781579%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=FBFlnJO9KnsRe%2FYztAGAGgfynqv6iJ4grUG2fdOjeU0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/it-takes-all-us-challenge-misogyny-says-councils-white-ribbon-champion"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "lighthouse": 1,
+  "link-check": 50,
+  "alfa": 30,
+  "plain-language": 21,
+  "standards": 25,
+  "third-party": 14,
+  "tech": 2,
+  "performance-resources": 12,
+  "deprecated-html": 5,
+  "security": 5,
+  "sustainability": 6,
+  "public-interest": 7
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-18T09:41:25.977Z"
+}
