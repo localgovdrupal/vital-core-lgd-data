@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-18T15-58-37-417Z-bbd848",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-18T15:58:38.264Z",
+ "scanned": [
+  "88c99abe17c2fea9",
+  "bbdcf25952081db7",
+  "83fff71925343bc9",
+  "574a98d7c453bf99",
+  "35c2bad5fb79df96",
+  "4063a195d694f6e0",
+  "db11e0bd56b6c513",
+  "c1cf42fa9fbdcc6a",
+  "74cc7c85681fc8ce",
+  "79f26041cc476448",
+  "9301a441e17fe6b5",
+  "fce495bf75d37e97",
+  "bf2c0b276d16bde9",
+  "943f415ae58c9515",
+  "f2f59f441b838693",
+  "540c7d528f1fbe58",
+  "0b3634a644fbb285",
+  "8f8c777773ce556b",
+  "e8c3233d3d7c6c99",
+  "e4c2a4b4fdd111b9",
+  "38035b1299e31516",
+  "9c60c121d3072461",
+  "9664cb87aaccb8f8",
+  "5ad7dca761b9ea33",
+  "c767a031182a969b",
+  "3a06a3aa5a97c617",
+  "e8579ca099a481ac",
+  "47781c710eda3240",
+  "987413b882b705cf",
+  "142f99be4f234de3",
+  "7302173c31336e42",
+  "c2c4bcc57a64ed66",
+  "d529b85f86fe5f22",
+  "e63cb3faccaf62ab",
+  "40cae15d98a68503",
+  "51315a2feefe290d",
+  "f1a6e765a4ec6688",
+  "f4c4f0548388b72c",
+  "14a3dfe83e6bf166",
+  "fbd767cdff69256b",
+  "d0c62b49c67ac543",
+  "131b0d5fe3f99b60",
+  "d84e8778bdece30f",
+  "be92747a7b00ee87",
+  "1755d69f0e159e57",
+  "d5e7f397ed439301",
+  "cae844d02dc95d77",
+  "b4527f34ef68f7ef"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 188,
+  "checked": 188,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities/health-improvement"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 10,
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "lighthouse": 5,
+  "link-check": 48,
+  "security": 4,
+  "alfa": 27,
+  "plain-language": 23,
+  "deprecated-html": 3,
+  "standards": 28,
+  "public-interest": 5,
+  "tech": 3,
+  "sustainability": 6,
+  "third-party": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-18T16:08:37.889Z"
+}
