@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-19T08-21-22-307Z-c083a8",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T08:21:23.071Z",
+ "scanned": [
+  "1088def4481ba14b",
+  "c7d68f5b87696f65",
+  "7d5f7a3c0c6f09b0",
+  "44d8620904624ef0",
+  "dfd33af645ba0460",
+  "dc6271286af020f6",
+  "099216039a13bb33",
+  "d74a4ceeb6fd55b6",
+  "d6b0da3a4176586d",
+  "678b951c29d51b46",
+  "70ab966458a600f4",
+  "12bf5b3a0bd6a375",
+  "0dae8e3b07d50794",
+  "47ce033ccb901210",
+  "b155c18a7a1d8d35",
+  "326c3303537c2494",
+  "31942570423ea05a",
+  "8df60bf6c5dae578",
+  "6527ba904107869e",
+  "91cc029b37d49ff6",
+  "d8d70fe79d5295e5",
+  "2eb25353a4167064",
+  "788eea9e146a31a1",
+  "2ec231cae4320008",
+  "3aceb41b1933fa6a",
+  "d2856725f86d4de1",
+  "996b697c5cd0ab5f",
+  "12a89e00eadc67b6",
+  "c7fe10ddee03cbba",
+  "13c028b2a0fd3191",
+  "ed1bc25ca11a0ae1",
+  "5f55bd9e4dce0ddf",
+  "2753007600f63ce8",
+  "0b342653047ff155",
+  "d5b284e767e90370",
+  "65ce958b677f7113",
+  "db3cb614ec2343f8",
+  "50881e1172dccb5f",
+  "bfe79ece30709ac9",
+  "7c670abaac26836f",
+  "9af6f9a9f80692db",
+  "bc23ac157be85c83",
+  "212d2eb27c08911a",
+  "bf047d82e7f94bed",
+  "1373fe46a3bf6ce7",
+  "43e23ebf6bd5cfa1",
+  "3bf283d311628b23",
+  "b720410cf8067290"
+ ],
+ "errors": [
+  {
+   "pageId": "b972b615d43dda13",
+   "url": "https://go.walsall.gov.uk/wellbeing-directory/streetly-sports-community-association-compact-tennis",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/wellbeing-directory/streetly-sports-community-association-compact-tennis\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 169,
+  "checked": 169,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://midlands.schoolvaccination.uk/flu/2025/walsall",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-parents-urged-complete-school-flu-vaccination-consent-cases-continue-rise"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 21,
+  "plain-language": 27,
+  "deprecated-html": 5,
+  "resources": 46,
+  "images": 46,
+  "standards": 24,
+  "security": 5,
+  "public-interest": 5,
+  "link-check": 46,
+  "performance-resources": 11,
+  "lighthouse": 3,
+  "sustainability": 6,
+  "third-party": 9,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 2,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T08:32:15.540Z"
+}
