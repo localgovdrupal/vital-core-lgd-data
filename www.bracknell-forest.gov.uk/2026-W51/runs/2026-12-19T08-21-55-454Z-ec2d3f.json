@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-19T08-21-55-454Z-ec2d3f",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T08:21:55.848Z",
+ "scanned": [
+  "13564577747afb2d",
+  "5909fe2e54430c29",
+  "b3fe89783d348380",
+  "ccfd44832e6e4f0f",
+  "9f512a6beb641f9b",
+  "4ade9f7f8feb42e2",
+  "541351a2001727d7",
+  "45099976450e92da",
+  "bad668fc03c545aa",
+  "b6d3e05c1f7b9665",
+  "24a759242d0e57e1",
+  "5bf365f8627cf92d",
+  "e3e5c1d50ac0e606",
+  "e96b8ac73fdc4a3f",
+  "c476a1c8fe23cc67",
+  "fb103151fceb8b08",
+  "ef4e2d877865f29f",
+  "bd2f206ffb3e4f5f",
+  "6af48a886775eede",
+  "7f8a301abca90451",
+  "99adf50f2b41926e",
+  "cd95b024959060bd",
+  "bc62173262d1b58f",
+  "b6ee8dea2b46ad6f",
+  "b85a92130dd844c2",
+  "124f63756ef46787",
+  "8b28a3251802f70f",
+  "27274ef8096bff96",
+  "9e19404894bd9d3d",
+  "6d3b0e8b2f212049",
+  "667037d4dbd146ab",
+  "273d4f0aa583034f",
+  "f569044432d54c65",
+  "799a5e6de65581f1",
+  "0cafa24d6039646d",
+  "364e9212d1d3837d",
+  "7641c6ee3ef26088",
+  "eaabb4287401d279",
+  "7bcb32850445c0d9",
+  "840a87ca01126806",
+  "0114a8f61d75c108",
+  "5893a9b9c92faec0",
+  "0164014abb67fc23",
+  "9f72a211964c30eb",
+  "b9ab4f0c84bb9232",
+  "bd5f35b3ff78cfd6",
+  "fdf24a0a7348d843",
+  "8f2e4278cd215a4d",
+  "9a1a75d1f0d0eb0b",
+  "c1308b6b8b9ed152"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 372,
+  "checked": 372,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/positive-steps-towards-fairer-more-inclusive-borough",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/new-grants-help-bracknell-forest-communities-thrive",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/thames-valley-mayoral-strategic-authority-update",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/successful-bird-box-making-event-bucklers",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/have-your-say-proposed-2027-2028-council-budget",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/statement-funding-resettlement-officer-role",
+     "https://www.bracknell-forest.gov.uk/news/archive",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fats-bracknell.jgp.co.uk%2Fvacancies%2F353814%3Fga_client_id%3D0183c245-9746-41f1-b216-453c93ae2b64%26type%3Dlist&data=05%7C02%7CAlayna.Feasey%40bracknell-forest.gov.uk%7C5bddb9f58ba84ffe2f7b08df5acf4291%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639329518359845979%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Y%2BYr2VYlA4pua3VdjW9oNiHvIEETtTVGc3lSVHQ6qXM%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/statement-funding-resettlement-officer-role"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.bracknell-forest.gov.uk%2Fbenefits-and-support%2Fmigration-support-bracknell-forest%2Fafghan-resettlement-programme-information&data=05%7C02%7CAlayna.Feasey%40bracknell-forest.gov.uk%7C5bddb9f58ba84ffe2f7b08df5acf4291%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639329518359858369%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=qZpuMeZt4P0GgnYILOEpaHUlBuuV3p4rv3NrK1wWQFU%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/statement-funding-resettlement-officer-role"
+    ]
+   },
+   {
+    "url": "https://holliegazzard.org/friends-and-family-advice/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/how-help-someone-being-abused"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 31,
+  "plain-language": 24,
+  "resources": 48,
+  "images": 48,
+  "standards": 26,
+  "public-interest": 7,
+  "link-check": 48,
+  "performance-resources": 14,
+  "sustainability": 5,
+  "lighthouse": 6,
+  "third-party": 11,
+  "deprecated-html": 7,
+  "security": 4,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T08:28:40.737Z"
+}
