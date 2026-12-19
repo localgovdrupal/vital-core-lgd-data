@@ -1,0 +1,183 @@
+{
+ "runId": "2026-12-19T10-39-51-840Z-b44042",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T10:39:52.560Z",
+ "scanned": [
+  "9539792982c47987",
+  "479997a7a8a74d80",
+  "aaf8df55fc693acd",
+  "b948de92ea70c3b9",
+  "4c91e12c4ea8a1fe",
+  "c521b5864f1322f0",
+  "844f13ffca661cd0",
+  "ca7ca61e4e49857f",
+  "f4a675789d405c0c",
+  "c1667c549b67c760",
+  "6ab4bc4baa1cb765",
+  "30922f4b211842c2",
+  "f4998b1aee7a60fc",
+  "0cc9e52b9c993b17",
+  "12accbde086e466f",
+  "1b4cc85829a46d6c",
+  "0f28f508e42cb432",
+  "1bbad6230fca18b7",
+  "499722b18c2ac7cf",
+  "8c6ccb22edbfb602",
+  "dc9a2c50cadd7869",
+  "0c24e6c0e3068a2c",
+  "2a0d9fdd791edaac",
+  "9643d04f1849a27a",
+  "9cde3cc6e5d25208",
+  "a88707e82a7b85d8",
+  "ca6b6d3777a2ca88",
+  "0005231b0e3b0614",
+  "099103429c57cd4f",
+  "64593e458960f056",
+  "20777f68785dad6d",
+  "22a310fb841b8068",
+  "971a57ebe10b8514",
+  "cb69d670124f502b",
+  "c9ed5ccec605042e",
+  "97285756cf263b65",
+  "0eed1a9282169798",
+  "4b27f2b1bc7d76f5",
+  "0a356b8e37cf3062",
+  "3aed0b83eb6abe57",
+  "12e2e85f7106482d",
+  "a3f6eb0a4ec32c9a",
+  "83208c2a61cb81ad",
+  "4821a45f1b563f19",
+  "a108eb55ada42b79",
+  "bac342a325e26735",
+  "9de1396429f319bd",
+  "356a02f9d11df501",
+  "3c840b214483ce35"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 491,
+  "checked": 491,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://www.pressreader.com/magazines/m/easy-cook",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/t3",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/elle-decoration-uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://webarchive.nationalarchives.gov.uk/20100528142817/http:/www.gos.gov.uk/gose/planning/regionalPlanning/815640/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/post-submission-documents"
+    ]
+   },
+   {
+    "url": "https://acp.planninginspectorate.gov.uk/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/planning-decisions-and-appeals/appeals"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/older-persons-bus-pass"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 28,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "standards": 27,
+  "tech": 7,
+  "performance-resources": 12,
+  "alfa": 22,
+  "public-interest": 2,
+  "third-party": 11,
+  "sustainability": 4,
+  "security": 4,
+  "deprecated-html": 2,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T10:46:17.446Z"
+}
