@@ -1,0 +1,2418 @@
+{
+ "runId": "2026-12-19T09-40-33-697Z-73364c",
+ "week": "2026-W51",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T09:40:36.220Z",
+ "scanned": [
+  "152096e2dc802155",
+  "b0a7de209da8fc0f",
+  "4a68a26f107dd0ed",
+  "154cb4f65b00b3ed",
+  "33a498a460f70302",
+  "bcbcc6007f4fd488",
+  "e40b0187e30e6c52",
+  "e46bd4e886b205f7",
+  "eb5ecfe3fd784fe1",
+  "b50c89a4fe704953",
+  "52ea8f265a09a8e5",
+  "4065ae92f0234272",
+  "b1db316f130f91f8",
+  "bb9d53cd3f9bcb4b",
+  "aea8300da00eaccf",
+  "e00a6a4b5031c035",
+  "67b2af2fcd9b8230",
+  "2b91ce452171b52f",
+  "8f1ae49b8dd7f1cc",
+  "af1757fcaa1f94f8",
+  "fddc1b08d2e1e85c",
+  "4f700369f28094cd",
+  "f558a34893bf358a",
+  "1637ac7c998f0ed8",
+  "1b25626f05df6886",
+  "8b0a63c821bd963a",
+  "6d72fe0aadf99508",
+  "de0e22d5eec59955",
+  "754c94f26d169ce7",
+  "7c64f81c1b527e53",
+  "71a93bb9cad491ff",
+  "3d59412a9d7d46da",
+  "2f080f813f883c8e",
+  "7b2bb8b3b1ca5af2",
+  "3d5fd587aebc07a8",
+  "990f9db3dada67eb",
+  "5e06f415975e9db1",
+  "b46a668a4649681a",
+  "6ad35f4bda5ee11b",
+  "d717a43f633990d2",
+  "2ae9cc7fd8258fa8",
+  "bc4c9720d5d8b507",
+  "ad3b613d098c67b1",
+  "c1708eb008c81e88"
+ ],
+ "errors": [
+  {
+   "pageId": "0a30c032a4f4b467",
+   "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/get-planning-permission/guide-planning-applications/suds-requirements-submitted-full",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/get-planning-permission/guide-planning-applications/suds-requirements-submitted-full\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "bd5cf8e1d66d0187",
+   "url": "https://cancerconnectors@www.luton.gov.uk/news?page=14",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cancerconnectors@www.luton.gov.uk/news?page=14\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "d86575a433531af7",
+   "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cancerconnectors@www.luton.gov.uk/health-social-care/health/long-term-health-conditions/luton-dementia-action-alliance\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "19c206be1a638803",
+   "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107124",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107124\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "188df440bc6eba0a",
+   "url": "https://www.luton.gov.uk/parking-streets-transport/street-licences/apply-street-works-licence/notifying-statutory-undertakers-when-applying-street-works-licence",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.luton.gov.uk/parking-streets-transport/street-licences/apply-street-works-licence/notifying-statutory-undertakers-when-applying-street-works-licence\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 504,
+  "checked": 500,
+  "brokenCount": 249,
+  "broken": [
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/business-licences-permits",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-tax",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/leisure-parks-culture",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/contact-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/translation-disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/accessibility-statement",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/cookie-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/privacy-notices",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/copyright",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/terms-use",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results/local-election-results/local-election-results-2019/sundon-park",
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A105",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A106",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A107",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A108",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A109",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A110",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A111",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A112",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A113",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A114",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A115",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A116",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A117",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A118",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A119",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A121",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A122",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A123",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A124",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A125",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A126",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A127",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A128",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A129",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A130",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A284",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A131",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A132",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A133",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A134",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A135",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A136",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A137",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A138",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A139",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A140",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A141",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A142",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A143",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A144",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A145",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A146",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A147",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A148",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A149",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A153",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A152",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A150",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A151",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A154",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A155",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A156",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A158",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A157",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A159",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A160",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A161",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A162",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A164",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A167",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A165",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A168",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A166",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A169",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A172",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A170",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A171",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A174",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A175",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A173",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A176",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A178",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A177",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A179",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A181",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A182",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A184",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A180",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A185",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A186",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A187",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A188",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A189",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A190",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A193",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A191",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A194",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A195",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A196",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A197",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A198",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A283",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A199",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A282",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A200",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A202",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A204",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A203",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A201",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A205",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A206",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A209",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A210",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A207",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A211",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A214",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A213",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A212",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A216",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A215",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A218",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A217",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A219",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A222",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A221",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A287",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A223",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A226",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A225",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A227",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A224",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A228",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A229",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A231",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A230",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A235",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A232",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A234",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A233",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A236",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A237",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A239",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A238",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A241",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A240",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A243",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A242",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A244",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A245",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A246",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A286",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A248",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A250",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A247",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A251",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A253",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A252",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A254",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A249",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A258",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A255",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A257",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A259",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A260",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A262",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A261",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A263",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A266",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A265",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A264",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A267",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A270",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A269",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A271",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A268",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A272",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A273",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A274",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A276",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A275",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A277",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A278",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A280",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A279",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?f%5B0%5D=localgov_directories_facets%3A281",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order?page=4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/registered-energy-company-obligation-scheme-installers",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/migrated/Housing/Lists/LutonDocuments/PDF/statement-of-intent-v3.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/node/484",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/migrated/Housing/Lists/LutonDocuments/PDF/statement-of-intent.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/migrated/Housing/Lists/LutonDocuments/PDF/Statement-of-intent-2022.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/home-safety-wellbeing-support/energy-grants-schemes/the-energy-company-obligation-scheme-eco4"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/summer-in-town",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2025/luton-town-centre-made-better-summer"
+    ]
+   },
+   {
+    "url": "https://www.lutonbid.org/event/luton-bid-parklet",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2025/luton-town-centre-made-better-summer"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/benefits-working-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/childrens-social-care-jobs",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/adult-social-care-jobs",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/jobs-careers/career-opportunities-us/how-apply-job-us"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax",
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/council-tax-reduction/make-claim-council-tax-reduction/how-make-claim-council-tax-reduction",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/claim-second-adult-rebate-your-council-tax"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107062",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools/school-support-services",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools/standing-advisory-council-religious-education-sacre",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools/luton-governor-services",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools/luton-music-service",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/schools-colleges/support-information-schools"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/Environment/Pages/Climate-change.aspx",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.luton.gov.uk/parking-streets-transport/road-safety/safer-travel-school"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/early-years-education-childcare/childcare/childcare-luton"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/apply-crisis-payment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/apply-crisis-payment/how-claim-crisis-payment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/apply-crisis-payment/ask-us-review-your-crisis-payment-decision",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help/additional-financial-support/crisis-resilience-fund-0/crisis-payment/after-you-have-claimed-crisis-payment"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/luton-local-plan",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/system/files/file-visibility/migrated/Environment/Lists/LutonDocuments/PDF/Planning/luton-local-list-buildings-of-local-architectural-or-historic-interest.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/local-list-buildings-structures-local-or-historic-interest"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/school-attainment-performance"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/report-concern-about-child",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/child-protection-safeguarding-children/what-child-abuse"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107079"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 40,
+  "alfa": 21,
+  "plain-language": 23,
+  "resources": 40,
+  "images": 40,
+  "standards": 19,
+  "public-interest": 6,
+  "link-check": 40,
+  "performance-resources": 13,
+  "security": 4,
+  "sustainability": 6,
+  "lighthouse": 6,
+  "third-party": 4,
+  "tech": 3,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 40,
+  "blocked": 3,
+  "timeout": 5,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 1,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T09:58:52.072Z"
+}
