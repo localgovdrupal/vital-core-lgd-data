@@ -1,0 +1,192 @@
+{
+ "runId": "2026-12-19T13-32-32-683Z-099508",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T13:32:33.543Z",
+ "scanned": [
+  "a6a3fca12054eaeb",
+  "b43b298a21034e44",
+  "015f46ab2a5400b8",
+  "1c601dd3d27be797",
+  "139f35485d8ea32f",
+  "b333b8acd41b414f",
+  "8a92bc04ec06e7d3",
+  "4615a8038d66d5b8",
+  "20e565b046913a5d",
+  "25c354f71b79c289",
+  "e3f3417d7c9aeaef",
+  "caae1d2cdc52fd1c",
+  "2e01e5e873a31206",
+  "d9c521baadc0985b",
+  "b1c507ad99807907",
+  "e85db3984a9477c9",
+  "1a15f031c7dd51dc",
+  "9525d0e21792b2cc",
+  "131c426eacbe9b7b",
+  "e6cf8a6ba2048e53",
+  "b2f44f81c0f2364f",
+  "c9e93ac8f15dcf04",
+  "228f89efc1386084",
+  "bb3f74d167e2a690",
+  "1a44a8aaccc747c1",
+  "044a2b4a2d71187b",
+  "d925e8e94d8a451e",
+  "98bedc64e79e4ecf",
+  "0f518502984947f1",
+  "b955cc457de23ca7",
+  "69ee32378bc020e5",
+  "8df3b67ed96bd32a",
+  "04e2708e82897935",
+  "4d215ed694993bdc",
+  "b80cd82880cf05c7",
+  "644dc7263b908b72",
+  "48748bd2d8123245",
+  "48de551f39d2ec64",
+  "284fba2fc48c914b",
+  "3e21bf32f04363d1",
+  "f75f83e67c839d3d",
+  "bbb327272d4bff09",
+  "492dcb01dd28a2ce",
+  "683a07e4ac136f22",
+  "559bb1dc357e49ad",
+  "24495ce95054dd1b",
+  "ecc9d88627285557",
+  "c89fb2002cc8109b",
+  "db246aee507cb0df",
+  "74491e32b1bcc5ff"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 513,
+  "checked": 500,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://strongertogether.community/?i=1",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/physical-activity-sport-and-leisure-forum"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/221755?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/supply-teaching-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.strongertogether.community%2F&data=05%7C02%7CCommunications.Marketing%40Bracknell-Forest.gov.uk%7Cc142b5bb51644b910f7c08df1fc911eb%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639264620613401834%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBR%2F32dEty%2FUo8N8n8WDXthAocf7JdpxJNxpMuspX9k%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   },
+   {
+    "url": "https://crimestoppers-uk.org/give-information/forms/pre-form",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/domestic-abuse/domestic-abuse-help-services-directory"
+    ]
+   },
+   {
+    "url": "http://maps.nls.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "public-interest": 5,
+  "third-party": 11,
+  "link-check": 50,
+  "alfa": 28,
+  "performance-resources": 9,
+  "lighthouse": 7,
+  "deprecated-html": 8,
+  "plain-language": 28,
+  "standards": 23,
+  "security": 6,
+  "sustainability": 5,
+  "tech": 7
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T13:40:16.644Z"
+}
