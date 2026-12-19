@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-19T13-32-12-249Z-efa08e",
+ "week": "2026-W51",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T13:32:12.935Z",
+ "scanned": [
+  "27c7bb9892d1444a",
+  "4c8c775df4a65355",
+  "07ea96d67ce09744",
+  "7a03cf0c3f34decb",
+  "f83998d913653c2f",
+  "ee6977de80aa9b0b",
+  "8b589d0e7a8bb797",
+  "bb9651337dd444bd",
+  "a5bd15bde261c244",
+  "935248472e43816f",
+  "528b170131479831",
+  "56c91f54e67ceb2f",
+  "0e100434ba204002",
+  "6b83d6c101d84df9",
+  "bde3d142367d95f4",
+  "1c83dbd1eb617d6e",
+  "4bd671fe0d687d80",
+  "cc8b97781a9bae59",
+  "1d7d15ea2bbb1289",
+  "9c60b7865cb98447",
+  "ab3e37d690e76acb",
+  "e46224155ad40a0b",
+  "50bb4a7eeb3481a3",
+  "8b9edfa8f91e66e1",
+  "da2ad47a499383c6",
+  "2c780effc0a27594",
+  "968d6c2ad6337d14",
+  "8451339f99120719",
+  "f1198efe6fb41560",
+  "903ff3f94dcb43b0",
+  "e14ec37085bf5836",
+  "e3967ac56e70a93d",
+  "25f22f9017e43ea7",
+  "64135254d7c1de17",
+  "5bec6f9789f2c7dd",
+  "6c0f8fd939a0cef6",
+  "318cb73177e3063f",
+  "2266c81cff4e8230",
+  "01e14d24457d1ad0",
+  "27e29794cba20c9e",
+  "5d7a44aef30e2ecb",
+  "87e3026a155f8f12",
+  "3714b31568cf67df",
+  "c68135a4d529677d",
+  "b5bafae9c8203727",
+  "cf731ffc2ae045c0",
+  "61361955ec397158",
+  "4dd48f6c30a90d20",
+  "116c4d1754153abf",
+  "e10bbee9c2cc20bf"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 235,
+  "checked": 235,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.archivescard.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/museums-libraries-and-galleries/walsall-archives-0/your-visit-walsall-archives"
+    ]
+   },
+   {
+    "url": "https://highwaysengland.co.uk/our-work/west-midlands/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/roadworks-and-road-maintenance/roadworks"
+    ]
+   },
+   {
+    "url": "https://highwaysengland.co.uk/our-work/west-midlands/m6-junction-10-improvement/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/roadworks-and-road-maintenance/roadworks"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 27,
+  "resources": 48,
+  "images": 48,
+  "standards": 26,
+  "tech": 7,
+  "link-check": 48,
+  "alfa": 22,
+  "lighthouse": 5,
+  "performance-resources": 18,
+  "deprecated-html": 4,
+  "security": 2,
+  "public-interest": 5,
+  "third-party": 10,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T13:44:44.814Z"
+}
