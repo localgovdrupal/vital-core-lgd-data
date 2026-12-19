@@ -1,0 +1,157 @@
+{
+ "runId": "2026-12-19T06-09-36-689Z-60fcd0",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T06:09:37.602Z",
+ "scanned": [
+  "548aec4925098833",
+  "e4be7ac86977a69f",
+  "b804f3fa26e31ad1",
+  "3126a99636832360",
+  "95bd8519ba584582",
+  "de68c1bdda4a536c",
+  "acc4a5953e1ebdb9",
+  "ba5d7709c85d6670",
+  "db16b3a2092a8a24",
+  "c326e5ce5f334aa6",
+  "7c4bfb157b7532c6",
+  "0c22069418f99ce1",
+  "3097fed2eff78b7a",
+  "61faad969e309779",
+  "3f92ee48a080a1c7",
+  "ba2992e76c7b8f54",
+  "41bfad1dbcaa837e",
+  "1ccb25126e65c8c2",
+  "f4af1a13e82ac710",
+  "df9c74b1b7d95697",
+  "4b7baa2c36c622ef",
+  "0cc249fd460d79cf",
+  "c3d5a2b8771062dc",
+  "5f0e2fbfc7339434",
+  "173f815b823008ab",
+  "c7de9637edf502c1",
+  "2f760cf84b79ed91",
+  "2ffdf6cc8ade9a62",
+  "08aa011c3f21a8e0",
+  "5041067133b80606",
+  "f29ac329ecef9666",
+  "0723f8c2d4c4507b",
+  "d8c043d76aaaf02e",
+  "6b50a556a2c5e705",
+  "f7145eb01e08040d",
+  "3023206f81358492",
+  "d5c6af258e76b76e",
+  "a793f4714e2b7655",
+  "db423dc874b2ac27",
+  "41a7796513aa9765",
+  "c80994b8be9cf1fa",
+  "c2e32f308896005b",
+  "6f9445ab8bb23cad",
+  "9cef33737bb92767",
+  "11c77746438a441f",
+  "f2c452e494402d95",
+  "11dfb0628247a076"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 376,
+  "checked": 376,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=cd39aa89-8730-4e56-b037-5ad2db503582",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/look-out-discovery-centre/job-vacancies-look-out"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202612"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/1997/1160/contents/made",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/trees/hedgerows"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "alfa": 25,
+  "resources": 47,
+  "images": 47,
+  "third-party": 12,
+  "link-check": 47,
+  "performance-resources": 16,
+  "plain-language": 25,
+  "lighthouse": 5,
+  "standards": 23,
+  "sustainability": 5,
+  "public-interest": 7,
+  "deprecated-html": 4,
+  "security": 7,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T06:15:10.225Z"
+}
