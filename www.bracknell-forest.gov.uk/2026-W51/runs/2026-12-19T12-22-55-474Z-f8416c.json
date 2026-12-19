@@ -1,0 +1,171 @@
+{
+ "runId": "2026-12-19T12-22-55-474Z-f8416c",
+ "week": "2026-W51",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-19T12:22:56.787Z",
+ "scanned": [
+  "4e334ba52673cec4",
+  "54a45562405fe2f4",
+  "d8d38b6004fcd908",
+  "f1e8035c3d1b4b43",
+  "baf91bc3f024594c",
+  "8d3b618878d08856",
+  "c291197976725db3",
+  "17582012d2c9deff",
+  "b5728ef6b79c9e4d",
+  "d50dcb4e3ac2475d",
+  "3a5070cf67ea41fb",
+  "f73f09f0366b1cfd",
+  "3fe25331501ca0a9",
+  "df8e5ca871fdb24e",
+  "37f41edff25de52c",
+  "1e51e3b353707f70",
+  "1cc9c25f4d63aaa6",
+  "78ef588e669ba24b",
+  "77b8d158cc3a35bf",
+  "28adf97bd039b219",
+  "34429c98e6f787b5",
+  "33920d2da6eb8fba",
+  "b1feb9a7690f1c9c",
+  "14791d1fac4aa370",
+  "f5b55c3b69871445",
+  "c46dea2b88cd68fe",
+  "b678bf652e1af1f2",
+  "825767b875913da6",
+  "8fb2dcf9dd7361a1",
+  "eda714295631ed69",
+  "0a8d9e32259acf74",
+  "a4a432eb46651898",
+  "0f9e6cb1ea372444",
+  "728eb9ee0cb7aa26",
+  "56a977654b2d6979",
+  "57334d966bf45b57",
+  "4fe232bd0d4f2825",
+  "fd15a430f809d4c9",
+  "70387967ad63a42b",
+  "1f35e08e5fac5679",
+  "06ddd7ec3356bd6e",
+  "ceac73fab0bb3ac5",
+  "37c18ea305d4d8c3",
+  "37d2afc559504a26",
+  "d48e97659ae5fc92",
+  "3c558dce464dbb08",
+  "928a4f4337ee0cf9",
+  "2178333b1c041081",
+  "abafca139ee7b19e",
+  "57ca4592601bf898"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 446,
+  "checked": 446,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://cst.org.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/crime-and-community-safety/hate-crime"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202604",
+     "https://www.bracknell-forest.gov.uk/news/archive?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/bracknell-forest-film-and-tv-hotspot",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/new-skills-and-opportunities-community-learning"
+    ]
+   },
+   {
+    "url": "https://www.stmichaelseasthampstead.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/st-michaels-easthampstead-primary-school"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/breakthrough-supported-employment/useful-resources"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "performance-resources": 14,
+  "axe": 49,
+  "alfa": 26,
+  "resources": 49,
+  "images": 49,
+  "security": 6,
+  "link-check": 49,
+  "standards": 24,
+  "plain-language": 22,
+  "public-interest": 4,
+  "third-party": 12,
+  "lighthouse": 7,
+  "tech": 5,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-19T12:29:36.996Z"
+}
