@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-21T16-50-35-393Z-7e2e55",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T16:50:35.887Z",
+ "scanned": [
+  "faaba720b129cac4",
+  "c39ed782ffbf5b41",
+  "57f5546ab2870910",
+  "fb103151fceb8b08",
+  "2233f75f0c75bf8e",
+  "a07a19c2e96d1e68",
+  "e22eb5d50850fd8a",
+  "4071e47680c89b4a",
+  "125c119284703c5e",
+  "54fea4055d831969",
+  "ed2deeca0e96d70f",
+  "7a4207e2236178fa",
+  "1297f9a8027d3975",
+  "124f63756ef46787",
+  "b141faa0ec13139f",
+  "53e9d9dda31aa4bd",
+  "f9a32c703f65cf1f",
+  "c389f2915c413c7e",
+  "c393b9653512fae7",
+  "e131f42412da576e",
+  "403cb586e9225834",
+  "92495f43d6821c1b",
+  "9edde9295a0c7c9f",
+  "6707e41f9f14e82c",
+  "a94ab8582a582384",
+  "f73f09f0366b1cfd",
+  "b6b0eef14503f9a5",
+  "dbfdea7cdf85f52e",
+  "1cc9c25f4d63aaa6",
+  "ab7999ea5bed3c43",
+  "e5d609d0d58e892d",
+  "2740c318442b1a12",
+  "5bf365f8627cf92d",
+  "e3a15dc37265bd38",
+  "35fc14c0f4f4371b",
+  "65592ccedb4c9e3e",
+  "2fb867c04bbb942e",
+  "011bc90c3d87e8e8",
+  "61947bad3a7d7ec0",
+  "186b0035774309dc",
+  "1a44a8aaccc747c1",
+  "5909fe2e54430c29",
+  "6b34f1988dfb7fb9",
+  "b2f44f81c0f2364f",
+  "a850b6db7e829bf3",
+  "cb4e6d17fa1cbaab",
+  "83208c2a61cb81ad",
+  "ce0dc1112a8d1f28",
+  "6af48a886775eede",
+  "eccf2786972f9b57"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 511,
+  "checked": 500,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202611",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/send-partnership-praised-ofsted-and-cqc",
+     "https://www.bracknell-forest.gov.uk/news/archive",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/new-grants-help-bracknell-forest-communities-thrive",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/council-agrees-balanced-budget-protect-vital-services"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/app/fee-calculator",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/developers-making-planning-application/fees-and-timescales"
+    ]
+   },
+   {
+    "url": "https://www.woodenhill.bracknell-forest.sch.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wooden-hill-primary-and-nursery-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 27,
+  "plain-language": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 35,
+  "security": 7,
+  "lighthouse": 4,
+  "link-check": 49,
+  "third-party": 13,
+  "sustainability": 6,
+  "performance-resources": 13,
+  "deprecated-html": 5,
+  "tech": 6,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T16:57:11.019Z"
+}
