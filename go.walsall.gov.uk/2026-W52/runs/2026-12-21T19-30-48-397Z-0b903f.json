@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-21T19-30-48-397Z-0b903f",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T19:30:50.934Z",
+ "scanned": [
+  "f442d83caf616e1a",
+  "6f6599efd961ed88",
+  "73329e7c93728ebc",
+  "bed133a647a8b783",
+  "e09bda66444bafb0",
+  "87bf1f4f68dcde5a",
+  "566c91c30cc4b8bf",
+  "036f6922991aba43",
+  "9b2eca7d835f6ca9",
+  "b304bc6dd3cab9b4",
+  "c0fd43cbe8a3b0f9",
+  "89cf0aa753a03b9d",
+  "2b528d539cf90934",
+  "0745c6eb7b49bae0",
+  "e36d747851df2663",
+  "82b68431ee2cef39",
+  "a0f2710f5c48b958",
+  "d2f04b3491e231d9",
+  "2829e7337c8de1f2",
+  "88d6313b65899c8a",
+  "2a44c2439778a59e",
+  "6181afc5bcce8980",
+  "5e1c8e575182c46f",
+  "b86acbe0dbc546f4",
+  "815028fb32ecf972",
+  "8191e221e4782bd1",
+  "e54f98c5c2bf89e6",
+  "29d6f2f7cc57a507",
+  "80d0e8f5a9431c2c",
+  "e580095eb5a7ae0a",
+  "a3bbfa33cc4e7acf",
+  "b9fa68ac084eefb3",
+  "0899f11367029c5b",
+  "25749674860fdc08",
+  "7032ea7ed0faab9e",
+  "aafdcc6f12903839",
+  "00d03e6e53404d94",
+  "8a8e70475b563e9c",
+  "fdd6a86b50a47a06",
+  "8a7468cdca4efc02",
+  "4960c60a10e6d8ff",
+  "4de92cf4c77dfc3f",
+  "2dd66bed778829c0",
+  "576857b8290d4c54",
+  "7b8980f4c76e0d27",
+  "48ea46072fb05959",
+  "9375cf52e96e2289",
+  "fbef69465b60e928",
+  "49964921fe8de0ba",
+  "f43f0ee72b824403"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 214,
+  "checked": 214,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "http://www.go.walsall.gov.uk/parks-and-green-spaces/visit-our-parks-and-play-areas/walsall-arboretum",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-arboretum-150-showcasing-its-historical-buildings"
+    ]
+   },
+   {
+    "url": "https://web.foodforlife.org.uk/cn/avua3/walsall-webinar-21-26",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-residents-encouraged-access-food-support-world-food-day"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchwalsall.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-green-social-prescribing-programme-launches-walsall"
+    ]
+   },
+   {
+    "url": "https://www.linkedin.com/company/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-green-social-prescribing-programme-launches-walsall"
+    ]
+   },
+   {
+    "url": "https://www.whg.uk.com/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-green-social-prescribing-programme-launches-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "third-party": 10,
+  "link-check": 50,
+  "performance-resources": 12,
+  "alfa": 28,
+  "plain-language": 31,
+  "lighthouse": 7,
+  "deprecated-html": 6,
+  "security": 6,
+  "sustainability": 6,
+  "public-interest": 4,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T19:45:46.641Z"
+}
