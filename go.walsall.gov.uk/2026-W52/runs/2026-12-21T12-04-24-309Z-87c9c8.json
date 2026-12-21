@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-21T12-04-24-309Z-87c9c8",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T12:04:25.017Z",
+ "scanned": [
+  "971205a229f13ec1",
+  "6ebed6333fcfee64",
+  "e41af4ec0f275abf",
+  "8e74f1b578712b76",
+  "20ad3ff8debdd89f",
+  "032e9ed111749db6",
+  "6d93ff1bd5bfdaa4",
+  "cafd4ec87cbde98b",
+  "8fe80f4aaa6184bd",
+  "230c2b8f64a0198a",
+  "a45ee09ac39d18e4",
+  "ead2127ac9b12b38",
+  "ce990cac52068953",
+  "277b704d4c64d787",
+  "594d38376aa52640",
+  "26018caaf1c99a30",
+  "3344cd3851634bd2",
+  "8fdd1fc98bde0209",
+  "e7da38c3ef8c4ddc",
+  "eaa9f88d924cc785",
+  "c0c6964d4ce26c5c",
+  "fe1d7c15554eb4c2",
+  "fbc6c5d05226889e",
+  "2dc13d367be68236",
+  "deec1dd7e76dc46a",
+  "609704fbdbd18ba6",
+  "f1fa37129632bb61",
+  "bc2382de6a5ef426",
+  "2e465ca0c9ba77a9",
+  "39a2a675773af28f",
+  "a7896e52d055df5c",
+  "dca796aab45fda21",
+  "b992d1a845fa4393",
+  "a27598dc98ec2f43",
+  "cfa8cee4faa75052",
+  "ee43605d7c4cac8e",
+  "48c40e77997c1121",
+  "44888ffd7df345ad",
+  "8b36af726d91a5e2",
+  "0f13a640f23ff953",
+  "46c5651280f96db8",
+  "73718d460df47829",
+  "24a47a3d2c06fd65",
+  "d3da96dde49e2c44",
+  "c30c91fb91c61019",
+  "6f58e3b151929820",
+  "c2879dcdf202c09d",
+  "8bcfdee09e211872",
+  "f770895d29b3f02f"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 217,
+  "checked": 217,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ve-vjday80.gov.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/vj-day-80-commemorations-taking-place-walsall"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/your-council/voting-and-elections/where-do-i-vote.",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/whats-new-2026-local-elections-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "plain-language": 22,
+  "resources": 46,
+  "images": 46,
+  "standards": 23,
+  "link-check": 46,
+  "sustainability": 7,
+  "performance-resources": 13,
+  "alfa": 26,
+  "security": 6,
+  "third-party": 10,
+  "lighthouse": 6,
+  "tech": 6,
+  "public-interest": 2,
+  "deprecated-html": 4
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 3,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T12:18:25.693Z"
+}
