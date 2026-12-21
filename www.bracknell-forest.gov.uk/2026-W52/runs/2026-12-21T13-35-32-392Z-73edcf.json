@@ -1,0 +1,169 @@
+{
+ "runId": "2026-12-21T13-35-32-392Z-73edcf",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T13:35:34.278Z",
+ "scanned": [
+  "5a53e310fda43c07",
+  "72053be457342246",
+  "b7c60418b352b7dd",
+  "27ecd6f3449c4d7b",
+  "9563a5075dc4bc7f",
+  "7ee20042b41806b1",
+  "b80cd82880cf05c7",
+  "b6acc13a91476953",
+  "8b2d6a22cc6df4f7",
+  "7b0a51a60be99d77",
+  "0c969cf992d277d7",
+  "44fc8bde1e172e7f",
+  "7026757b3e14f3de",
+  "41a7796513aa9765",
+  "6b50a556a2c5e705",
+  "7ab178d92240e41d",
+  "4b131b71e9706f99",
+  "16f15b89ecd8ffea",
+  "33f550d920c70474",
+  "d523799587c335fe",
+  "3023206f81358492",
+  "17582012d2c9deff",
+  "2537af8db5c1dd42",
+  "db16b3a2092a8a24",
+  "878399b7266fa2f5",
+  "c3b8a5cc81c2a3e1",
+  "d990c4ac8811f526",
+  "c5fdfff83d10e3fb",
+  "b7cde169828ad468",
+  "322e5476ef01773d",
+  "99978cae43ebd8e2",
+  "d1a8df9040f9d76b",
+  "659cffc50d9381e0",
+  "804a58a0747b8580",
+  "19b12d90ace5d4e5",
+  "e4e7941f681a78ab",
+  "e4d2c89152594399",
+  "e85db3984a9477c9",
+  "0f2bdf241758cd0d",
+  "807bc1e7548ac63e",
+  "323bd2bbad3e23bf",
+  "bdd0b78f49fd4d0b",
+  "18f573545fe30ebe",
+  "7dcc360c2152f82d",
+  "c75ab6d4dfe61935",
+  "83233525bc91a45a",
+  "c825838a2c70dd55",
+  "dc3456b41bd49fa2",
+  "206cd5069e4d2994",
+  "78c35120a983ee7a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 526,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/bracknell-forest-subscribe",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/customer-accounts"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/summer-holiday-activities-around-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/month-military-child",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=0"
+    ]
+   },
+   {
+    "url": "https://publicaccess.bracknell-forest.gov.uk/s/register-view?c__r=Arcus_BE_Public_Register",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/view-or-comment-planning-applications/find-and-comment-planning-application"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1984/55/part/III/crossheading/defective-premises-demolition-etc",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/building-control-enforcement-policy/additional-information"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 21,
+  "resources": 50,
+  "images": 50,
+  "standards": 24,
+  "third-party": 12,
+  "link-check": 50,
+  "alfa": 25,
+  "sustainability": 8,
+  "public-interest": 5,
+  "performance-resources": 8,
+  "deprecated-html": 6,
+  "security": 8,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T13:42:38.764Z"
+}
