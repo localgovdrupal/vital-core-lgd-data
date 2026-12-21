@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-21T12-05-05-336Z-f9e03b",
+ "week": "2026-W52",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T12:05:08.529Z",
+ "scanned": [
+  "8386e96cb2a1052a",
+  "378320a2ae73c483",
+  "77a59b1d62dee573",
+  "ad36bc7ba00e8b5f",
+  "247660b2f48c298c",
+  "d53c09f78cd5b788",
+  "08b2d582d2ed4a8a",
+  "8e24df8eb5bf04a3",
+  "7669317ca198435b",
+  "4d9407637e2a6dd1",
+  "7780abcf0d1a565f",
+  "6edab847a5e75331",
+  "613d283b898e936d",
+  "8e2e5d414ac72375",
+  "76ff2563e6ae4de1",
+  "ae4bbdb55b9cce9f",
+  "b714ef69ec536986",
+  "ee4e6c9938f09fb5",
+  "b45bc4a9b167feec",
+  "958d3cdcef570a85",
+  "5ad7e6539e456900",
+  "d6a32b44b8fe22e7",
+  "9b4e733e9c094c7f",
+  "b2eae2fb738fbf4c",
+  "9989a1bc4bff1f5b",
+  "f97eb2cd58032a7f",
+  "343542640131b618",
+  "88ba04b5d11baac3",
+  "b783eb63067dce05",
+  "7010b2e9296ff4fc",
+  "4d55d0d4bd3ec409",
+  "42f82062dc363271",
+  "2cc04b8aac63a249",
+  "65e2d19e8629cbd4",
+  "79efcecc283c0ac7",
+  "75e5c44faf95ac5f",
+  "1dc17ae7bee4504b",
+  "ceb992a06cef9a55",
+  "a2fbf26fe358937b",
+  "9096649ddca25fac",
+  "d3026da6c2ac640b",
+  "434a534384e46722",
+  "f3267a274a4d96e3",
+  "f038ec50aa6bd772",
+  "4e154bd858e54187",
+  "9a9941741740e4fb",
+  "2e6993c5094f77cb",
+  "de7959aa06702daf",
+  "e671c785b08eb06c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 169,
+  "checked": 169,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://lbc-app-w-corpwebsite-p.azurewebsites.net/births-deaths-marriages-and-citizenship/contact-croydon-register-office",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/contact-support-team"
+    ]
+   },
+   {
+    "url": "https://test.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care"
+    ]
+   },
+   {
+    "url": "https://www.lbhf.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/localgov-drupal-collaborators/hammersmith-and-fulham-council"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities/basketball",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "plain-language": 21,
+  "resources": 46,
+  "images": 46,
+  "standards": 27,
+  "public-interest": 4,
+  "tech": 4,
+  "third-party": 8,
+  "link-check": 46,
+  "alfa": 24,
+  "deprecated-html": 11,
+  "performance-resources": 15,
+  "lighthouse": 2,
+  "security": 6,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T12:09:12.315Z"
+}
