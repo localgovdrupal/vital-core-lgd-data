@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-21T18-08-41-412Z-1debe5",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T18:08:42.114Z",
+ "scanned": [
+  "74e8b5a7ff0c94d9",
+  "f6e3987df7add986",
+  "d8cc1c2d7d9f81b4",
+  "c726367f33365e55",
+  "0e77eb5c0c163092",
+  "f2b190455e999f45",
+  "f35833e423d73add",
+  "8c6bf81fb89521ac",
+  "50f25891fd19169c",
+  "03dc56d4ef52c26e",
+  "7b4aa358ba027653",
+  "c09ef47c13eb0a4d",
+  "a5a6c8cfd9487a1e",
+  "10faa44df1a677a2",
+  "24445491b53b68c7",
+  "4af152991c912b5f",
+  "58ec8a941a52d4de",
+  "91fb3a7fe71c2a5b",
+  "41509117f7658389",
+  "df5a47a46786e006",
+  "c50017b5ec6118ea",
+  "e5e536813805cb10",
+  "602233fa96cfec53",
+  "e1d5c6a749c78cfd",
+  "19c0dfd5b5f58078",
+  "761f63603ed0d4f3",
+  "c6aab71babf0f3bd",
+  "24d7533d1dba130d",
+  "e4aef4bf7e63220c",
+  "08f8753ba759593b",
+  "7c0eef7d1ac206a8",
+  "8c0f3c447fe0ddb3",
+  "b81dd41f2e0ebb4a",
+  "282e51a8551f4760",
+  "451c6003f1920c05",
+  "ab1c9d7faa9da040",
+  "a8abc19640813c22",
+  "e99414a93eb334c5",
+  "030d4de98969bb41",
+  "b81fdd57c1515afe",
+  "d7e2d90db2647cbb",
+  "fe90559a5cadc500",
+  "3788c319970d6d5c",
+  "050e06b8ccb97265",
+  "176099bf10c07dcc",
+  "fc46ce5fba713dbf",
+  "7846b8e81d67333e",
+  "ec065129f27901ea"
+ ],
+ "errors": [
+  {
+   "pageId": "f442d83caf616e1a",
+   "url": "https://go.walsall.gov.uk/private-hire-and-hackney-carriage-information-and-licence-conditions/private-hirehackney-carriage",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/private-hire-and-hackney-carriage-information-and-licence-conditions/private-hirehackney-carriage\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 306,
+  "checked": 306,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fhmd.org.uk%2Fwhat-is-holocaust-memorial-day&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C4933c2ac8cd544b6f3e608de5cc32dc2%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639050190517852188%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wkFVMljM3XJ9MzCO0XaUu1zHccTwLhhu%2BJgoQEBEjrU%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-council-marks-holocaust-memorial-day-2026"
+    ]
+   },
+   {
+    "url": "https://www.instagram.com/https://www.instagram.com/healthindependenceservices",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/greensquareaccord-volunteering"
+    ]
+   },
+   {
+    "url": "https://www.walsallhealthcare.nhs.uk/our-services/%3Cbr%20/%3Ematernity/health-in-pregnancy-service-hips/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/health-pregnancy"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 24,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "plain-language": 22,
+  "standards": 22,
+  "security": 5,
+  "tech": 5,
+  "third-party": 14,
+  "performance-resources": 10,
+  "deprecated-html": 5,
+  "lighthouse": 7,
+  "sustainability": 6,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 2,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T18:25:20.086Z"
+}
