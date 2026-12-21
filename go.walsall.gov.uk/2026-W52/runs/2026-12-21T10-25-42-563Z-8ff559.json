@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-21T10-25-42-563Z-8ff559",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T10:25:43.164Z",
+ "scanned": [
+  "0018869ca6c189d2",
+  "be0428aaa96a8d72",
+  "19e845a24961f243",
+  "53a974cd67501d92",
+  "0f0ec8f5795d5517",
+  "36ac172a38202ce8",
+  "52c6b3189cc4b87b",
+  "bdf0b862fc8b5f9b",
+  "28d44e4418e6181e",
+  "60ddc326236f8158",
+  "ab2c0c7415fc7b3c",
+  "2c3c9a0fe485eb02",
+  "25690354efef83da",
+  "a05c9849551e8ae9",
+  "0b41a2cdc127f6b3",
+  "11276a72b6d2b4f7",
+  "5e470cb13518cea0",
+  "99599b4f32c5d8b1",
+  "1a24b333c5896486",
+  "fc1e9e3d98a756f1",
+  "96aacb7bca1ed943",
+  "7b43f6ffad142e51",
+  "ace14624bc4c9bc7",
+  "623bd685be085740",
+  "227ac7f2369e4931",
+  "3d0a0e8ff427e6e0",
+  "421d99b196661653",
+  "08cd1ba85338c6eb",
+  "bfb6d9e3a23c15f3",
+  "f60e4d7cbf2f1fe6",
+  "b9ba393333610f49",
+  "a2b318072a35677f",
+  "f6fa851137794723",
+  "8ee2808acc86b2e7",
+  "00aad123b6e5f13e",
+  "5c38535d3284c3f1",
+  "1704b9567dd74ba7",
+  "1c852ccb0fd9a30d",
+  "67fee0886af54d8c",
+  "ea455c65abc5ac86",
+  "377b408d2cca4af3",
+  "234d3ceb61e2ecfc",
+  "37ba161f3510adf3",
+  "5c45bae0d2fe4190",
+  "f38aa754946d1c7d",
+  "5a1d4127ee66585e",
+  "9c90a1b5e895db23",
+  "196cc84a9fc48c47"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-society-artists-celebrates-its-75th-annual-exhibition&rating=Poor&title=Walsall+Society+of+Artists+celebrates+its+75th+Annual+Exhibition+",
+    "reason": "page-family:feedback-form"
+   },
+   {
+    "url": "https://go.walsall.gov.uk/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 2
+ },
+ "linkCheck": {
+  "total": 177,
+  "checked": 177,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.wlv.ac.uk%2Fmedia%2Fdepartments%2Fresearch%2Ficrd%2F22.-COVID-Review_Final-Report_July-2022.pdf&data=05%7C01%7CKeith.Beech%40walsall.gov.uk%7C3b9cfba4c7bf4a02607b08da6c061c60%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C637941070737677644%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=bJAJQe3v0FFGesQTpmrENgGLS4%2ByAm%2BLVl4PXGADgqo%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/independent-review-published-response-covid-19-walsall"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/tell-us-if-tenant-moving-or-out-your-property"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fcouncil-tax%23contactus&data=05%7C02%7CCatherine.Lister%40walsall.gov.uk%7Ca846e46518d4425960fe08dd3ef4eeb2%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638735943867150261%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=AnKttMHJzz4suveJJUECsJUdh1fySFMw%2B%2BelEqcJYQc%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/empty-properties-and-council-tax"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fpublications%2Flong-term-empty-homes-and-second-homes-council-tax-premiums-and-exceptions%2Fguidance-on-the-implementation-of-the-council-tax-premiums-on-long-term-empty-homes-and-second-homes&data=05%7C02%7CCatherine.Lister%40walsall.gov.uk%7Ca846e46518d4425960fe08dd3ef4eeb2%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638735943867188093%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=NvaGCDn%2BohWdm4R3gnNVucJH9XtTEsxl%2FmdICcg7Fpk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/council-tax/empty-properties-and-council-tax"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 25,
+  "resources": 48,
+  "images": 48,
+  "lighthouse": 9,
+  "link-check": 48,
+  "deprecated-html": 3,
+  "standards": 23,
+  "security": 4,
+  "alfa": 25,
+  "performance-resources": 12,
+  "third-party": 10,
+  "sustainability": 3,
+  "tech": 4,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T10:37:49.626Z"
+}
