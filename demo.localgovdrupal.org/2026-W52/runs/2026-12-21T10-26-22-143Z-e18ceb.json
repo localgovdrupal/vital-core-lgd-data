@@ -1,0 +1,173 @@
+{
+ "runId": "2026-12-21T10-26-22-143Z-e18ceb",
+ "week": "2026-W52",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T10:26:24.538Z",
+ "scanned": [
+  "0a25dcecbeb68acf",
+  "933c10c8cf6029b1",
+  "96aa3b2b638d6709",
+  "da689a15f10dbe1d",
+  "0e109b47cd0e1c17",
+  "fcfe47aaacae2cac",
+  "4fda69095aa84d3a",
+  "399151c0e14325e2",
+  "0b99a6a233b88172",
+  "e88fb750df71de03",
+  "cb6fdb1f41179d87",
+  "c1db6567cdd66f1c",
+  "632ed1c48f23d9fd",
+  "4687a1345935478f",
+  "ad2411349c1f8c85",
+  "7fe1cfa080bba893",
+  "05fa5b9f29cccacc",
+  "8e59de57d91fdc46",
+  "e896e935030d051a",
+  "059677ddab57f7cf",
+  "4472a1ab1066d245",
+  "36d1dec418ac4945",
+  "b4428e2b32392eba",
+  "6c0bc27e64560d85",
+  "794e0c8b236ce825",
+  "25b5c06da8850a31",
+  "4144e2c5c128807e",
+  "c2250dfeb64a0a60",
+  "802869dc1398ceb4",
+  "1f2958623661450d",
+  "371000e793cc173f",
+  "b7abb3c4712c1490",
+  "7e37e90498e7b309",
+  "935bd3b8229e8873",
+  "1ec840e7d34a0a0e",
+  "bbf981725f71e5b8",
+  "3910a5ed83681f93",
+  "7fad6ac2f6b79065",
+  "d877a4e9429433fd",
+  "d769e521dd6a0914",
+  "d05375fb3f282ce9",
+  "bece0126f55374d6",
+  "e19343191d405a7f",
+  "79e9d1ccb0067068",
+  "69967671e7501f35",
+  "2bd5d59de56da8a7",
+  "53be60f261cac80c",
+  "c891b9db83fa7633",
+  "a4f253815253fc23",
+  "8883e4b1405eb836"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://demo.localgovdrupal.org/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 168,
+  "checked": 168,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "http://directory.mindincroydon.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.croydonhealthservices.nhs.uk/patient-advice-and-liaison-pals/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://croydon.zipporah.co.uk/Registrars.Croydon/CertificateProcess",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/order-copy-certificate/order-copy-certificate"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/apply-blue-badge"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 48,
+  "alfa": 24,
+  "resources": 48,
+  "images": 48,
+  "third-party": 10,
+  "lighthouse": 9,
+  "link-check": 48,
+  "plain-language": 29,
+  "security": 9,
+  "standards": 18,
+  "sustainability": 7,
+  "deprecated-html": 3,
+  "public-interest": 4,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T10:31:46.296Z"
+}
