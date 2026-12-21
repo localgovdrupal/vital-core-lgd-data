@@ -1,0 +1,170 @@
+{
+ "runId": "2026-12-21T12-04-56-314Z-a52cd1",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T12:04:57.543Z",
+ "scanned": [
+  "b5280124cceab6d9",
+  "c28fa76cf0153758",
+  "1db815f1947710e8",
+  "705e81c611dbc924",
+  "591ab27bbbbc8aa3",
+  "82e4ae67c4472406",
+  "daad76e234718683",
+  "01d8e92bab293028",
+  "b6bf284212f8e73a",
+  "2256f937e08875ab",
+  "64a7cdeb7a00a2c3",
+  "81926ff33fa2c56b",
+  "6cba9d0c4cceb76e",
+  "599804c0684a04a9",
+  "211cd729bd92c67f",
+  "cd0fbf6ae1bc5b65",
+  "6d3b0e8b2f212049",
+  "de3c742da5766fcd",
+  "46073443c5b84fd4",
+  "dedf24fe53f47392",
+  "f0eeebd84e7034a1",
+  "490a32b06cbb5907",
+  "32979eb0f99bfaad",
+  "ab36b134914a5cab",
+  "22d65328a9db8fd3",
+  "18503da2afac9ee6",
+  "08f2368afa748828",
+  "18aea0bc2f945420",
+  "bbd4b2146b6b6d08",
+  "9ee8d45fadec3bb7",
+  "2e4bebd28189a49a",
+  "79ed82f50960218a",
+  "99a909b1fd18904a",
+  "f6aebca81852bca4",
+  "a08a34a4b9074eed",
+  "ffad37772d0d63ed",
+  "762bf98f20914fbd",
+  "fd9a3129f7c40e11",
+  "0646581bbe993c95",
+  "9f456476489f1743",
+  "70a8e10bd9824e56",
+  "5ab3523beb3f171e",
+  "c1308b6b8b9ed152",
+  "9f1af86d46f78d9e",
+  "e3a585c6e3ef4bad",
+  "7e89268a3e465a8a",
+  "d99deab4a0b16812",
+  "6a3286c569f291a6",
+  "150e34b3cc739977",
+  "37d2afc559504a26"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 416,
+  "checked": 416,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=BRAFR&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://www.learnmyway.com/explore-the-subjects/using-email/creating-an-email-account",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/citizen-access-benefits"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/the-network",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/mental-health-and-wellbeing"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/local-send-reform-plan-approved",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/invest-bracknell-forest-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/gold-award-armed-forces-support-bracknell-forest"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 50,
+  "alfa": 27,
+  "plain-language": 30,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "link-check": 50,
+  "tech": 8,
+  "lighthouse": 5,
+  "deprecated-html": 5,
+  "third-party": 10,
+  "public-interest": 4,
+  "sustainability": 6,
+  "security": 11
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T12:12:47.772Z"
+}
