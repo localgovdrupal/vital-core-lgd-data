@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-21T10-28-42-703Z-d13f13",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T10:28:45.057Z",
+ "scanned": [
+  "c59c8b701080ca90",
+  "82b581bf9ea20ece",
+  "413f13801710c47c",
+  "6a91a01c3dda58e7",
+  "12cb087193cef5b1",
+  "00bdf44a2354f301",
+  "e29839e5f50464a5",
+  "e7dea9543bddd1a0",
+  "7c9657321cd8b5e2",
+  "6189283880118a39",
+  "9a82a1882d94f74a",
+  "76e7c72f75fa96c7",
+  "8dab8f3be9092324",
+  "eea339bdebec5cc6",
+  "31a07b91b17705f8",
+  "fd15a430f809d4c9",
+  "1741ed17b678e16d",
+  "bec38a86c24c8a66",
+  "6f16affac4ab0ea1",
+  "0f7f500b72f2effa",
+  "400fb1546b499ed7",
+  "1558de9c86fe51cc",
+  "50cfb0fb441404ae",
+  "56257a9615cfce18",
+  "b9dcb48ddb31adf2",
+  "a1fd651bea20f49d",
+  "5e07ce3d1152c022",
+  "eba69f8bd1cada4b",
+  "df9f829476579818",
+  "6d6b702411a4f668",
+  "9bcf45588bb95a2b",
+  "a5b100ed290d5339",
+  "dc46bda1888e06a7",
+  "d35db14eb4dc29e0",
+  "34429c98e6f787b5",
+  "0467d8d6156c4011",
+  "c260d4cd36bf1a19",
+  "d17d1afd1c6ed6d3",
+  "576735e44f804afa",
+  "fcca4d6e207c5240",
+  "a86fd2a57b957884",
+  "2cdf7d2fe95ec0cc",
+  "9c2786072b35c923",
+  "ddda94f66004b589",
+  "2defe4530a79259a",
+  "efff272fff6d3a70",
+  "369e9b1fd5a1c646",
+  "85a002ef7e9345e7",
+  "ba2992e76c7b8f54",
+  "124bdd18a033e83c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://www.bracknell-forest.gov.uk/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 529,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/former-mayor-and-former-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/st-georges-day-2026"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update-quarter-3"
+    ]
+   },
+   {
+    "url": "https://brakenhale.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/secondary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.binfieldschool.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/binfield-ce-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 11,
+  "axe": 50,
+  "deprecated-html": 6,
+  "resources": 50,
+  "images": 50,
+  "tech": 2,
+  "lighthouse": 8,
+  "link-check": 50,
+  "alfa": 25,
+  "third-party": 15,
+  "public-interest": 4,
+  "sustainability": 4,
+  "standards": 24,
+  "plain-language": 15,
+  "security": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T10:37:02.592Z"
+}
