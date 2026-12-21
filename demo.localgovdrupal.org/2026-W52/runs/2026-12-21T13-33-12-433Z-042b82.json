@@ -1,0 +1,158 @@
+{
+ "runId": "2026-12-21T13-33-12-433Z-042b82",
+ "week": "2026-W52",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-21T13:33:13.611Z",
+ "scanned": [
+  "65f5cb1838fa8d13",
+  "16f5b215dd98155d",
+  "90b7fa220b556fd4",
+  "34ba888fa0d2fd73",
+  "742e443cb1c50fd7",
+  "92374af7ba8b61d6",
+  "c8a17847bc04441a",
+  "d11d9ec47be02448",
+  "ca9feac990130b78",
+  "d8102fa5e1fa86ad",
+  "21bf274e404419e7",
+  "a5f173ed0cbe638f",
+  "0b62ac209bda1874",
+  "feaf599c280da03b",
+  "a0e6e9c4b04579cb",
+  "9dc048d0490f103e",
+  "b122e06b702587a0",
+  "6c239ad064dab581",
+  "d3bbc813da23c60b",
+  "b00e7a9b4437ef00",
+  "21b50b6081ad43a9",
+  "849999029790143b",
+  "118d0f9ce13578f3",
+  "6b4d785a3a08bea2",
+  "8d7e16969ad7fc02",
+  "5883e2c05d4af730",
+  "b3267d02bfc1bbe6",
+  "01655936e1453676",
+  "891243f553733678",
+  "be93d82bfa7c9ed3",
+  "e70d5b612e08eb08",
+  "12fefeabbb70a786",
+  "aa9b0263dc7a1c1a",
+  "8199b2543987adf0",
+  "7742ab815d7eb39c",
+  "64d1298a5dfbea3c",
+  "988ff955536711ab",
+  "876528a9a6d37b1e",
+  "3a9b1f926474356e",
+  "0cac2e0f9ae178ad",
+  "7b1d57758f93334c",
+  "c9b8a93f1f2e1578",
+  "21958a718cf76d82",
+  "2b5f5eac1195cfd4",
+  "c8c34cfb2180af5e",
+  "ed92d4eaf63b1076",
+  "955d69290d4b8abc",
+  "52d26b17ae7ca0bc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 138,
+  "checked": 138,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/node/4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/occupational-therapy-and-equipment-helping-you-stay-home"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/money-employment-and-training-directory/national-careers-service"
+    ]
+   },
+   {
+    "url": "https://www.yourcare.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/home-monitoring-and-personal-alarms"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 8,
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "link-check": 47,
+  "plain-language": 25,
+  "standards": 24,
+  "alfa": 18,
+  "third-party": 10,
+  "sustainability": 6,
+  "deprecated-html": 7,
+  "public-interest": 4,
+  "lighthouse": 7,
+  "security": 5,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-21T13:38:10.055Z"
+}
