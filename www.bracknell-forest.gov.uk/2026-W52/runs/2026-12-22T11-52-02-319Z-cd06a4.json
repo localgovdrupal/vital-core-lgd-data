@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-22T11-52-02-319Z-cd06a4",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T11:52:03.367Z",
+ "scanned": [
+  "1c1a2d7cf438c211",
+  "b03d833fe7435d62",
+  "2178333b1c041081",
+  "b0564032b0dd4e17",
+  "5ea40b7e9abe9b65",
+  "cbf7d0de58fbca92",
+  "ad7c1f7e56400ed5",
+  "ec631fbf163a33a9",
+  "1a4753d792d65e36",
+  "3258326311ba2cd1",
+  "f28aefa5cc97921f",
+  "a3e51e20982f725b",
+  "8e5d9317af05af60",
+  "9531317f3351f7e7",
+  "6ef6f43db0fe140e",
+  "aacc46aeb69061ea",
+  "2e68a3221b7928b6",
+  "938ce04057b87d33",
+  "9272cdbfed32f0d6",
+  "7fd91f64109c17c6",
+  "fe45c57119763fa0",
+  "32b95ab4e73078a2",
+  "ac522cc6f5eb2c83",
+  "e4fc338ead000721",
+  "fa49ce999c60ef08",
+  "cc4e46b564210d8b",
+  "8df3b67ed96bd32a",
+  "984181a2b82d9b88",
+  "3e63383c8b5a3130",
+  "e657d8025e751dc4",
+  "b804f3fa26e31ad1",
+  "6aca027ab1c70121",
+  "ca979a193623cf05",
+  "401e189a90195b83",
+  "445bfe92cff5818d",
+  "ead59c86197d5f3a",
+  "05a60f4da51b008d",
+  "2543e4e52a982027",
+  "2465a37b949ff96c",
+  "19fff83bc5199438",
+  "fc59daa0725a0578",
+  "fe9c8513d9b209dc",
+  "7fe8f05ad1cae4f3",
+  "a182caf53313e2ff",
+  "574e5e980267ef9e",
+  "b76c6939c8a1779d",
+  "14bd49c725aaf5d4",
+  "a91e6e578854219f",
+  "190d09148ad5cdc0",
+  "c18b2852a34df84e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 373,
+  "checked": 373,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.gov.uk%2Fgovernment%2Fpublications%2Fnational-cadets-week-2026&data=05%7C02%7CAlayna.Feasey%40bracknell-forest.gov.uk%7C6a467a28e8e5423b238008df2499c122%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639269915823823348%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=lDAqQSWBMlQ0G8c1Yu2fYQGEm4OUSNWWUjL80iF95r8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/celebrating-our-local-cadet-forces"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/celebrating-our-local-cadet-forces",
+     "https://www.bracknell-forest.gov.uk/news/archive/202512"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=BRAFR&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-tax/citizen-access-revenues"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 23,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "plain-language": 23,
+  "standards": 19,
+  "deprecated-html": 6,
+  "lighthouse": 5,
+  "security": 3,
+  "sustainability": 6,
+  "third-party": 12,
+  "performance-resources": 19,
+  "tech": 4,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T11:59:03.569Z"
+}
