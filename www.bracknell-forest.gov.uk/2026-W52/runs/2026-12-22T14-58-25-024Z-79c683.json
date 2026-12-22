@@ -1,0 +1,146 @@
+{
+ "runId": "2026-12-22T14-58-25-024Z-79c683",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T14:58:25.775Z",
+ "scanned": [
+  "8fb5009a4d072e43",
+  "004e02e3e811addd",
+  "98bedc64e79e4ecf",
+  "89b83e9f71b9cca0",
+  "281c71209c58ff76",
+  "45a1e27af4baea21",
+  "78ef588e669ba24b",
+  "e61133068cf56656",
+  "587ddd73e98f1877",
+  "cd0e16a535979e69",
+  "99126b7fd07dcf69",
+  "d64a817ca1551010",
+  "52f673a50ff60856",
+  "5819c9a851113e89",
+  "a9453a3e3f957a5a",
+  "afb7794d8ef59e60",
+  "64f92ac1c10e4bfb",
+  "832635266d8ea712",
+  "26597685d92c3c36",
+  "b5de2e03d6b201d6",
+  "f7d3cc8cd8eda809",
+  "05faaa0321e0eef4",
+  "8fb2dcf9dd7361a1",
+  "a3cddb49e6041416",
+  "2293e349be74ea90",
+  "97285756cf263b65",
+  "9a4b9895de280841",
+  "4430539275b854c3",
+  "b2fd9f37a8ccf009",
+  "fe1055dd3a4ebcfc",
+  "12f259b37294a44c",
+  "5100742bb6e5a259",
+  "bb9727ead8644c31",
+  "a6b2eb90104d84c3",
+  "fb6f1cc7845fef5a",
+  "c521b5864f1322f0",
+  "0114a8f61d75c108",
+  "f5df36926885aa07",
+  "3126a99636832360",
+  "1f7ca96f798d94cf",
+  "85e5407768607faf",
+  "166b951e094e7c8c",
+  "97b1105a07b89321",
+  "d759b2e2178b1db6",
+  "9f2f59e6f7e1238d",
+  "799afc9521f1b9b2",
+  "af6e8fdbd1f3c77a",
+  "17cd284d8db7b4e4",
+  "61b794448519e157",
+  "471880f2a6c6c131"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 512,
+  "checked": 500,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=12",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/stronger-together-bracknell-forest-communities-festival",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/cabinet-reflects-progress-send-improvement-work"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 49,
+  "alfa": 22,
+  "resources": 49,
+  "images": 49,
+  "standards": 27,
+  "third-party": 13,
+  "link-check": 49,
+  "deprecated-html": 10,
+  "plain-language": 24,
+  "sustainability": 7,
+  "security": 10,
+  "public-interest": 6,
+  "lighthouse": 4,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T15:06:10.479Z"
+}
