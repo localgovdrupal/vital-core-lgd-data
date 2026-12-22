@@ -1,0 +1,161 @@
+{
+ "runId": "2026-12-22T17-17-41-816Z-6b56eb",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T17:17:42.432Z",
+ "scanned": [
+  "b70ced723759e6c5",
+  "f58e8747dfd1bb46",
+  "0f0333eaff6766ba",
+  "e6277c8b021557fc",
+  "45210c1364f6e0f1",
+  "b5e34524d0008d36",
+  "62282c427c059d73",
+  "72c41bfebf8d9c76",
+  "20e565b046913a5d",
+  "b339b2d006c71cd0",
+  "9467eb796ce62d11",
+  "1789069062b0f872",
+  "332c57ce26f9deda",
+  "a7a3778f720a7d26",
+  "8cf3e03f7af65a4e",
+  "791f83e306587e86",
+  "5cce11e63ab53f0a",
+  "18985a338661e13e",
+  "74491e32b1bcc5ff",
+  "152b3a8016497fd7",
+  "b91cbc55e04dbc88",
+  "d91d2ec5d80bd40c",
+  "ee5ac4fd19892e4c",
+  "9f8173c7e63b0153",
+  "9ff373a36ea76199",
+  "a6d8dbbfeedbe561",
+  "81fcd0ee43f29171",
+  "f57e5fdb9235a6bd",
+  "0fae4d771898f331",
+  "416b290a71d0a6bd",
+  "9ac3fd41a11814bf",
+  "a91af69099caa0a7",
+  "837317ef9cb0c865",
+  "06625da75e3ac4fa",
+  "453d1a27c0ccca73",
+  "88ada8f885dc438d",
+  "2c77e1b56c167aec",
+  "f9d5e4651558383d",
+  "e4be7ac86977a69f",
+  "ff10afaa71f81c10",
+  "c9f1db92811eb162",
+  "bccdddae0441905c",
+  "77b8d158cc3a35bf",
+  "22dc56ebec9ac904",
+  "0c6a8c7b637d54f7",
+  "7a8d116cbb4eaa10",
+  "d925e8e94d8a451e",
+  "222a89291d7c83a1",
+  "977565b82c9577a4",
+  "616cde255c218ef7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 482,
+  "checked": 482,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/larchwood-rated-outstanding-ofsted",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/celebrate-world-tourism-day-beautiful-berkshire"
+    ]
+   },
+   {
+    "url": "https://www.collegetownprimary.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/college-town-primary-school"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/driving-in-severe-weather",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/gritting/gritting-bracknell-forest"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 31,
+  "resources": 50,
+  "images": 50,
+  "tech": 5,
+  "link-check": 50,
+  "performance-resources": 15,
+  "plain-language": 23,
+  "standards": 25,
+  "third-party": 13,
+  "public-interest": 2,
+  "deprecated-html": 5,
+  "security": 7,
+  "lighthouse": 1,
+  "sustainability": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T17:24:20.129Z"
+}
