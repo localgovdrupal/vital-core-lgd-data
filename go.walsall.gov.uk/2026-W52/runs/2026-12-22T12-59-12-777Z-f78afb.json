@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-22T12-59-12-777Z-f78afb",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T12:59:13.368Z",
+ "scanned": [
+  "5f0670f337220a49",
+  "17938627ee6fb7e4",
+  "846efc520c18f221",
+  "6b25bb7497759dc7",
+  "fcbd800f420ef8f2",
+  "44281824e4667938",
+  "67132034eba94eea",
+  "2b47fd9e5edb5491",
+  "6a4f4751ab1d4394",
+  "c91102c8e2c2fdaf",
+  "bacac33e92e134bc",
+  "679226b9785df649",
+  "e3b00b78dadb80f2",
+  "7a57f9e1c9035830",
+  "3e504451dc1e711b",
+  "b9b359fbf5e7977b",
+  "c53bc7b1a9a1dd66",
+  "a389f127f69c2b7f",
+  "cf79fec0fc5d5cca",
+  "ef752ffa633dd6e4",
+  "76c06a4ace595e7b",
+  "a0a33963699edde1",
+  "fe74cced95733876",
+  "fd4e08c3646ecbd0",
+  "e93c0abc58d3f03c",
+  "5ba0d1465ffa6ecb",
+  "fce96937fae7d1fa",
+  "380c5589ab76b09f",
+  "45d396af6b8f1a58",
+  "83840bc7a4f46ebe",
+  "f28e37d7f6618736",
+  "8a69c12f72bbbee8",
+  "9d7e27a5e5e0ba21",
+  "69a6050e5d7b248e",
+  "f021b0b51302ab6f",
+  "6a03074300a916c3",
+  "04d418193a91d8f4",
+  "8372450fe73689ae",
+  "cfaf7a2148e273ca",
+  "585f406b174d45b4",
+  "d29c112d5b3de712",
+  "6c0b3fce87ac800d",
+  "70958ce02b2131ce",
+  "de24d012613650f4",
+  "6a5e03f149250c7c",
+  "efdc2861a82c4148",
+  "580ae187761e4b29"
+ ],
+ "errors": [
+  {
+   "pageId": "37cc143fef1e44f2",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fdecision-making-in-walsall-borough%2Fblack-country-executive-joint-committee%2Fblack-country-executive-joint-committee-meetings%2Fblack-country-executive-joint-committee-17-june-2015&rating=Poor&title=Black+Country+Executive+Joint+Committee+%2817+June+2015%29",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fdecision-making-in-walsall-borough%2Fblack-country-executive-joint-committee%2Fblack-country-executive-joint-committee-meetings%2Fblack-country-executive-joint-co"
+  },
+  {
+   "pageId": "cd22ad1429ce617d",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fcourt-dismisses-case-against-chapel-lane-battery-storage-facility-planning-permission&rating=Poor&title=Court+dismisses+case+against+Chapel+Lane+battery+storage+facility+planning+permission",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fcourt-dismisses-case-against-chapel-lane-battery-storage-facility-planning-permission&rating=Poor&title=Court+dismisses+case+against+Chapel+Lane+battery+storage+facil"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 228,
+  "checked": 228,
+  "brokenCount": 0,
+  "broken": []
+ },
+ "enginesRun": {
+  "performance-resources": 5,
+  "axe": 46,
+  "alfa": 23,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "standards": 24,
+  "plain-language": 26,
+  "lighthouse": 3,
+  "public-interest": 5,
+  "security": 4,
+  "tech": 5,
+  "sustainability": 6,
+  "third-party": 7,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 1,
+  "timeout": 2,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T13:20:55.152Z"
+}
