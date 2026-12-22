@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-22T10-04-37-014Z-864881",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T10:04:37.526Z",
+ "scanned": [
+  "30fd29d0151348c5",
+  "394ff6bbcd726d5e",
+  "d0599bce4b175151",
+  "f4db5f524049821e",
+  "b8ad88203fa260b9",
+  "504b42121ffaa720",
+  "9e589dde4feb81f1",
+  "0c046f707606d83f",
+  "c7f686ba50059f60",
+  "f34594419eb4ad97",
+  "47151ab4cb870922",
+  "48645a0dab334c77",
+  "7f5024ff89f9e34b",
+  "99fc2a8dc1999a92",
+  "24022a21d44ab34c",
+  "9a216ff2188e91d4",
+  "a70aa534d08a4c23",
+  "76ab00ce163fe37b",
+  "9a48a3ea843e4ea3",
+  "4fa0f2257c6ef541",
+  "c610a9144dae1ff8",
+  "bf5f846511e448f7",
+  "5615526027d1389b",
+  "3aed0b83eb6abe57",
+  "04658771ff1d383c",
+  "7437558883595502",
+  "ee21f5c8c6e6ff37",
+  "5ae280f7669f207b",
+  "82176399c13a4fab",
+  "568ef4249dc850cd",
+  "fcaf44afabfe37b9",
+  "aca91e7a9c22b945",
+  "362730f8d18af61c",
+  "7a498256f8fcfd49",
+  "e5796c2ccaa5eb12",
+  "b39057f2ec3af64b",
+  "8f0ffe08aff82acc",
+  "2a231f7fcb0b42ec",
+  "f7f409c08e72a3bd",
+  "37c18ea305d4d8c3",
+  "cb3d07a2566e7c9c",
+  "4d150a99a92637e9",
+  "2bc8738ff625d7e6",
+  "a2ca0a6e88bfe8ce",
+  "12accbde086e466f",
+  "89deae2cae541a54",
+  "c6bcc36db63d1b13",
+  "3c840b214483ce35",
+  "262fbbc942ba4102",
+  "75b6a24489c8ae33"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 386,
+  "checked": 386,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/joint-statement-bracknell-forest-council-and-berkshire-fire-and-rescue-fire-peacock-lane",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/open-air-memorial-service",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/remembrance-sunday-events",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/win-bucklers-forest",
+     "https://www.bracknell-forest.gov.uk/news/archive/202605?page=1"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/e-card/change-your-e-card-details"
+    ]
+   },
+   {
+    "url": "https://www.sandylanebracknell.com/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/sandy-lane-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 26,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "link-check": 50,
+  "performance-resources": 14,
+  "plain-language": 28,
+  "tech": 5,
+  "security": 4,
+  "lighthouse": 7,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "third-party": 11,
+  "public-interest": 6
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T10:12:39.079Z"
+}
