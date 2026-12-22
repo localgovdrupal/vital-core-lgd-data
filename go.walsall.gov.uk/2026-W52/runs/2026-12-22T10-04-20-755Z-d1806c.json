@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-22T10-04-20-755Z-d1806c",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T10:04:21.374Z",
+ "scanned": [
+  "1832bac677477add",
+  "1d9834bd8036e325",
+  "a41bf86358fe39f2",
+  "65dc5c94565a877b",
+  "da0ca34caee46b51",
+  "d69a8fd8b33eb17f",
+  "6e9620e880a24de1",
+  "b9485da7938ef36d",
+  "d853652eeedbf16f",
+  "a33c5034153ba71e",
+  "bc3267b25edf64c4",
+  "3f5c9a798bd56e5c",
+  "c651679901f00346",
+  "3627f19452a64069",
+  "bbdba0ce9f3ab117",
+  "5614f7e7cd8ff157",
+  "7b3701d2556147ea",
+  "5697387eeac666d0",
+  "a46db65eb73be90e",
+  "bca66d500a573edc",
+  "2c9985941c96ce5a",
+  "a750f0e6cddf726e",
+  "f815e5badbc80807",
+  "fb8756952a28436b",
+  "31d42fd11baf19f5",
+  "305ff7a117538deb",
+  "34db2c2fd5f0aaa9",
+  "a57228fc83dbfa63",
+  "03382686602c71cf",
+  "32fd553c9c16ddbe",
+  "91acdd1bed3015e0",
+  "4efe15dc8d2adbf3",
+  "8e4b43f1e8355844",
+  "54fad3562fac5c6c",
+  "e0c4241fb7e18ad6",
+  "db6feb98b2276acd",
+  "d340e610de931e1b",
+  "81b19d83c2091bb8",
+  "f5c26e896c04e1d3",
+  "bd0f75fc76726503",
+  "838ba57aeeb7d2ad",
+  "23907d0b69a18021",
+  "a348de55966ac514",
+  "8dc526971b4b596c",
+  "233aa52e3ea69cfa",
+  "b9d1af835c4b3976"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 351,
+  "checked": 351,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/memberships/national-athlete-support-scheme"
+    ]
+   },
+   {
+    "url": "https://www.walsallcollege.ac.uk/deaf-academy/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/walsall-college-deaf-academy-walsall-college"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "alfa": 26,
+  "resources": 45,
+  "images": 45,
+  "link-check": 45,
+  "deprecated-html": 8,
+  "standards": 24,
+  "lighthouse": 6,
+  "security": 5,
+  "plain-language": 20,
+  "sustainability": 3,
+  "performance-resources": 8,
+  "third-party": 5,
+  "tech": 3,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T10:16:06.275Z"
+}
