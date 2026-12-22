@@ -1,0 +1,177 @@
+{
+ "runId": "2026-12-22T16-06-23-486Z-c1fb76",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-22T16:06:29.413Z",
+ "scanned": [
+  "0cc01ede3330402d",
+  "733c055239fd34c6",
+  "044a2b4a2d71187b",
+  "e8d497a0ff514263",
+  "54e6904fd4f7c130",
+  "d6b41cfaef459345",
+  "95457476eb83ad17",
+  "3a92f352d6ee1b0b",
+  "c235031b7a968d8e",
+  "46920fb1616dc43e",
+  "3811a325278f2e31",
+  "9663d75ca9b60b5a",
+  "4bfc63698a367561",
+  "08927036af3616f5",
+  "52e40eab652c8671",
+  "386f37023fa729fe",
+  "58bb0822d6941d53",
+  "6d62308f1e919b83",
+  "627c746501fe8137",
+  "7160fc9ce19382a5",
+  "fce53ce11d6bdbbd",
+  "6d194aa7e05b0c0c",
+  "e23a3e3887700625",
+  "ceac73fab0bb3ac5",
+  "badf8adfbedbcbb1",
+  "f7d3e03d0ee50095",
+  "40a02325d4696261",
+  "4615a8038d66d5b8",
+  "9084e581e03b65b3",
+  "46f6a1963f8a65f5",
+  "74a1275c7ff16e7c",
+  "dacd20fde79b6b1f",
+  "381e2727d1ef39e8",
+  "5745121c5e6f0c47",
+  "672bd0bb304280c0",
+  "88fbad383363a558",
+  "22c257e3088fd27f",
+  "284fba2fc48c914b",
+  "4954427b305a7fda",
+  "425bc87e761be7ad",
+  "4219cea9b0546a5f",
+  "d4b8b06361e601ac",
+  "a08ac60c4ca33e5a",
+  "42aec631592d4f59",
+  "9471a2e108a63f14",
+  "c3771746f714c037",
+  "ae3c2a49c2a8a77c",
+  "bd67c4be629fcdd3",
+  "4ad96f8f7e6d5834",
+  "677d9fd530ce8acc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 495,
+  "checked": 495,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/be-ready-emergencies"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/04/statement-regarding-portrait-former-mayor-time-square",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/new-skills-and-opportunities-community-learning"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update-quarter-2"
+    ]
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1149654/co-ordination-code-of-practice-2023.pdf",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roads-and-street-works-licences/street-works-permit-scheme/more-information"
+    ]
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1149737/permit-schemes-statutory-guidance-july-2022.pdf",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roads-and-street-works-licences/street-works-permit-scheme/more-information"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 49,
+  "plain-language": 24,
+  "resources": 49,
+  "images": 49,
+  "tech": 5,
+  "third-party": 21,
+  "link-check": 49,
+  "alfa": 28,
+  "performance-resources": 17,
+  "deprecated-html": 7,
+  "standards": 25,
+  "public-interest": 6,
+  "lighthouse": 5,
+  "security": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-22T16:15:01.470Z"
+}
