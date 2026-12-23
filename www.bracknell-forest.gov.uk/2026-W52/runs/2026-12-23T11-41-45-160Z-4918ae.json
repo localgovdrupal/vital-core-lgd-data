@@ -1,0 +1,193 @@
+{
+ "runId": "2026-12-23T11-41-45-160Z-4918ae",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T11:41:45.750Z",
+ "scanned": [
+  "61f6dc1b047c892e",
+  "081ac754214362b7",
+  "ac8c1a64ece3ffba",
+  "c7c77f5570c5a475",
+  "77d441c43deb1ead",
+  "5686eba38c7c264c",
+  "7162c2e246f72981",
+  "86a2e5f2fa061a9a",
+  "24853843c8fe2653",
+  "c23a5f6f150bfec4",
+  "f96a2e72a9376d7a",
+  "d25734c496117d02",
+  "5c99cba915dc60b2",
+  "75e7211715713bdc",
+  "ff641b7137f1c200",
+  "2ca1dac43c22bad0",
+  "18f4cc46fd87c9ef",
+  "a1b9e17d7e95fec2",
+  "6f305381a045f40c",
+  "a39d9eb12fcbc8b6",
+  "9f72a211964c30eb",
+  "c35075e3cf486fd5",
+  "44e224913113cd47",
+  "7c588604bc0ba9ab",
+  "8a7ba7dee064dcbd",
+  "1b1d9c6d54e847b4",
+  "61783cd85f0b787e",
+  "6e0b394998346e83",
+  "928a4f4337ee0cf9",
+  "e4ba7486b27d076a",
+  "9a963844ba8dd6d5",
+  "56464af8ccfb3f15",
+  "b43b298a21034e44",
+  "ce37865054ae29de",
+  "fafd5c0eca93ad3f",
+  "e46415dd96da5ceb",
+  "eeb0ac3dac3101b7",
+  "3f8740fc08e74784",
+  "22a310fb841b8068",
+  "88a8953a175893f7",
+  "cd2c4779b05dfc11",
+  "769e72a9a2f05558",
+  "699539a152172ad5",
+  "66214169643a0577",
+  "6f52a6fb9b9c1288",
+  "fe4cc0fe04ee0fb5",
+  "9c332e7f94c71632",
+  "91536b0183b17efd",
+  "a7359b35217bc0a6",
+  "e15ab5dcd4912158"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 487,
+  "checked": 487,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2025/12/update-leader-10-december-2025",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-land-charges-review-be-discussed"
+    ]
+   },
+   {
+    "url": "https://lha-direct.voa.gov.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/housing/information-landlords/private-rentals/private-sector-lease-scheme"
+    ]
+   },
+   {
+    "url": "https://www.waitrose.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-for-business"
+    ]
+   },
+   {
+    "url": "https://cambiumpartnership.com/",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-for-business"
+    ]
+   },
+   {
+    "url": "https://acp.planninginspectorate.gov.uk/",
+    "status": 502,
+    "reason": "HTTP 502",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/planning-decisions-and-appeals/appeals"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/B55472739ABD09823C3E20EBDFF5537EC49BBFB125C43C2202AF684BF18B7D4D/6E996DE5B187F3E038DE1E24CFDE4303/VIB",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/dementia-support-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 18,
+  "resources": 50,
+  "images": 50,
+  "standards": 27,
+  "link-check": 50,
+  "plain-language": 31,
+  "performance-resources": 17,
+  "third-party": 15,
+  "security": 4,
+  "deprecated-html": 4,
+  "tech": 9,
+  "public-interest": 5,
+  "lighthouse": 5,
+  "sustainability": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T11:49:51.661Z"
+}
