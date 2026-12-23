@@ -1,0 +1,585 @@
+{
+ "runId": "2026-12-23T14-50-59-284Z-7efce3",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T14:51:00.808Z",
+ "scanned": [
+  "358aa24888870ec8",
+  "633aa8c2262180bd",
+  "e45a137ecbc840d0",
+  "c3dbf4d2b86a508d",
+  "0b3cc2ff5c208453",
+  "07068b42d324471b",
+  "fc6bbd558b81b490",
+  "193530100e313269",
+  "4eef5adb900f2145",
+  "1893abb74155f27c",
+  "7e087b91cba63acf",
+  "a9f8d4fdc2e06858",
+  "95b3835d67efde29",
+  "6f8fa1a669dfcb9c",
+  "1d3eb0fbfaf10088",
+  "5aef06e21e251be9",
+  "32e5a8db4d6b790a",
+  "1429a8538729f3fb",
+  "ce6116e20971ac88",
+  "402e26334b4241ed",
+  "583b7c4f198d361e",
+  "c88f80724ebc7e1f",
+  "86ac9bbff395588d",
+  "080ffa49bd7dda2a",
+  "3ca1f37124bbf2b7",
+  "37d5788d1bed71b2",
+  "2cab57e00fa9b944",
+  "dcc05b1b5c7913d7",
+  "01927363b6c8c867",
+  "a2ed81d762a047a4",
+  "274cab7302f63520",
+  "a438edbe0530416e",
+  "a552c4b16153b62b",
+  "a57eedc1d7b2f4a7",
+  "e9533521765b39e2",
+  "d689957d11b90128",
+  "f8417246eeaa980c",
+  "2b522a531ce45ad5",
+  "e73b006807479a70",
+  "6a79d2d492007265",
+  "31216871aebab0a1",
+  "2a76552158cacfb0",
+  "4f5f76cf3e3bceea",
+  "09896926a30e0763"
+ ],
+ "errors": [
+  {
+   "pageId": "f27558e9156b7380",
+   "url": "https://go.walsall.gov.uk/apply/myaccount-online-services/book-bulky-waste-collection",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/apply/myaccount-online-services/book-bulky-waste-collection\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "101cc76b7db3dede",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-cracks-down-fly-tipping-nottingham-drive-enhanced-measures&rating=Poor&title=Walsall+Council+cracks+down+on+fly+tipping+in+Nottingham+Drive+with+enhanced+measures",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-cracks-down-fly-tipping-nottingham-drive-enhanced-measures&rating=Poor&title=Walsall+Council+cracks+down+on+fly+tipping+in+Nottingham+Drive+with+enhan"
+  },
+  {
+   "pageId": "575155a4cc6393f8",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Freport-problem-skips-or-scaffolding&rating=Poor&title=Report+a+problem+with+skips+or+scaffolding",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Freport-problem-skips-or-scaffolding&rating=Poor&title=Report+a+problem+with+skips+or+scaffolding\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "f3df588cdb36c9bc",
+   "url": "https://go.walsall.gov.uk/feedback?page=%2Faccessibility%2Flist-our-other-websites%2Faccessibility-statement-bin-collection-date-checker&rating=Good&title=Accessibility+statement+for+the+bin+collection+date+checker",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/feedback?page=%2Faccessibility%2Flist-our-other-websites%2Faccessibility-statement-bin-collection-date-checker&rating=Good&title=Accessibility+statement+for+the+bin+collection+date+checker\", wai"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 255,
+  "checked": 255,
+  "brokenCount": 41,
+  "broken": [
+   {
+    "url": "https://go.walsall.gov.uk/schools-and-learning",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/x2y-lgbtq-youth-group-lgbt-youth-group",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fdisused-park-buildings-bloxwich-be-transformed-use-local-leisure-businesses&rating=Poor&title=+Disused+park+buildings+in+Bloxwich+to+be+transformed+for+use+by+local+leisure+businesses",
+     "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-archives-extends-opening-hours-provide-more-access-local-history&rating=Poor&title=Walsall+Archives+extends+opening+hours+to+provide+more+access+to+local+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwaterstones-childrens-laureate-treats-walsall-kids-fun-story-time&rating=Ok&title=Waterstones+Children%E2%80%99s+Laureate+treats+Walsall+kids+to+fun+story+time",
+     "https://go.walsall.gov.uk/events?page=1&venue=516",
+     "https://go.walsall.gov.uk/events?category=239&page=5&venue=All",
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-shortlisted-two-national-apse-service-awards&rating=Good&title=Walsall+Council+shortlisted+for+two+national+APSE+Service+Awards+",
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home",
+     "https://go.walsall.gov.uk/events/rhyme-time-76",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-litter-picking-volunteers-thanked-mayors-parlour-celebration-event&rating=Good&title=Walsall+litter-picking+volunteers+thanked+at+Mayor%E2%80%99s+Parlour+celebration+event+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fvoices-young-people-heard-council-chamber-lively-debate&rating=Poor&title=Voices+of+young+people+heard+in+Council+Chamber+at+lively+debate",
+     "https://go.walsall.gov.uk/people-and-communities/assets-community-value/nominating-asset",
+     "https://go.walsall.gov.uk/feedback?page=%2Fwalsall-libraries%2Flichfield-street-hub%2Fwalsall-archives-services%2Fresearch-resources%2Faldridge-0&rating=Ok&title=Aldridge+in+history",
+     "https://go.walsall.gov.uk/wellbeing-directory/brownhills-community-association-friendship-group",
+     "https://go.walsall.gov.uk/newsroom/walsall-council-hosting-special-event-celebrating-unpaid-carers-during-carers-week-2026",
+     "https://go.walsall.gov.uk/feedback?page=%2Fschools-and-learning%2Fschool-crossing-patrols&rating=Ok&title=School+crossing+patrols",
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4",
+     "https://go.walsall.gov.uk/benefits/council-tax-reduction",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fsmall-grants-help-communities-celebrate-coronation-now-open&rating=Poor&title=Small+grants+to+help+communities+celebrate+the+Coronation+now+open",
+     "https://go.walsall.gov.uk/newsroom/holiday-programme-which-supports-thousands-families-open-summer-bookings",
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/local-development-scheme/2-existing-planning",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fplanning-permission-walsall-waterfront-footbridge-granted&rating=Good&title=Planning+permission+for+Walsall+waterfront+footbridge+granted",
+     "https://go.walsall.gov.uk/wellbeing-directory/willenhall-chart-centre-star-cross-youth-theatre",
+     "https://go.walsall.gov.uk/newsroom/creative-visual-installation-highlights-harms-vaping-walsall",
+     "https://go.walsall.gov.uk/events/find-out-about-fostering-walsall-manor-hospital-3",
+     "https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Froad-licences-and-permits%2Fapply-for-a-section-50-licence&rating=Poor&title=Apply+for+a+Section+50+licence",
+     "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events",
+     "https://go.walsall.gov.uk/newsroom/ofsted-re-inspection-finds-positive-improvements-walsalls-send-offer",
+     "https://go.walsall.gov.uk/events?category=All&dates=All&page=0&search_param=&venue=256",
+     "https://go.walsall.gov.uk/wellbeing-directory/moxley-peoples-centre-library",
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-welcomes-plan-new-send-school&rating=Good&title=Walsall+Council+welcomes+plan+for+new+SEND+school+",
+     "https://go.walsall.gov.uk/book"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/sport-and-leisure",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/x2y-lgbtq-youth-group-lgbt-youth-group",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fdisused-park-buildings-bloxwich-be-transformed-use-local-leisure-businesses&rating=Poor&title=+Disused+park+buildings+in+Bloxwich+to+be+transformed+for+use+by+local+leisure+businesses",
+     "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-archives-extends-opening-hours-provide-more-access-local-history&rating=Poor&title=Walsall+Archives+extends+opening+hours+to+provide+more+access+to+local+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwaterstones-childrens-laureate-treats-walsall-kids-fun-story-time&rating=Ok&title=Waterstones+Children%E2%80%99s+Laureate+treats+Walsall+kids+to+fun+story+time",
+     "https://go.walsall.gov.uk/events?page=1&venue=516",
+     "https://go.walsall.gov.uk/events?category=239&page=5&venue=All",
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-shortlisted-two-national-apse-service-awards&rating=Good&title=Walsall+Council+shortlisted+for+two+national+APSE+Service+Awards+",
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home",
+     "https://go.walsall.gov.uk/events/rhyme-time-76",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-litter-picking-volunteers-thanked-mayors-parlour-celebration-event&rating=Good&title=Walsall+litter-picking+volunteers+thanked+at+Mayor%E2%80%99s+Parlour+celebration+event+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fvoices-young-people-heard-council-chamber-lively-debate&rating=Poor&title=Voices+of+young+people+heard+in+Council+Chamber+at+lively+debate",
+     "https://go.walsall.gov.uk/people-and-communities/assets-community-value/nominating-asset",
+     "https://go.walsall.gov.uk/feedback?page=%2Fwalsall-libraries%2Flichfield-street-hub%2Fwalsall-archives-services%2Fresearch-resources%2Faldridge-0&rating=Ok&title=Aldridge+in+history",
+     "https://go.walsall.gov.uk/wellbeing-directory/brownhills-community-association-friendship-group",
+     "https://go.walsall.gov.uk/newsroom/walsall-council-hosting-special-event-celebrating-unpaid-carers-during-carers-week-2026",
+     "https://go.walsall.gov.uk/feedback?page=%2Fschools-and-learning%2Fschool-crossing-patrols&rating=Ok&title=School+crossing+patrols",
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4",
+     "https://go.walsall.gov.uk/benefits/council-tax-reduction",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fsmall-grants-help-communities-celebrate-coronation-now-open&rating=Poor&title=Small+grants+to+help+communities+celebrate+the+Coronation+now+open",
+     "https://go.walsall.gov.uk/newsroom/holiday-programme-which-supports-thousands-families-open-summer-bookings",
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/local-development-scheme/2-existing-planning",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fplanning-permission-walsall-waterfront-footbridge-granted&rating=Good&title=Planning+permission+for+Walsall+waterfront+footbridge+granted",
+     "https://go.walsall.gov.uk/wellbeing-directory/willenhall-chart-centre-star-cross-youth-theatre",
+     "https://go.walsall.gov.uk/newsroom/creative-visual-installation-highlights-harms-vaping-walsall",
+     "https://go.walsall.gov.uk/events/find-out-about-fostering-walsall-manor-hospital-3",
+     "https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Froad-licences-and-permits%2Fapply-for-a-section-50-licence&rating=Poor&title=Apply+for+a+Section+50+licence",
+     "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events",
+     "https://go.walsall.gov.uk/newsroom/ofsted-re-inspection-finds-positive-improvements-walsalls-send-offer",
+     "https://go.walsall.gov.uk/events?category=All&dates=All&page=0&search_param=&venue=256",
+     "https://go.walsall.gov.uk/wellbeing-directory/moxley-peoples-centre-library",
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-welcomes-plan-new-send-school&rating=Good&title=Walsall+Council+welcomes+plan+for+new+SEND+school+",
+     "https://go.walsall.gov.uk/book"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/health-and-social-care/walsall-wellbeing-directory/guidance-walsall-wellbeing-directory-service",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/x2y-lgbtq-youth-group-lgbt-youth-group",
+     "https://go.walsall.gov.uk/wellbeing-directory/brownhills-community-association-friendship-group",
+     "https://go.walsall.gov.uk/wellbeing-directory/willenhall-chart-centre-star-cross-youth-theatre",
+     "https://go.walsall.gov.uk/wellbeing-directory/moxley-peoples-centre-library"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Ok&page=%2Ffeedback&title=Feedback",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fdisused-park-buildings-bloxwich-be-transformed-use-local-leisure-businesses&rating=Poor&title=+Disused+park+buildings+in+Bloxwich+to+be+transformed+for+use+by+local+leisure+businesses",
+     "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-archives-extends-opening-hours-provide-more-access-local-history&rating=Poor&title=Walsall+Archives+extends+opening+hours+to+provide+more+access+to+local+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwaterstones-childrens-laureate-treats-walsall-kids-fun-story-time&rating=Ok&title=Waterstones+Children%E2%80%99s+Laureate+treats+Walsall+kids+to+fun+story+time",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-shortlisted-two-national-apse-service-awards&rating=Good&title=Walsall+Council+shortlisted+for+two+national+APSE+Service+Awards+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-litter-picking-volunteers-thanked-mayors-parlour-celebration-event&rating=Good&title=Walsall+litter-picking+volunteers+thanked+at+Mayor%E2%80%99s+Parlour+celebration+event+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fvoices-young-people-heard-council-chamber-lively-debate&rating=Poor&title=Voices+of+young+people+heard+in+Council+Chamber+at+lively+debate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fwalsall-libraries%2Flichfield-street-hub%2Fwalsall-archives-services%2Fresearch-resources%2Faldridge-0&rating=Ok&title=Aldridge+in+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fschools-and-learning%2Fschool-crossing-patrols&rating=Ok&title=School+crossing+patrols",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fsmall-grants-help-communities-celebrate-coronation-now-open&rating=Poor&title=Small+grants+to+help+communities+celebrate+the+Coronation+now+open",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fplanning-permission-walsall-waterfront-footbridge-granted&rating=Good&title=Planning+permission+for+Walsall+waterfront+footbridge+granted",
+     "https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Froad-licences-and-permits%2Fapply-for-a-section-50-licence&rating=Poor&title=Apply+for+a+Section+50+licence",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-welcomes-plan-new-send-school&rating=Good&title=Walsall+Council+welcomes+plan+for+new+SEND+school+"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Poor&page=%2Ffeedback&title=Feedback",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fdisused-park-buildings-bloxwich-be-transformed-use-local-leisure-businesses&rating=Poor&title=+Disused+park+buildings+in+Bloxwich+to+be+transformed+for+use+by+local+leisure+businesses",
+     "https://go.walsall.gov.uk/feedback?page=%2Fyour-council%2Fvoting-and-elections%2Fprevious-election-results%2Felection-results-2024%2Fpcc-election&rating=Ok&title=PCC+election+results+2024",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-archives-extends-opening-hours-provide-more-access-local-history&rating=Poor&title=Walsall+Archives+extends+opening+hours+to+provide+more+access+to+local+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwaterstones-childrens-laureate-treats-walsall-kids-fun-story-time&rating=Ok&title=Waterstones+Children%E2%80%99s+Laureate+treats+Walsall+kids+to+fun+story+time",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-shortlisted-two-national-apse-service-awards&rating=Good&title=Walsall+Council+shortlisted+for+two+national+APSE+Service+Awards+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-litter-picking-volunteers-thanked-mayors-parlour-celebration-event&rating=Good&title=Walsall+litter-picking+volunteers+thanked+at+Mayor%E2%80%99s+Parlour+celebration+event+",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fvoices-young-people-heard-council-chamber-lively-debate&rating=Poor&title=Voices+of+young+people+heard+in+Council+Chamber+at+lively+debate",
+     "https://go.walsall.gov.uk/feedback?page=%2Fwalsall-libraries%2Flichfield-street-hub%2Fwalsall-archives-services%2Fresearch-resources%2Faldridge-0&rating=Ok&title=Aldridge+in+history",
+     "https://go.walsall.gov.uk/feedback?page=%2Fschools-and-learning%2Fschool-crossing-patrols&rating=Ok&title=School+crossing+patrols",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fsmall-grants-help-communities-celebrate-coronation-now-open&rating=Poor&title=Small+grants+to+help+communities+celebrate+the+Coronation+now+open",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fplanning-permission-walsall-waterfront-footbridge-granted&rating=Good&title=Planning+permission+for+Walsall+waterfront+footbridge+granted",
+     "https://go.walsall.gov.uk/feedback?page=%2Froads-parking-and-travel%2Froad-licences-and-permits%2Fapply-for-a-section-50-licence&rating=Poor&title=Apply+for+a+Section+50+licence",
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-council-welcomes-plan-new-send-school&rating=Good&title=Walsall+Council+welcomes+plan+for+new+SEND+school+"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/feedback?page=%2Fbirths-marriages-and-deaths%2Fbirths%2Forder-a-copy-certificate&rating=Poor&title=Order+a+copy+certificate"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fnearly-5000-potholes-repaired-walsall-throughout-2024&rating=Poor&title=Nearly+5%2C000+potholes+repaired+in+Walsall+throughout+2024+"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Poor&page=%2Fevents&title=Events",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events?page=1&venue=516",
+     "https://go.walsall.gov.uk/events?category=239&page=5&venue=All",
+     "https://go.walsall.gov.uk/events?category=All&dates=All&page=0&search_param=&venue=256"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow/apply-to-permanently-close-or-divert-a-prow",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow/apply-to-temporarily-close-or-divert-a-prow",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow/prow-and-highway-orders",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow/rights-of-way-improvement-plan",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Good&page=%2Froads-parking-and-travel%2Fpublic-rights-of-way-prow&title=Public%20rights%20of%20way%20%28PROW%29",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Ok&page=%2Froads-parking-and-travel%2Fpublic-rights-of-way-prow&title=Public%20rights%20of%20way%20%28PROW%29",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Poor&page=%2Froads-parking-and-travel%2Fpublic-rights-of-way-prow&title=Public%20rights%20of%20way%20%28PROW%29",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/roads-parking-and-travel/public-rights-of-way-prow"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/what-type-care-home-do-i-need",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/who-pays-if-i-go-care-home",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/what-happens-if-i-own-my-own-property",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/paying-my-care",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/publications/paying-live-care-home/paying-live-care-home/considering-moving-care-home"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/assets-community-value-list",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/assets-community-value/nominating-asset"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?rating=Poor&page=%2Fpeople-and-communities%2Fassets-community-value%2Fnominating-asset&title=Nominating%20an%20asset",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/assets-community-value/nominating-asset"
+    ]
+   },
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/people-and-communities/assets-community-value",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/assets-community-value/nominating-asset"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?f%5B0%5D=category%3A528",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4",
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom/walsall-residents-encouraged-know-their-status-and-challenge-hiv-stigma-world-aids-day",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom/nearly-100-children-and-families-take-part-free-activities-across-walsall-parks",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?f%5B0%5D=category%3A542",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom/walsall-backs-smoke-free-generation-legislation-protect-future-generations-tobacco-harm",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=233&page=4"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME;NEB",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/council-tax-reduction"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/benefits/extra-help-crisis-support-and-dhp",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/council-tax-reduction"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/wellbeing-directory/willenhall-chart-centre-star-cross-youth-theatre",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/willenhall-chart-centre-star-cross-youth-theatre"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/events?category=232&venue=All",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/find-out-about-fostering-walsall-manor-hospital-3"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/people-and-communities/volunteering",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/volunteering/community-litter-picking/litter-picking-groups-and-events"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/events/knit-and-natter-100",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events?category=All&dates=All&page=0&search_param=&venue=256"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?f%5B0%5D=category%3A539",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?f%5B0%5D=category%3A545",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?category=223&page=0",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?category=223&page=4",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/newsroom?category=223&page=7",
+    "status": 0,
+    "reason": "timeout",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom?category=223&page=1"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 37,
+  "alfa": 24,
+  "resources": 37,
+  "images": 37,
+  "link-check": 37,
+  "performance-resources": 11,
+  "standards": 24,
+  "sustainability": 8,
+  "plain-language": 21,
+  "third-party": 10,
+  "lighthouse": 9,
+  "deprecated-html": 4,
+  "security": 3,
+  "public-interest": 6,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 37,
+  "blocked": 7,
+  "timeout": 4,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T15:31:46.369Z"
+}
