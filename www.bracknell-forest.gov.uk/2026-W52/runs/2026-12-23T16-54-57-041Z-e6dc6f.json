@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-23T16-54-57-041Z-e6dc6f",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T16:54:57.422Z",
+ "scanned": [
+  "2bd4b769aa9b55b3",
+  "7a949eeec1263349",
+  "f94aabb91ce41f0f",
+  "f569044432d54c65",
+  "225becb2d8a404c6",
+  "fe9f0e4f42f67241",
+  "10057b80af0bbfc2",
+  "b820351b2200c000",
+  "52f3a534ccf20b2b",
+  "060340446b158d6d",
+  "d8d903ec08c031fe",
+  "f9713ed40bf6c40f",
+  "87bfc40119e84211",
+  "bf2995def897b999",
+  "28adf97bd039b219",
+  "dfe06c445fe22497",
+  "3f0ad543a5033f65",
+  "d5f6c1ce9eb4182e",
+  "58a9cf70507f4f8a",
+  "3877213a20aa050b",
+  "b1db409ad5fc0d77",
+  "75f2e51d1d5bc18b",
+  "fd625aec0e167bc6",
+  "937d7a28bd468285",
+  "bf895d70c77aaa0a",
+  "07431b0ef1c63424",
+  "ce99cb74bee39dfc",
+  "7720997823f094d2",
+  "333d4592083cee1b",
+  "610b728295cf57c9",
+  "48de551f39d2ec64",
+  "2a36ba18cd4e22c1",
+  "54617c91765defdf",
+  "ead03381fd3e2b74",
+  "c1e2afa45a92f162",
+  "b85fbeb50943f0a4",
+  "eca9cd03ab36880c",
+  "f1b5164a04c91128",
+  "a7d37a0ff06f567e",
+  "23b8ee7615fbbcb4",
+  "35c6374a7a9f3bdf",
+  "f55407bdbf26e047",
+  "43c6f86536834bdb",
+  "dd50baa3941f1c05",
+  "01de738c448df9bf",
+  "1f747f634049bc4b",
+  "0cafa24d6039646d",
+  "91cdc1b5cad2d28c",
+  "abe508db49dcc6f8",
+  "eda870bec337da4d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 602,
+  "checked": 500,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.consentiseverything.com/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/events/bracknell-forest-pride-2026"
+    ]
+   },
+   {
+    "url": "https://www.dementiafriends.org.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   },
+   {
+    "url": "https://bracknellforest.mycostofcare.com/OFA",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/dementia-support-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive?page=0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "deprecated-html": 6,
+  "resources": 50,
+  "images": 50,
+  "standards": 21,
+  "link-check": 50,
+  "sustainability": 4,
+  "performance-resources": 12,
+  "alfa": 25,
+  "third-party": 12,
+  "plain-language": 20,
+  "lighthouse": 5,
+  "tech": 2,
+  "public-interest": 4,
+  "security": 3
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T17:02:29.081Z"
+}
