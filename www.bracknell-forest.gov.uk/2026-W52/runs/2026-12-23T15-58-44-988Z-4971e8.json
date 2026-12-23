@@ -1,0 +1,186 @@
+{
+ "runId": "2026-12-23T15-58-44-988Z-4971e8",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T15:58:45.497Z",
+ "scanned": [
+  "4ebee7067c03262d",
+  "42ba52a3a7df7685",
+  "0a18518f05c8e6ec",
+  "65cf2d3327232a3e",
+  "223910a4268a6144",
+  "bee636407ff761b5",
+  "538e0a4797a187b0",
+  "af616c19f80b372c",
+  "a687ebf147c91962",
+  "a6d5fc0e81ad962f",
+  "5159ea50cd0608d4",
+  "b7d393080ddb4d4c",
+  "4c87c8f5fd6d0822",
+  "9e5bd66144795ad3",
+  "df4c878e747022a5",
+  "4bbd113bcc3531cb",
+  "3b3b19c8f1858c70",
+  "6b170a28efb57aa9",
+  "e689da8d534332f6",
+  "11c77746438a441f",
+  "2dfea2db6b78eaef",
+  "b1c507ad99807907",
+  "27274ef8096bff96",
+  "b2e55fd8716e4d25",
+  "1144f606ef17a87d",
+  "7565251403b00232",
+  "fc888a6726eac0c8",
+  "6c67ef3f590db05d",
+  "1ccb25126e65c8c2",
+  "139310454f2a9485",
+  "64f91ea214bacec0",
+  "747640a5c4320c4a",
+  "9546f4fd23c9e312",
+  "a41cfbccea6c4c65",
+  "c5cb9318266767e0",
+  "92767f77029707f9",
+  "e6e16377915b6ae8",
+  "06ddd7ec3356bd6e",
+  "39e01227a6596d62",
+  "c45dbe061b48dbb7",
+  "8d17565093d06948",
+  "8c68cdc96aa33db9",
+  "c416614275069f95",
+  "24b8149cee92c2b4",
+  "93eebc34af745bfd",
+  "402edbb73c907e0d",
+  "5aac8cea9d734827",
+  "92c3816ef0687921",
+  "5a7b1ae1269f6921",
+  "4ade9f7f8feb42e2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 527,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/government-announces-plans-progress-thames-valley-mayoral-strategic-authority",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/urgent-update-public-health-advice-fire-debris",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/statement-funding-resettlement-officer-role"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.hse.gov.uk%2Fasbestos%2Ffaq.htm&data=05%7C02%7CKatie.Stephens%40bracknell-forest.gov.uk%7C3fb5235ea6304f4118d408debce50ab0%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639155889070165753%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=TLSDarS0omG8H%2Bv8yiLhkxcF2rIL5N7mmEuepK6wOo0%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/urgent-update-public-health-advice-fire-debris"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=9e16c6d7-b8fe-4628-bcef-c822225783fd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/staff-benefits/employee-referral-scheme"
+    ]
+   },
+   {
+    "url": "https://strongertogether.community/?i=2",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/stronger-together-community-action-fund"
+    ]
+   },
+   {
+    "url": "https://www.crowthornecofe.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crowthorne-ce-primary-school"
+    ]
+   },
+   {
+    "url": "https://tpca.maxapex.ws/apex/f?p=127:1:13343387232742:::::",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/parks"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 50,
+  "alfa": 29,
+  "resources": 50,
+  "images": 50,
+  "tech": 5,
+  "link-check": 50,
+  "standards": 23,
+  "plain-language": 31,
+  "security": 6,
+  "third-party": 12,
+  "lighthouse": 6,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T16:07:05.636Z"
+}
