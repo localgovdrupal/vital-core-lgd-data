@@ -1,0 +1,163 @@
+{
+ "runId": "2026-12-23T14-51-51-969Z-4502bd",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T14:51:53.145Z",
+ "scanned": [
+  "55f4b4788c6fc159",
+  "75010051c18dbade",
+  "82f4f7c3955577d8",
+  "667037d4dbd146ab",
+  "7970441e0e77f836",
+  "d90f213ec8d1de77",
+  "ea303fe72adcc957",
+  "4f5db7e106119ac1",
+  "03c01fac3ef391ae",
+  "d12c59f88df5200c",
+  "9fe4a78153435f86",
+  "ba87e2e09aba0459",
+  "53527baa641e88b9",
+  "252e7d1c80cf0ab5",
+  "f8e279a2f7489aea",
+  "59f7a09d48cc6998",
+  "ea9b671e273ce8af",
+  "20b3e162f2690d00",
+  "c3abf53a93ad6385",
+  "45eb5b796b597e7f",
+  "b162a31b42a7f1ac",
+  "5be64f86b0b1ca4a",
+  "82895687b26533b9",
+  "ba5d7709c85d6670",
+  "4de39e102aa98a47",
+  "14a20fc1a330229b",
+  "385f387760398dba",
+  "283a11032b9086d5",
+  "eda714295631ed69",
+  "913ef1e694f0f72d",
+  "e0909fff289c9f89",
+  "e1981993a3a00817",
+  "6467a1bba3eb02b3",
+  "6c97588cac624dd1",
+  "f1e8035c3d1b4b43",
+  "7c19f38c703f941e",
+  "76bca683c7662fb5",
+  "c13eae4d9b06a84b",
+  "88e66c7a31e05beb",
+  "a34b46ff347c4908",
+  "f902dad3c51694ec",
+  "010bcc123691e658",
+  "b292ec5802d56cf2",
+  "4c49fd25ba80c9c0",
+  "ec91d2c00a1ddf45",
+  "1e76c32e46d2e5f6",
+  "9f512a6beb641f9b",
+  "fb90bb77bf6d5c87",
+  "981e2f46bbdbfeaa"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 452,
+  "checked": 452,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/fresh-new-play-fort-look-out",
+     "https://www.bracknell-forest.gov.uk/news?page=4",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/free-weekend-bus-rides-december",
+     "https://www.bracknell-forest.gov.uk/news/archive/202604",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/statement-regarding-suspension-2-councillors",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/cabinet-review-final-2025-2026-budget-position",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/have-your-say-proposed-2027-2028-council-budget"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=2d2fe7a2-2fb2-44ed-a6fa-e24cafd6fdbd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme/apprentice-feedback"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/cost-living-support/help-employment"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "third-party": 15,
+  "link-check": 48,
+  "performance-resources": 15,
+  "plain-language": 28,
+  "standards": 21,
+  "security": 5,
+  "alfa": 27,
+  "sustainability": 5,
+  "lighthouse": 8,
+  "public-interest": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T14:59:33.624Z"
+}
