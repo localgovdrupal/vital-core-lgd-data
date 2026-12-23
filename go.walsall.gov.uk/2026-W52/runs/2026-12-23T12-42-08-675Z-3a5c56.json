@@ -1,0 +1,149 @@
+{
+ "runId": "2026-12-23T12-42-08-675Z-3a5c56",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T12:42:09.294Z",
+ "scanned": [
+  "ffc8e95d2a522943",
+  "d0664fc057a2542b",
+  "1c229dfa375e9ae0",
+  "f46c1666c3761d29",
+  "90eed32e80cbc512",
+  "4cf9947e64b8675a",
+  "f49912498653a155",
+  "a05252e2a442addc",
+  "68f01c4bde86a3fa",
+  "3b072d8cfe7d9b15",
+  "39008a0c0cb75346",
+  "7bcab90cc605b3ce",
+  "f2c15497f736aa55",
+  "17c0ddcda77cefaf",
+  "c8f71f980a979394",
+  "bd5a01402bdb968a",
+  "61ed9c2b26748ce2",
+  "f7139ec5fa31c54f",
+  "2e2658bb0856408a",
+  "8e38867813e36381",
+  "a67b13e094b500ac",
+  "df44bdcd6113ce93",
+  "0a6e713d2f0ddca2",
+  "8127dec2cd71967d",
+  "2a8b469c28b94d64",
+  "3f89bd7cb794b120",
+  "0e88d6b93534d054",
+  "63baf09302daefaa",
+  "c8e986031aa85728",
+  "1236a4d724652034",
+  "ba6fe64d750ae666",
+  "22a3114b19019af8",
+  "58429c765fcbb5b6",
+  "b31aee6b039984c3",
+  "c289921edfba75a0",
+  "fb43313105fc2e50",
+  "9c3fea31eab055bd",
+  "7ac9e52c5f06a41f",
+  "68ae2c5b9c0ab315",
+  "110f24302b243ffd",
+  "a45c0b489610c264",
+  "d146e435e244600d",
+  "c68cd80886ed9140",
+  "fc882eef92ce1e7b",
+  "1fca5f00316c8b35",
+  "5862bc2b9967633c",
+  "ebddc19fbae15145",
+  "521e5895306242c7",
+  "9fa5e812636c68f2"
+ ],
+ "errors": [
+  {
+   "pageId": "ff1d4a71caadcdaf",
+   "url": "https://go.walsall.gov.uk/courses/young-carer-aware/index.html?enable-assessment=true&lms=none",
+   "error": "Error: page.evaluate: TypeError: axe.run arguments are invalid\n    at qD (eval at evaluate (:302:30), <anonymous>:12:544852)\n    at axe.run (eval at evaluate (:302:30), <anonymous>:12:549218)\n    at eval (eval at evaluate (:302:30), <anonymous>:2:29)\n    at UtilityScript.evaluate (<anonymous>:304:16"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 197,
+  "checked": 197,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.darlastonallactive.co.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/darlaston-all-active-yoga-tuition"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 20,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "sustainability": 5,
+  "third-party": 5,
+  "performance-resources": 19,
+  "plain-language": 26,
+  "standards": 27,
+  "tech": 5,
+  "lighthouse": 8,
+  "public-interest": 4,
+  "deprecated-html": 7,
+  "security": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 1
+ },
+ "finishedAt": "2026-12-23T12:59:15.787Z"
+}
