@@ -1,0 +1,188 @@
+{
+ "runId": "2026-12-23T12-42-53-343Z-8f5006",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T12:42:53.789Z",
+ "scanned": [
+  "9e18bad00af69db2",
+  "9b39c27943d88f80",
+  "fe45018f8cbd7253",
+  "b9eb6589580fd5f3",
+  "0d52b0d4c4a8af50",
+  "0bb49458fe11a1d8",
+  "5c1269d0d55ca2ec",
+  "bfa6ee4a28f13552",
+  "b7c606edeb2ad4b6",
+  "dfb18f3dfd306ac0",
+  "7934f1177b1ae766",
+  "9a88bf8dcd0e997a",
+  "5cf552794092d69b",
+  "a70c4310811e8748",
+  "b50746e58fca9c69",
+  "83c716e792a29e69",
+  "0a8d9e32259acf74",
+  "a9ca209c91b24a09",
+  "584cd16ac65717ac",
+  "6e161c3494cb587b",
+  "ca6b6d3777a2ca88",
+  "46f6c15d64d991e6",
+  "c730e12a98e211c9",
+  "3fd714bd30c7e1d4",
+  "12bba4dd8c252b30",
+  "15793e6e0e7db33c",
+  "f9596d0918da53ee",
+  "b2b8e0535472a3ad",
+  "e4da64e78e98abc3",
+  "f5b55c3b69871445",
+  "28f529652278b6f2",
+  "186c3e3e89086cf6",
+  "38ab8f9faa88d2ce",
+  "3de6bfe47f3d5ea9",
+  "f5d89a1f27b157e3",
+  "6eda6a16cd7dd9bb",
+  "9066aa00b1bba22f",
+  "eddb6f6d7279a37b",
+  "d91f2dc42f6c2da9",
+  "4eca0d19638ccb77",
+  "9f3cbd2bc5ec518c",
+  "fddff5881c004691",
+  "827395548ddcf7c7",
+  "87ec128179e18531",
+  "e5ce3460334d1ee7",
+  "e7dd6a96aae61e94",
+  "dd08f26fddaa70ce",
+  "4f633b53e0070710",
+  "8c7281369f5e7d01",
+  "3e463ff1e1c2c89e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 402,
+  "checked": 402,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202608",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/enjoy-summer-savings-look-out",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-bracknell-forest-council-leader",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/new-women-and-girls-safety-charter-launched",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/best-start-life-plan-approved"
+    ]
+   },
+   {
+    "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20110504042220/http:/www.dft.gov.uk/pgr/regional/buses/concessionary/informationlocalauthorities/eligibleservices/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/strategies-plans-and-policies/roads-parking-and-transport-strategies-and-policies/draft-travel-concession-scheme-older-and-disabled-people/1-legislation-guidance-and-background"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/weatherready",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/seasonal-advice/travel",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://www.bfcmychoice.org.uk/content/Information/PrioritisingApplicants",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/housing/homelessness-advice/homeless-or-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://storelocator.payzone.co.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-tax/pay-your-council-tax"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 18,
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "tech": 5,
+  "link-check": 49,
+  "sustainability": 6,
+  "alfa": 29,
+  "standards": 30,
+  "security": 5,
+  "third-party": 9,
+  "plain-language": 18,
+  "lighthouse": 4,
+  "public-interest": 5,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T12:49:07.754Z"
+}
