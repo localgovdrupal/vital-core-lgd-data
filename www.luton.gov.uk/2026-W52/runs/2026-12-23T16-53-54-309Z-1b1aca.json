@@ -1,0 +1,1780 @@
+{
+ "runId": "2026-12-23T16-53-54-309Z-1b1aca",
+ "week": "2026-W52",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-23T16:53:55.578Z",
+ "scanned": [
+  "310f322bfd46c5a8",
+  "d9a6f79f2837217d",
+  "5f8196c5c7692b7e",
+  "cc52c970e2fc4d44",
+  "3e9ff0b70f41f29c",
+  "23dd77af425196e1",
+  "f97a38ab9737def4",
+  "3bf1f58de14f8df2",
+  "fc848de6943fe1f5",
+  "ac9ed3a1af416ae5",
+  "a1b9554eef53f313",
+  "1ba5162f2e73379d",
+  "9f699ababbcc5754",
+  "e52940608cdd9b6a",
+  "1e02e3e685133f32",
+  "16731e2770005b98",
+  "c0d2f54044f2f22b",
+  "5ed40eff071968e7",
+  "1cef6427a9d0b993",
+  "bda19ce498559e4d",
+  "2266c12adfa4e468",
+  "2569062b9f193191",
+  "1a2cd25b99266bfe",
+  "f9a467e3e5f3463e",
+  "690485e4bcc1805a",
+  "dd7c3cbb475c7eb8",
+  "d1fc83a21bb80333",
+  "e25277591205f676",
+  "90875ba5c81b1831",
+  "4a08d1f98ddfd67a",
+  "93c031a9ca53b2f8",
+  "9a4fc52cfcab3671",
+  "8410f05e8967c74a",
+  "752f997d6029487b",
+  "455dc90cdd70c372",
+  "18e6858f23ecb64e",
+  "76fbf72ad7038e77",
+  "62327f6a5f2d9e33",
+  "430e1e5cd33ab25f",
+  "d94ba0e3b938f3a8",
+  "ae2b4ad421d8e099",
+  "fe1e5ef30efc33ec",
+  "b997d6feae6e8c2e",
+  "80385bd6568d5d2a",
+  "f48cb8086a39b65d",
+  "05f7585b4c4027b7",
+  "29793b65321ae95f",
+  "142f94b765f8d5c1",
+  "2a3db30f3cb257ac"
+ ],
+ "errors": [
+  {
+   "pageId": "633d01de5f00861c",
+   "url": "https://www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step-0",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step-0\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 582,
+  "checked": 500,
+  "brokenCount": 136,
+  "broken": [
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/business-licences-permits",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-tax",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/leisure-parks-culture",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/find-your-own-home-luton/how-find-affordable-home",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/find-your-own-home-luton/incentive-payments-private-sector-landlords",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/homelessness-support/get-help-if-youre-homeless-or-risk-becoming-homeless",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/contact-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/translation-disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/accessibility-statement",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/cookie-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/copyright",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/privacy-notices",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/terms-use",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/get-help-finding-home-rent-if-youre-homeless-or-risk-homelessness",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/children-missing-education-cme",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/types-services-children-special-educational-needs",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/autism-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/childcare-disability-team",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/sen-advisors-early-years",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/speech-language-communication-needs-slcn-service",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs/services-children-visual-impairment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/special-educational-needs-disabilities-send/services-support-your-childs-special-educational-needs"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide/notify-services-after-registering-death",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide/documents-issued-death",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide/arrange-funeral-bereavement-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/register-death-guide"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107169",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107169"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107169",
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107155"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-10/Fire%20Safety%20and%20Building%20Safety%20Policy%20%20-%20V8.%202025.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/fire-safety-building-safety-policy"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-licence-holder",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/supporting-information-house-multiple-occupation-applications",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/you-apply-house-multiple-occupation-licence",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/mandatory-house-multiple-occupation-hmo-licensing-costs",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/get-help-your-hmo-licence",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/if-you-do-not-get-hmo-licence",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-02/Houses%20in%20Multiple%20Occupation%20Standards.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-05/HMO%20Fire%20Guide%202025_0.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-02/Controlling%20condensation%20and%20mould.pdf",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-05/Fire%20risk%20assessment%20template_1.docx",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/private-tenants-homeowners-landlords/landlords/mandatory-house-multiple-occupation-hmo-licensing/hmo-standards"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/care-leavers-local-offer/pathway-planning-18-25-year-olds"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/find-tidy-tip-or-local-recycling-point",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-small-electrical-items",
+     "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/how-recycle-electrical-mechanical-items"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/car-park-season-tickets",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/car-parks/find-car-park/hitchin-road-car-park"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/will-i-have-contact-my-family",
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/who-can-make-complaint",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/grounds-complaint",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/making-your-complaint",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/making-formal-complaint-about-high-hedge",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/action-be-taken",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/high-hedges-complaints-quick-guide/reaching-decision"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107155",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/planning-building-control/planning/conservation-design-natural-environment/find-tree-preservation-order/tree-preservation-order-tpo-e107155"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/plan-bus-journey-bus-timetables",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/busway",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-stops-shelters",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/travel-transport/buses-minibuses/buses/bus-operators"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/check-if-you-are-eligible-room-move-scheme",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-strategic-plans-policies/choice-based-lettings-allocations-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/housing/housing-options-support/room-move-scheme-free-housing-families/you-register-your-interest-room-move-scheme"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/strategies-plans-policies/all-strategies-plans-policies/subject-access-request-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/have-your-say/make-comment-compliment-or-complaint-about-service",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step-0",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/submit",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/what",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/step-by-step/request-personal-data-we-hold-about-you-or-someone-else-step-step/if-you"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/register-vote",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/how-vote",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://myforms.luton.gov.uk/service/Find_my_polling_station",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/update-your-electoral-registration-details-voting-preferences",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/upcoming-elections",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/election-results",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/electoral-register-open-register",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/annual-canvass",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/councillors-committees/council-wards",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/parliamentary-constituencies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting/working-election",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/councillors-committees/local-councillors/becoming-councillor",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/have-your-say/polling-place-review-local-elections",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/elections-voting"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk",
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/dog-warden-services/be-responsible-cat-owner"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/what-are-sustainable-urban-drainage-systems",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/environment-agency",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/what-flood-risk-register-includes",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/road-street-maintenance-improvements",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/community-environment/your-environment/flood-risk-management/our-role-managing-flood-risk"
+    ]
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/norovirus-managing-outbreaks-in-acute-and-community-health-and-social-care-settings",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/health-social-care-accidents-emergencies"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-partnership-approach-tackling-cancer-inequalities",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/luton-council-shortlisted-national-awards-recognising-significant-improvements-services",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/new-corporate-director-joins-luton-council-during-exciting-period-change",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-vale-crematorium-rated-outstanding-fbca",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-ignites-new-talent-lightning-fund-awards",
+     "https://cancerconnectors@www.luton.gov.uk/news/2025/luton-council-furious-vauxhall-closure-confirmation"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/life-care/care-plans-reviews"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/health-social-care/children-young-people-families/childrens-social-care/children-young-people-care/looked-after-young-people/all-together-children-care-council"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 10,
+  "axe": 45,
+  "plain-language": 25,
+  "deprecated-html": 4,
+  "resources": 45,
+  "images": 45,
+  "standards": 25,
+  "public-interest": 5,
+  "lighthouse": 5,
+  "link-check": 45,
+  "alfa": 22,
+  "third-party": 9,
+  "tech": 1,
+  "security": 4,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 3,
+  "timeout": 1,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 1,
+  "redirect": 6,
+  "error": 0
+ },
+ "finishedAt": "2026-12-23T17:00:38.811Z"
+}
