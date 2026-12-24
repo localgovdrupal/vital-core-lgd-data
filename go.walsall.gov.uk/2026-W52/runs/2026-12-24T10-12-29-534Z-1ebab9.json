@@ -1,0 +1,191 @@
+{
+ "runId": "2026-12-24T10-12-29-534Z-1ebab9",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T10:12:32.775Z",
+ "scanned": [
+  "8f0bc0ce8b38ee8c",
+  "d2ae76140983b3a9",
+  "60503f29d87ffe38",
+  "f06d2491f8f0a3a9",
+  "c23512ce1a2fa94b",
+  "eda920d8e21fd7e9",
+  "2f98f064b9f4c026",
+  "8b0445668224a2fa",
+  "b9c0c9eadf802abd",
+  "914b1a53bd0cfec2",
+  "8e357815366c3b2a",
+  "c67c487b925539fc",
+  "3a5612866bacd229",
+  "bb33333097f9e459",
+  "01de8cb2bd26118d",
+  "7f35531a9f40d92e",
+  "793849f692fb3a5a",
+  "ea6b80635bd1ade1",
+  "866f9f968dc23309",
+  "e92644cd203e5c26",
+  "c46790db7515b5d6",
+  "2f6bac926ca887d0",
+  "c4a9b94d488c9850",
+  "ff5b35163a8259a6",
+  "b446a4bc59354803",
+  "20e7cd0bda132746",
+  "8211f9a538bfc8a0",
+  "7afa42288eb6ce08",
+  "75adc534b0299b92",
+  "72ce9bf92ceebe4a",
+  "3f54d50604eaf5ea",
+  "1bd7c86df8f0259f",
+  "73c480a4d7ce873b",
+  "c12f5cf5ede1284a",
+  "64366264b6bf2cd7",
+  "20bfdf18f6c228ba",
+  "09ea5af2a1af6a92",
+  "c31ec743a65af294",
+  "d6730eabaf657e99",
+  "246e4a17e0b3ce2a",
+  "6831ab42aa340ff2",
+  "17b01b0ce8b0f034",
+  "8c4ae5a65fd237fb",
+  "7b1b4a6b80628796",
+  "3cb4c60e418f1433",
+  "c7654202f433f1bf",
+  "2c1f77f987b45274",
+  "8ffa49d89bbc0291",
+  "8cddf540d7605225"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 238,
+  "checked": 238,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://send.walsall.gov.uk/help-learning/education-health-and-care-ehc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/schools-and-learning/home-school-transport/home-school-transport-policies-and-guidance"
+    ]
+   },
+   {
+    "url": "https://apply-for-attendance-allowance.dwp.gov.uk/attall-apply-ui/claim-type",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/extra-help-you-may-be-able-get"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAHOMEPAGE&la=WAL&language=ENG&options=HOME",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/extra-help-you-may-be-able-get"
+    ]
+   },
+   {
+    "url": "https://citizensadvicesandwell-walsall.org/get-help/mobile-advice-unit/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/benefits/extra-help-you-may-be-able-get"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwalsall.brightbookings.co.uk%2F&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C5b413f7594dd420675db08df3b5894f6%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639294923778664646%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=TtGiGesQrjEIZh41G7II068bK1NDBqTb7PwZbhxYoYk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-families-invited-free-bump-baby-and-beyond-event"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.babyweek.co.uk%2F&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C5b413f7594dd420675db08df3b5894f6%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639294923778760485%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=DeWnhENVnq5dgiEWO1vQyRXqu0tuiBlv3oDQ9e7KlaY%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-families-invited-free-bump-baby-and-beyond-event"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Ffamily-hubs.walsall.gov.uk%2F&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7C5b413f7594dd420675db08df3b5894f6%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639294923778722985%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=K12ufgYQZPX3ST4WQOZ3yfUhsrDMLqvVDO6HU%2FiylVc%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-families-invited-free-bump-baby-and-beyond-event"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 25,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "performance-resources": 14,
+  "alfa": 28,
+  "standards": 24,
+  "security": 4,
+  "third-party": 13,
+  "lighthouse": 4,
+  "deprecated-html": 6,
+  "tech": 6,
+  "public-interest": 8,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T10:23:03.941Z"
+}
