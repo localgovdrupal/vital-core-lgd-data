@@ -1,0 +1,198 @@
+{
+ "runId": "2026-12-24T15-53-21-394Z-536920",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T15:53:23.567Z",
+ "scanned": [
+  "8b0cfdb2188bbbd6",
+  "22b087f340f2ce2b",
+  "dbde8dff8e85dd1e",
+  "a2318fe6b5c01035",
+  "03499dd7819b18fe",
+  "2cf77aee040dd8d0",
+  "29336390fe440282",
+  "01f6e0829dab7e82",
+  "37a054ba3977ac6a",
+  "76644a4e1f6ea066",
+  "c124da730a14a32c",
+  "964664fd0ea4eb7f",
+  "1d45e193d4e7b7a4",
+  "a944e93c74774ff1",
+  "4cb84377eca7b99e",
+  "1df4958b3cddd83a",
+  "6889165c23e941f2",
+  "951e274099528cbe",
+  "17ea67e0716827dc",
+  "b75aac74efaf572e",
+  "5024aca9a45a2447",
+  "b3c717a73f6082a9",
+  "9f99f40b0f6ea910",
+  "bbb137df8e0dc3b8",
+  "8555dc3905cf5148",
+  "c142f24933392510",
+  "20f6adeaf5dc7992",
+  "0dc9e71824812f79",
+  "10ec133ec528c0fe",
+  "ced0a4044291ca57",
+  "e55caeca4adb9ea4",
+  "e768dfebcb100cec",
+  "b383ba95f67644a3",
+  "9273b7177ed667c1",
+  "8574e77794be3c11",
+  "2b24be12b99c88dd",
+  "56da6345cb241c17",
+  "3a5f262c2944cc98",
+  "390c47d7e57e9c4d",
+  "c894e96ef766d9e5",
+  "312e918f86573ef7",
+  "b602413a9906a83e",
+  "d2fac2d90f839eed",
+  "031236404bb621cf",
+  "dc2b06ebcdc950d6",
+  "1e838b0ee95d00cf",
+  "02153d6634553d9d",
+  "02e45d5ab46a50e5"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 626,
+  "checked": 500,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fgov.uk%2Falerts&data=05%7C02%7CCommunications%40walsall.gov.uk%7C031c388a2e72432ab7bf08ddea06bb82%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638924036852909451%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8VFogWWy6qx9f2AzimuPV4K%2FvGpZ%2BSj%2BlJxzHD%2FX1Hg%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/uks-emergency-alert-system"
+    ]
+   },
+   {
+    "url": "http://www.gov.uk/government/organisations/department-for-communities-and-local-government/series/household-projections",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "http://blackcountrycorestrategy.dudley.gov.uk/t4/p1/c/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "http://blackcountrycorestrategy.dudley.gov.uk/t4/p1/f/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "https://www.yumpu.com/en/document/read/38219507/efw-development-guidance-wrap",
+    "status": 410,
+    "reason": "HTTP 410",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "http://www.bgs.ac.uk/mineralsuk/planning/legislation/home.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "http://www.gov.uk/government/publications/west-midlands-aggregates-working-party-annual-report-2009",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   },
+   {
+    "url": "http://www.bgs.ac.uk/mineralsuk/planning/mineralPlanningFactsheets.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/planning-and-building-control/planning-policy/current-planning-policy/site-allocation-document-0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "performance-resources": 10,
+  "alfa": 29,
+  "standards": 29,
+  "plain-language": 19,
+  "lighthouse": 6,
+  "tech": 4,
+  "security": 5,
+  "sustainability": 2,
+  "deprecated-html": 4,
+  "public-interest": 4,
+  "third-party": 6
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T16:05:46.838Z"
+}
