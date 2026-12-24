@@ -1,0 +1,144 @@
+{
+ "runId": "2026-12-24T11-46-50-463Z-623f9d",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T11:46:52.697Z",
+ "scanned": [
+  "e1065752899c8422",
+  "e1f2fff3168c0b90",
+  "2ae8d022de9efb6f",
+  "3acd0a70a6389679",
+  "526f3aea90cb0ff5",
+  "4f9acce74ffab74d",
+  "6ed8cd43da43cd73",
+  "5f497fe700cbb73f",
+  "f4dabffa4129e872",
+  "3937d2aba713170b",
+  "4f136d28bf137ffa",
+  "1024311ec27f489a",
+  "b01f8ac43cc80d10",
+  "053e6a77b7314db8",
+  "6c4cc97f039ea515",
+  "243051173f04db33",
+  "b5648bb1966f8360",
+  "3b2e4e394bbc6145",
+  "c6288128b63504b3",
+  "1d259387fb0690b6",
+  "0673df90ce1ac244",
+  "40e189c1b6472fa3",
+  "534dafb662a75220",
+  "2d90f15fdd5eda6f",
+  "4966ece2b3fc922b",
+  "8f66454299ae7f09",
+  "d199003a37231ce9",
+  "bc6dfec253cc4acf",
+  "d5c86164077f26e7",
+  "1209baa99bc893ad",
+  "83247d0ae41264af",
+  "1a8070310c725166",
+  "15e7836e99879bee",
+  "a2a689d4aa8d7ddb",
+  "94cabad2534439a0",
+  "b2d7cfb56c447b47",
+  "4baa0770f698e60d",
+  "1633f5997c1998ee",
+  "33cb4aed4d6a818d",
+  "8912ce6241672c8b",
+  "edbac4e501f6b318",
+  "93aa2eeb6c1a3d72",
+  "5c2c32f6a67e247a",
+  "438af36b25bed7c3",
+  "677438c02266c5bd",
+  "7bfd8775d2b37df1",
+  "a064020d1c0bf371",
+  "860ebe7046c09ae4",
+  "e42c0e1556476a3c",
+  "0638dd1eb4f85204"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 191,
+  "checked": 191,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.darlastonallactive.co.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/darlaston-all-active-community-shop"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 9,
+  "axe": 48,
+  "alfa": 24,
+  "plain-language": 26,
+  "resources": 48,
+  "images": 48,
+  "standards": 27,
+  "link-check": 48,
+  "public-interest": 7,
+  "deprecated-html": 6,
+  "third-party": 9,
+  "sustainability": 4,
+  "lighthouse": 5,
+  "tech": 3,
+  "security": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T12:00:33.944Z"
+}
