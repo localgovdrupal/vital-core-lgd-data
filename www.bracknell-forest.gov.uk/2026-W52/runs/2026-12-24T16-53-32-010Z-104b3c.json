@@ -1,0 +1,195 @@
+{
+ "runId": "2026-12-24T16-53-32-010Z-104b3c",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T16:53:32.516Z",
+ "scanned": [
+  "583bfdd05d1343be",
+  "53ae39bf21ac7f5f",
+  "ed713e3a988850eb",
+  "da77abb84e058d22",
+  "3fc5651f7e33b958",
+  "9f39dc5548f7290a",
+  "a3327ca0f1a1e351",
+  "e486535447d126ba",
+  "6e74a744b7aec5b7",
+  "12e2e85f7106482d",
+  "92c49e44c4b36e39",
+  "5893a9b9c92faec0",
+  "f26231ae23513936",
+  "888ccb6ea4b80374",
+  "6a2d38c768b51b61",
+  "cc521d57add3da42",
+  "3e2db1a3cd4be34a",
+  "d8c566f1729a74bb",
+  "4083a71032bba51c",
+  "eac40bb3aa17e26a",
+  "0eec4486c47fa3ee",
+  "ff43cf54db75db24",
+  "1fc75ea429a2f6c0",
+  "d6dedb0aec27faa4",
+  "c356e97fa2cd1e75",
+  "528ad01a3f7b7a67",
+  "0f188a2bd0cf4ad8",
+  "03273358007aedf5",
+  "29872e81ef36cee9",
+  "99adf50f2b41926e",
+  "3d585435e0dfd884",
+  "b58541d6e6432faa",
+  "9b467e77f725b069",
+  "caeae9739a6b8207",
+  "f813c186e28ec1a1",
+  "8bcbd2ffce4802ba",
+  "4b27f2b1bc7d76f5",
+  "2a503fa82c5d26f3",
+  "b7d91206e8b4932e",
+  "04f5795bd2069a03",
+  "354b2bd4dd46fe77",
+  "1fac72277e08633a",
+  "692e70f0304ba871",
+  "4f062545e9881aa5",
+  "3283da51b052bf34",
+  "21479c64f9cd4bc9",
+  "eaabb4287401d279",
+  "f4e28753790c6c24"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 461,
+  "checked": 461,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=9",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-autism-school-funding-confirmed",
+     "https://www.bracknell-forest.gov.uk/news/archive/202602",
+     "https://www.bracknell-forest.gov.uk/news?page=5",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/council-sanctuary-statement",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=1"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/e-card"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/dementia-support-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/top-10-practical-things-do"
+    ]
+   },
+   {
+    "url": "https://www.bfcmychoice.org.uk/content/Information/PeopleLeavingArmedForces",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   },
+   {
+    "url": "https://www.modctp.co.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/fostering-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/fostering-adoption-and-looked-after-children/bracknell-forest-fostering"
+    ]
+   },
+   {
+    "url": "https://www.crownwoodschool.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crown-wood-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 47,
+  "alfa": 25,
+  "plain-language": 21,
+  "resources": 47,
+  "images": 47,
+  "standards": 23,
+  "link-check": 47,
+  "third-party": 10,
+  "sustainability": 6,
+  "security": 4,
+  "public-interest": 9,
+  "tech": 4,
+  "deprecated-html": 4,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T16:59:32.183Z"
+}
