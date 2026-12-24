@@ -1,0 +1,149 @@
+{
+ "runId": "2026-12-24T12-48-23-840Z-167096",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T12:48:24.496Z",
+ "scanned": [
+  "1fb4672a681253d5",
+  "e8c132834a515786",
+  "ab0f6d0c1820b4c4",
+  "f524eccaf42bae63",
+  "90242dc0d0134eb7",
+  "597e49280f381251",
+  "e7fd2542a637ee30",
+  "c7489e873d659ab8",
+  "cfeac5095f36852e",
+  "f02363d873b285ef",
+  "5bd7d953c2d460ca",
+  "8f64375bf41d55ed",
+  "b7873d1f660a5ced",
+  "bc78f6ccdf9192f4",
+  "92588c89bd2e2f0a",
+  "b52a134471cd5e3a",
+  "36b39d8fc655cc70",
+  "c86b3468115c3b84",
+  "5872c40b1e197945",
+  "6876c4308b74ed74",
+  "1e32024e9b9d0b25",
+  "6d397bb10b45206c",
+  "9032ba32c14dc036",
+  "1b84ac45c5856c45",
+  "ed84a722455eb2d9",
+  "4dfadd681dffae76",
+  "8d009511545dfada",
+  "ed765517a2371abe",
+  "96565b9bc13d543b",
+  "293994c24b83fdb4",
+  "828cbb901fd6f61a",
+  "fbd7b104286a86db",
+  "06579954eb45daa4",
+  "a87558f313997ff6",
+  "249146553698395c",
+  "17d7782aeb84e120",
+  "86f5fdc53ef704b1",
+  "0dc5a52c1be38363",
+  "68e27e81d5f5cf48",
+  "d70feede6d6ef735",
+  "efd12254a08dbacf",
+  "2efb1c79399659e3",
+  "46052b0d1d2599c0",
+  "cfb8f96178e6e9ce",
+  "c6b314789d52e8e0",
+  "6008977445318f79",
+  "e46a943657ffa14b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 160,
+  "checked": 160,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsend.walsall.gov.uk%2F&data=05%7C02%7CCommunications%40walsall.gov.uk%7C5dd094c25e5f438f6a3a08dbfbd6b327%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638380671823271929%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=llfNjOyCRAYr1P2ge9XmiUt2WRUs7alCdDPNvkHs71E%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/council-launches-new-website-walsall-families-children-which-have-special-educational"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "resources": 46,
+  "images": 46,
+  "standards": 20,
+  "link-check": 46,
+  "alfa": 26,
+  "tech": 3,
+  "plain-language": 15,
+  "sustainability": 5,
+  "third-party": 13,
+  "security": 3,
+  "performance-resources": 4,
+  "lighthouse": 3,
+  "deprecated-html": 4,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T12:58:02.388Z"
+}
