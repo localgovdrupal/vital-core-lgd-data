@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-24T14-49-11-960Z-6a3748",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T14:49:12.592Z",
+ "scanned": [
+  "0e096e44d620f208",
+  "4e9e6b29bf598c80",
+  "bcfef4a7fe1b72d1",
+  "4645c9ef29cfecff",
+  "c5572fdcedcd04c4",
+  "ce9f57a1c67c9ab9",
+  "1e29bd903fb3229b",
+  "09c04784774fe4e2",
+  "e3960756e07d1288",
+  "f72384756fdb3adf",
+  "44d2c70c2f686c9f",
+  "7827ac65fc67ea70",
+  "dd3173029264f724",
+  "ad50d2412b84c4fb",
+  "2a439bdf6b0ed188",
+  "cdfc434fa212d99a",
+  "17d3553098ddedae",
+  "b1b14d75911671d8",
+  "91cd56ad3c8b2a5c",
+  "d4a512d8bc9c6643",
+  "d25f34e7be4c9900",
+  "ed3456d9b62f5bfc",
+  "bb1754f1950862af",
+  "b4d7ce190f60c959",
+  "c4342bffd319fda7",
+  "a22d540ab9f27401",
+  "0ad685dc319ca766",
+  "813a526258d37ddb",
+  "9082bf5ff003751d",
+  "e00eba71a07c4bec",
+  "38a4d88c750578f5",
+  "5dd049ba4046b343",
+  "788123aad2282aba",
+  "5fc8d72e91c9cc09",
+  "73c0b73fd2235598",
+  "8774b86dca48f15c",
+  "38e4c799c33ba69e",
+  "bf3c98dfc52fb31e",
+  "20b93f1daf553c78",
+  "4cd73a2102157508",
+  "e7db706ecce796c6",
+  "49f2635528e7b3e0",
+  "0b321ac91d645b25",
+  "b5238ed29e11fec0",
+  "3390ef1d7d070125",
+  "f74144a1b7e80594",
+  "da8b841082ffba1e",
+  "2ba2f7e5a625ad72"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 195,
+  "checked": 195,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://myaccount.walsall.gov.uk/bulky-waste/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/bins/find-household-waste-recycling-centres-tips"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 20,
+  "deprecated-html": 5,
+  "resources": 48,
+  "images": 48,
+  "standards": 18,
+  "link-check": 48,
+  "plain-language": 20,
+  "lighthouse": 6,
+  "performance-resources": 11,
+  "sustainability": 5,
+  "tech": 6,
+  "security": 6,
+  "public-interest": 5,
+  "third-party": 11
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T15:00:14.330Z"
+}
