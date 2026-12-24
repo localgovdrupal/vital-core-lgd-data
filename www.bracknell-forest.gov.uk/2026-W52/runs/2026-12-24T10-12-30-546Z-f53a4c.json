@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-24T10-12-30-546Z-f53a4c",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-24T10:12:31.115Z",
+ "scanned": [
+  "d50dcb4e3ac2475d",
+  "1a9c69c43c22f94e",
+  "b5ee326b7f882654",
+  "0407c29cb40aa526",
+  "d5a2b245ccaaba1f",
+  "958478c37aafa539",
+  "1224bce1c057c0f2",
+  "c24c807e209fcdc2",
+  "ca5a580b84da3c61",
+  "2349325c34fd70ae",
+  "869e7cc0c857ccd3",
+  "a5598eb9cd1ae235",
+  "8267ea48f0402857",
+  "841b0b8075aa3715",
+  "6a9b40bc11ce596c",
+  "cce902094b7a6a2b",
+  "e639183f31ca5ef0",
+  "683a07e4ac136f22",
+  "0cffbd624f4dcdc2",
+  "b3616eaea799361e",
+  "71ed2b00a8e4ca7b",
+  "8eb638d49a182560",
+  "b6d3e05c1f7b9665",
+  "a256bd5e2b106244",
+  "55d82b1b48100f7e",
+  "f2824214ca5d64c6",
+  "0842fe694c3b694c",
+  "dd20da59425045a1",
+  "61faad969e309779",
+  "a8ef9f12739bfd2f",
+  "c9ed5ccec605042e",
+  "c57b8a1d6d9b78e2",
+  "0cf35f61cd31ed10",
+  "7860b8041e6063f0",
+  "9c7e8df2c131b962",
+  "0b0fa07e6f042f0b",
+  "ffc17c8165e7fd70",
+  "753cb40a60012f9f",
+  "b6ee8dea2b46ad6f",
+  "f9e3c31c111789dd",
+  "577fd6797d7d45c6",
+  "64be9ccd4d565e80",
+  "be89bb1c2b4598b7",
+  "64a19fe859bb694b",
+  "8e51485e52e96e87",
+  "18b8ca0b3aa9f878",
+  "b5dfbad011f17c02",
+  "128c7547efbaf288",
+  "e1a0c64eb658676d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 449,
+  "checked": 449,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/bridgewell-opening-celebration"
+    ]
+   },
+   {
+    "url": "https://www.birchhillprimaryschool.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/birch-hill-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 8,
+  "performance-resources": 15,
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "third-party": 10,
+  "lighthouse": 3,
+  "link-check": 49,
+  "alfa": 19,
+  "plain-language": 29,
+  "security": 8,
+  "public-interest": 6,
+  "standards": 25,
+  "deprecated-html": 7,
+  "tech": 8
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-24T10:18:38.303Z"
+}
