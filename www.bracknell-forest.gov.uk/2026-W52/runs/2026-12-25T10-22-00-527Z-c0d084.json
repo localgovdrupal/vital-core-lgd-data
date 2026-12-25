@@ -1,0 +1,167 @@
+{
+ "runId": "2026-12-25T10-22-00-527Z-c0d084",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T10:22:02.813Z",
+ "scanned": [
+  "39240bf12375cf6e",
+  "d27ec3e28fa12739",
+  "38b7cb43a547c71a",
+  "1c601dd3d27be797",
+  "fe11c6c5004ba198",
+  "f0737e149e0227de",
+  "1a3082fb0d2259cb",
+  "9a80c1d2795f8764",
+  "229b097556f4a2cc",
+  "139f35485d8ea32f",
+  "670b2af53d5bd95a",
+  "3f92ee48a080a1c7",
+  "a4c473ad6e5bdd0f",
+  "88732a21b15a0d86",
+  "97256144a9585696",
+  "77ebfc312f22b97b",
+  "47837c839387b23b",
+  "53a2b49f90811f6e",
+  "5a976a922206ce97",
+  "615032c291952ef1",
+  "c80f329f514225f1",
+  "1b195a31f4fd3ad0",
+  "79a8c6e1cfe372ec",
+  "c8326de2d7f3e828",
+  "12a48a59e72b5ebd",
+  "4fe232bd0d4f2825",
+  "6b9625217c794006",
+  "1883ff6d897523ea",
+  "161a5f36c42a0f18",
+  "0c22069418f99ce1",
+  "ac48acf88579a753",
+  "e76fbb14491f0ca2",
+  "1e106ccde7de952f",
+  "70838c83a6ed9307",
+  "9539792982c47987",
+  "1df20182b7497c3c",
+  "75314a925c2ed8e6",
+  "baf91bc3f024594c",
+  "74383667e02526a8",
+  "840a87ca01126806",
+  "4f3f7df679f97571",
+  "81250b1f867b21ee",
+  "2a1f688eae5c6f83",
+  "673c920b29b9d27d",
+  "0e804797e83f97b2",
+  "2831d7ab6c667939",
+  "adafd6b3526f0033",
+  "644dc7263b908b72",
+  "3862462ece5db285"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 458,
+  "checked": 458,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.modctp.co.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/recruitment-policies"
+    ]
+   },
+   {
+    "url": "https://www.hawthornacademy.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/schools-and-learning/schools/schools-directory/hawthorn-academy"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.strongertogether.community%2F&data=05%7C02%7CCommunications.Marketing%40Bracknell-Forest.gov.uk%7Cc142b5bb51644b910f7c08df1fc911eb%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639264620613401834%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBR%2F32dEty%2FUo8N8n8WDXthAocf7JdpxJNxpMuspX9k%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 26,
+  "plain-language": 24,
+  "resources": 48,
+  "images": 48,
+  "standards": 28,
+  "lighthouse": 4,
+  "link-check": 48,
+  "tech": 7,
+  "third-party": 13,
+  "security": 3,
+  "performance-resources": 11,
+  "sustainability": 4,
+  "deprecated-html": 5,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T10:28:33.922Z"
+}
