@@ -1,0 +1,169 @@
+{
+ "runId": "2026-12-25T15-56-39-306Z-7f01d4",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T15:56:39.622Z",
+ "scanned": [
+  "9cef33737bb92767",
+  "f936dd102719a86e",
+  "fcd4e3d39b140931",
+  "440ef05287a457ae",
+  "968990756c668986",
+  "baf733007ea498b5",
+  "6d4b706aeda75795",
+  "2471d85dafdbbfe2",
+  "52339f35f21852ad",
+  "77ba5cd284df85db",
+  "49b12c2c1c750194",
+  "216569b3f2d66149",
+  "008a9600f4819561",
+  "f7ca1ede36a9f5ca",
+  "a9b5167169a850da",
+  "43ab14001767ea11",
+  "2961af90e44f9bd1",
+  "f3f8f229dba5f965",
+  "62b5e47440317b7f",
+  "7e260c9875fb4e38",
+  "b265a26788710443",
+  "2505977e482196af",
+  "d976120422330199",
+  "729048f05aa6a7e6",
+  "964033bb73d5e021",
+  "4821a45f1b563f19",
+  "9de37bb8f59dabab",
+  "64db19e675878965",
+  "3d3bf85893460276",
+  "594acb563c9838e1",
+  "57334d966bf45b57",
+  "148946360770fc4e",
+  "9f1fd77f0fcac259",
+  "0af5547f3b7a7b7c",
+  "225209d12a83346d",
+  "cd72eb66c530dac8",
+  "64abf1ac36d45851",
+  "39c6740329b7d528",
+  "c6c8ec6a987de36c",
+  "6ee0ac9593118531",
+  "5846434f7d198ab1",
+  "7cdb6179a027126f",
+  "786f20729a5fb9cc",
+  "2539f68556876ac1",
+  "273d4f0aa583034f",
+  "3ebd550451d42c30",
+  "485d9620bbeef463",
+  "69a3ac6984a544fa",
+  "83ce815b46cc9404",
+  "b45bf93dd8be629a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 546,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.foodafactoflife.org.uk/recipes/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/holiday-activities-and-food-programme"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=10",
+     "https://www.bracknell-forest.gov.uk/news/promote-your-organisation-bracknell-forest-residents"
+    ]
+   },
+   {
+    "url": "https://wokingham.spydus.co.uk/cgi-bin/spydus.exe/ENQ/OPAC/GENENQ/?LOCX=WOK",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/youth-employment-hub"
+    ]
+   },
+   {
+    "url": "https://brakenhale.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/brakenhale-academy"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 23,
+  "resources": 49,
+  "images": 49,
+  "public-interest": 8,
+  "link-check": 49,
+  "performance-resources": 8,
+  "plain-language": 22,
+  "standards": 24,
+  "sustainability": 4,
+  "deprecated-html": 7,
+  "security": 8,
+  "third-party": 13,
+  "lighthouse": 5,
+  "tech": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T16:03:48.808Z"
+}
