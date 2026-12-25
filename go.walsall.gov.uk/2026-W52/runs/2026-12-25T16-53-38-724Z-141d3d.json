@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-25T16-53-38-724Z-141d3d",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T16:53:41.175Z",
+ "scanned": [
+  "477e9dd5c24a5955",
+  "11081b557e3ca170",
+  "4fbc291905f4156e",
+  "2fbdb734f0f84d7c",
+  "5f1926a2cf3d93ae",
+  "729cb5460c8ca608",
+  "5206da2519fc3b23",
+  "0a0fc4b15bd3beec",
+  "edb99350826c60ca",
+  "9a1d9d3ea9e95e5d",
+  "09368f3696fa01f0",
+  "ec6159025dee2224",
+  "6fdefeb4020ac523",
+  "0e35d4e49a9b56ea",
+  "d8bbb9f1c4a23c73",
+  "874a4209d232353d",
+  "b3d5282e7da2ea4b",
+  "595e6ccb657238e1",
+  "83f71603b87a6e27",
+  "109d0257043e3ee5",
+  "614d5688350c5064",
+  "33fb4cb509fabb91",
+  "d0275df98f0c5964",
+  "0dd4592c50a42c91",
+  "fbd043cf48f38e7c",
+  "c84fbd5c0d8d5664",
+  "6552e5ec736618a9",
+  "d1ff9458644de275",
+  "a3f1446f62f785f2",
+  "ee9a0da5eeb8d7b3",
+  "172864f8cd6a5910",
+  "250965a4c6a5ce95",
+  "2a0569f1d9f0d41f",
+  "364482e624eb73e2",
+  "77e9e6969f93e746",
+  "0dd9e71111abd1f0",
+  "f32767fd0aa2f7ac",
+  "9a188867d3051f0e",
+  "2b058c01157b338f",
+  "2878a45284d683dd",
+  "4f328be72aed4b23",
+  "524ab3a133ec951d",
+  "6c5e09c73722bb86",
+  "b8d8805e714233a6",
+  "082e19784d6d278b",
+  "ed1a4df7a7ea9ee8",
+  "f9c2d9c72d38f696",
+  "bd02a7aebe41e7eb",
+  "f9c82e2f5effe0a4"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 353,
+  "checked": 353,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://data.gov.uk/terms",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/your-council/open-data/using-our-data"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/your-council/decision-making-in-walsall-borough/bcta/blank",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/your-council/decision-making-in-walsall-borough/bcta/black-country-esf-community-grants-2019-2023-1"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 28,
+  "resources": 49,
+  "images": 49,
+  "standards": 22,
+  "third-party": 12,
+  "link-check": 49,
+  "deprecated-html": 5,
+  "lighthouse": 8,
+  "sustainability": 5,
+  "alfa": 22,
+  "tech": 6,
+  "performance-resources": 9,
+  "public-interest": 3,
+  "security": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T17:09:29.144Z"
+}
