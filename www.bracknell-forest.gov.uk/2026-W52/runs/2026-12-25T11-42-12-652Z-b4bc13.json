@@ -1,0 +1,154 @@
+{
+ "runId": "2026-12-25T11-42-12-652Z-b4bc13",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T11:42:15.062Z",
+ "scanned": [
+  "e46baa4cc6917722",
+  "050d5591ece02b1e",
+  "c8757e86aae8a419",
+  "c3b9f17f3db4ad1f",
+  "646f979b9ed49e6b",
+  "40c6abf877d0f5e7",
+  "d8c043d76aaaf02e",
+  "6bfe2c7324fff5e9",
+  "d402ec3f24924120",
+  "0cc249fd460d79cf",
+  "3504ce17b953f275",
+  "9349d1589fb1009d",
+  "e1088012fb0fd787",
+  "9e750b433c320a4c",
+  "0f28f508e42cb432",
+  "64e7eae1bd06a25d",
+  "e00814d4d05723be",
+  "bbb327272d4bff09",
+  "acd0b79ec997d07f",
+  "189f88528dac0c84",
+  "55db945037d981ba",
+  "2c8e59de224ebd18",
+  "79a088497fe0947a",
+  "5964f1a01982f026",
+  "c46dae319b0a6a86",
+  "a16bdb50ab7413a6",
+  "86e0dc41a6aed930",
+  "7f0df1bdbfe2602b",
+  "cbf3a24ad8773667",
+  "11e7219905f9d309",
+  "aa8875de5214bbd5",
+  "3e8fe9363930250e",
+  "c3d5a2b8771062dc",
+  "b144e60c95b9196a",
+  "e3e5c1d50ac0e606",
+  "2868a3317c9ad496",
+  "7d567b49baa90d85",
+  "e6cf8a6ba2048e53",
+  "f1ba7f6d9b3c8ba3",
+  "f7adc5d868104bfc",
+  "b9019a8134fe4b7a",
+  "d6fd146125d27486",
+  "ca2ec5af66cfebf0",
+  "6ba8d617988053e6",
+  "8b4cd67b179a04b9",
+  "7873764d7624373f",
+  "b3dd1048dbeb6276",
+  "f62d2f21f521f626",
+  "4f3972934fa94d52",
+  "ba0bf55925600f72"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 511,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/frances-orourke-confirmed-bracknell-forest-council-chief-executive",
+     "https://www.bracknell-forest.gov.uk/news",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/annual-public-health-report"
+    ]
+   },
+   {
+    "url": "http://www.tverc.org/cms/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/wildlife-and-biodiversity"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 29,
+  "resources": 49,
+  "images": 49,
+  "third-party": 12,
+  "link-check": 49,
+  "performance-resources": 12,
+  "standards": 24,
+  "plain-language": 26,
+  "sustainability": 9,
+  "lighthouse": 3,
+  "deprecated-html": 6,
+  "tech": 7,
+  "security": 2,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T11:48:37.115Z"
+}
