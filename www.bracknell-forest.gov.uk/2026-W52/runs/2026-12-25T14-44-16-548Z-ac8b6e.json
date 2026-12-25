@@ -1,0 +1,153 @@
+{
+ "runId": "2026-12-25T14-44-16-548Z-ac8b6e",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T14:44:16.991Z",
+ "scanned": [
+  "f32bc13e32bbdaba",
+  "de5811a1738b8361",
+  "971a57ebe10b8514",
+  "7cc4ab48ec50d5e9",
+  "5f0829f1d75a190e",
+  "14493e41ab3c24d9",
+  "d64dd9c290ca7971",
+  "dbc98ee42118e159",
+  "d256e5f444d68074",
+  "c00eb989102a6358",
+  "324d7dbc3a958634",
+  "7e676a5dabb14db0",
+  "7b41824f80446a7d",
+  "927e9344eb057c3e",
+  "ba2df287894a586d",
+  "fc053abf30c1adc5",
+  "39668073e983b02b",
+  "aef5f2464be95ffb",
+  "a1c5c59b104936c8",
+  "7f8a301abca90451",
+  "7c57916dddecb952",
+  "cf30df5dc97a0eb3",
+  "5f6908b82cd72108",
+  "1c6c78c8947ff4b4",
+  "2d80659e4fe6eaf8",
+  "0d1381558a85b80b",
+  "837eb7309709beea",
+  "c20f33028a6d3ca7",
+  "904014ca89584c79",
+  "69ee32378bc020e5",
+  "301a3f5bbfad1079",
+  "77363c764a201678",
+  "b192daca929bdcce",
+  "f5be8c1a09ba4b8a",
+  "0f1722859ae66f5b",
+  "40faafc5326fe534",
+  "1245ad48566eb71c",
+  "624286bed8c46fc3",
+  "2b581fe12e4835fa",
+  "e56e009278614e0f",
+  "381c511c4805a0f0",
+  "01e81aaf8b35a634",
+  "e107479cc3027b05",
+  "042995e0b86cc202",
+  "f2c452e494402d95",
+  "5ec1190c2c13b72d",
+  "b54885a6122ab6f4",
+  "06d015c232374172",
+  "7b0ae240744d72c6",
+  "2900958cb3542f5c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 449,
+  "checked": 449,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/11/councils-computer-systems-returning-normal",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes"
+    ]
+   },
+   {
+    "url": "https://www.tes.com/institute/courses/straight-teaching",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/routes-teaching"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 27,
+  "plain-language": 27,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "link-check": 50,
+  "tech": 8,
+  "deprecated-html": 7,
+  "security": 9,
+  "public-interest": 2,
+  "third-party": 13,
+  "performance-resources": 9,
+  "sustainability": 4,
+  "lighthouse": 7
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T14:51:31.749Z"
+}
