@@ -1,0 +1,180 @@
+{
+ "runId": "2026-12-25T16-53-48-022Z-a9e6fb",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T16:53:48.557Z",
+ "scanned": [
+  "0ed34027b5c0e775",
+  "295453e01bf4fcc1",
+  "a6a3fca12054eaeb",
+  "85b5f586e762b6c2",
+  "acc4a5953e1ebdb9",
+  "9897118aa9f23b3c",
+  "74a06e62a1578fcd",
+  "fed7aef736122c25",
+  "c82e71a4aaaefcbc",
+  "c32fc4a9e51dfb43",
+  "127a1f2718d8c94d",
+  "8ffcca2430c7cf7a",
+  "a9abfd67bbd3b2b5",
+  "9d8ac7d7e358ddc3",
+  "1821efa774a4adc2",
+  "da9fa96c695f251d",
+  "0eed1a9282169798",
+  "3b4621a0f469b1d0",
+  "b1c483df7640a084",
+  "d8ae5dbf6342bb1a",
+  "597ca8c305cad8b4",
+  "a9b1c2776330b40e",
+  "876d8153b407922e",
+  "2518adcc2898b694",
+  "60f4821f31a2b72e",
+  "ad1599d7a412fcab",
+  "85878d080da4b5e8",
+  "08fa528257b582ba",
+  "35a2b84b667c117f",
+  "63cfefa610cbc64a",
+  "ebac64063f344519",
+  "2a6089d1355bbd52",
+  "8ca6e3c39636e9ec",
+  "97140a6fb73cdcb4",
+  "3fe25331501ca0a9",
+  "b3a1f635e8591c37",
+  "eeb56003cd40986c",
+  "001537c7fc222ac6",
+  "53bf47f2b77986bc",
+  "b43e52623ed47862",
+  "806585bde00e6e09",
+  "f921cb4f2e4d27f2",
+  "02b75b68431e0472",
+  "d3dda921e977b5df",
+  "dada7ccea283c48f",
+  "7a4499c689d1edb9",
+  "4ad4227392264154",
+  "bce88c1bca3204c4",
+  "a751ae85cbab7167"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 466,
+  "checked": 466,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/major-investment-expand-local-send-provision",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/st-josephs-catholic-primary-school-receives-eco-rewards-award",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/resignation-2-councillors-cabinet-roles",
+     "https://www.bracknell-forest.gov.uk/news/archive/202603?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/construction-work-begins-warfield-community-hub"
+    ]
+   },
+   {
+    "url": "https://strongertogether.community/?i=1",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/physical-activity-sport-and-leisure-forum"
+    ]
+   },
+   {
+    "url": "https://www.st-michaels-school.org/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/schools-and-learning/schools/schools-directory/st-michaels-sandhurst-ce-primary-school"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/p44-rccee407",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/community-learning"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/disabled-persons-bus-pass"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "alfa": 23,
+  "plain-language": 26,
+  "standards": 23,
+  "tech": 5,
+  "lighthouse": 4,
+  "security": 5,
+  "deprecated-html": 3,
+  "public-interest": 5,
+  "sustainability": 3,
+  "third-party": 10
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T16:59:55.121Z"
+}
