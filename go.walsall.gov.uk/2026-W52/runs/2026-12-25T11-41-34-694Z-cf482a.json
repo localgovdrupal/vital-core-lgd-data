@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-25T11-41-34-694Z-cf482a",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-25T11:41:36.072Z",
+ "scanned": [
+  "72e053f666c2e28f",
+  "12da93eefa93ebb6",
+  "5c56c7e982b9f878",
+  "bb7be7dff658a6c5",
+  "f29c92a4eeebc1d2",
+  "f31d0a0ba65e54b1",
+  "68b04c989dec9195",
+  "6fc2e90c7c166f32",
+  "e93d26f758097f99",
+  "f262dd3cbaf6bda6",
+  "90392ecbb300c772",
+  "d9c211a595de2459",
+  "7983fffd631b73a5",
+  "5b80a82652427f9b",
+  "6c6be28640f04875",
+  "d713f4ed59d25412",
+  "d8f66190d27158f1",
+  "04504dbc52585a9c",
+  "cc1cfd8c4d234191",
+  "7ed4e46c6183fa4f",
+  "d7ded2e108e9b6b0",
+  "ed7a0748c355d0a4",
+  "f8e3abd1cfdfb9d3",
+  "a44c0ebf75906546",
+  "6fc4eb7d5ff39b13",
+  "2a6c4026b1a99eaa",
+  "04ac07a0d21099ab",
+  "bf3ffe6e3b45a20f",
+  "9e2260bd66c47ec7",
+  "a7b90e2cb43d101b",
+  "5173392cce224208",
+  "30f643cb59b52828",
+  "29e69e3a4f99c041",
+  "cda7bb17a9b1c77d",
+  "77ae3c5f06f380dc",
+  "cb1ef0f340cd207f",
+  "289863e33b09e889",
+  "f97fc2b66ff25442",
+  "cc9b5a8dec646d74",
+  "b6ab4228ca70f2d1",
+  "0fb20a9f9a5aa6f6",
+  "8046d2d22cc08dbe",
+  "a25e04344aaf11a7",
+  "47ec0d6ca1a7160d",
+  "7a2202fe0efc8574",
+  "ed9e854ad5c92a3b",
+  "e5bb1a30f247365b",
+  "74fb12e28303248a"
+ ],
+ "errors": [
+  {
+   "pageId": "e6faeb9ed333ae02",
+   "url": "https://go.walsall.gov.uk/publications/adult-social-care-contributions-policy/adult-social-care-contributions-policy-2024/7",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/publications/adult-social-care-contributions-policy/adult-social-care-contributions-policy-2024/7\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 245,
+  "checked": 245,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbww.maximusuk.co.uk%2F&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7C15e90e8923d4494cf3fc08df51606b9c%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639319146967482075%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=hU3%2FQKDWLoQrGhqmlVoNxDd8NSQx3mOX%2Bc6VtwUSnlo%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/2026/walsall-shops-urged-prepare-major-changes-tobacco-sales-laws"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapp.quitwithbella.com%2Fauth%2Flogin&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7C15e90e8923d4494cf3fc08df51606b9c%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639319146967502487%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=1Rx2T3s7FY99Aik8Eg1vhquOlTlNjfid9QQcdAU8jhw%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/2026/walsall-shops-urged-prepare-major-changes-tobacco-sales-laws"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 47,
+  "alfa": 27,
+  "resources": 47,
+  "images": 47,
+  "standards": 17,
+  "security": 8,
+  "link-check": 47,
+  "deprecated-html": 5,
+  "third-party": 13,
+  "sustainability": 3,
+  "plain-language": 20,
+  "tech": 5,
+  "lighthouse": 4,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-25T11:55:23.952Z"
+}
