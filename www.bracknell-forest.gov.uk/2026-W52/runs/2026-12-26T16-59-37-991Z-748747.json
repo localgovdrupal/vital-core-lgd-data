@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-26T16-59-37-991Z-748747",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T16:59:38.456Z",
+ "scanned": [
+  "3784004e96fe9c21",
+  "6834312081e97730",
+  "d641b488f9c459d8",
+  "68f6aa56aeb52ca5",
+  "1b30ab47417e3990",
+  "e8f53f667cb58c1b",
+  "43bc159f38c95f31",
+  "ffd658284cfdb0d9",
+  "2bdffccf4f44e202",
+  "caae1d2cdc52fd1c",
+  "85c08aebb23c6731",
+  "03238e40b910814f",
+  "789f4bbab36599c2",
+  "76bde4e51c32173b",
+  "b8c532f619d65ef7",
+  "29cd852634cec531",
+  "296a5bf41ff32f62",
+  "9d3785feebff8e31",
+  "560089e5388e65b9",
+  "63966bd35b828cdc",
+  "bd5f35b3ff78cfd6",
+  "b4f4b56db1926d6a",
+  "f2d8e3cbe3888370",
+  "b27d5224ce3e6ffd",
+  "89c36b436c84510c",
+  "d2a7f7d171bcea3d",
+  "ed500d48ebeee737",
+  "ebc431ae78a92e95",
+  "a108eb55ada42b79",
+  "9ad26b62620657dc",
+  "db009ef65e33c0c0",
+  "364e9212d1d3837d",
+  "f3d27cb3280a6979",
+  "7c35664d96a16f53",
+  "d2f6d06213dcaf3e",
+  "9f2bf184fea11c2c",
+  "1e275cb900cdb9d7",
+  "7a7185eb2c74d2d7",
+  "04c329ddfa0d8397",
+  "2f1760e35e51b9cc",
+  "6a71ec3b07f1902d",
+  "cb4d635e4324dacd",
+  "ceb8e99c0be3da58",
+  "b2dd05a44a509a1e",
+  "2ce6b571383aeaa0",
+  "21a6e384ff0cf4b8",
+  "beade0dcb89973b4",
+  "87eadadd6c448409",
+  "cab951405af0f685",
+  "925c06ee2991e1e6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 443,
+  "checked": 443,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/04/sentencing-former-mayor-and-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news?page=1",
+     "https://www.bracknell-forest.gov.uk/news?page=7",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/memory-and-wellbeing-festival-dementia-action-week",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/bracknell-forest-council-awarded-asb-pledge"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update/2024-update-quarter-1"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 27,
+  "plain-language": 24,
+  "resources": 50,
+  "images": 50,
+  "public-interest": 4,
+  "third-party": 10,
+  "link-check": 50,
+  "sustainability": 9,
+  "performance-resources": 14,
+  "security": 4,
+  "standards": 23,
+  "tech": 3,
+  "lighthouse": 4,
+  "deprecated-html": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T17:06:10.010Z"
+}
