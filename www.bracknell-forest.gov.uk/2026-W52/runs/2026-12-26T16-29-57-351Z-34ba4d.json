@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-26T16-29-57-351Z-34ba4d",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T16:29:57.865Z",
+ "scanned": [
+  "6f9d1181e4259496",
+  "32b6f1140b053cd3",
+  "05bfd66c1ab5b92c",
+  "099103429c57cd4f",
+  "e231a5f4ef353b38",
+  "19b5c9eac6e92733",
+  "27f0a5d8c01325d2",
+  "8fad4ec6f90c3da4",
+  "bd0839e6ff8edddc",
+  "785d215bcd0c25a7",
+  "435abd15214ba52d",
+  "2f760cf84b79ed91",
+  "4377d818790c4863",
+  "62bdbc142d65342c",
+  "c19271c3d0972bd0",
+  "09f303fa61b1e4e1",
+  "dd1fa9d0bc03eb5f",
+  "fdb22197491ba680",
+  "48e6f5e154b03a88",
+  "4004bc517dcc7280",
+  "98d3d729dab91885",
+  "0cc43615a5b5ee8e",
+  "257e358932aa8997",
+  "37d3d1bc2f4463c2",
+  "45632b866df56191",
+  "29fbe4b0e1e1c0bc",
+  "d223175b453ffe71",
+  "bf93ca0e7f9ede6e",
+  "4c4c1f2d8f9c4dc9",
+  "d8cb0629b0ebccf7",
+  "64d5a406218d94f0",
+  "df8e5ca871fdb24e",
+  "24568c02aa13488a",
+  "44388e35d1ac2cd4",
+  "8e4ae21c850ca056",
+  "b1feb9a7690f1c9c",
+  "58065dd6a568b3af",
+  "e667c868c99c32e9",
+  "88a7937217471c3b",
+  "e1a7fe99617a0804",
+  "93200fcaa16c8360",
+  "e1a009a08851ce63",
+  "8726eef7266e886b",
+  "31b244a8138572f7",
+  "4129bdd07130192b",
+  "a3a4df3142c05824",
+  "eb39772c0974e8ba",
+  "565009904e1363a6",
+  "bec1e2a36b979c55"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 458,
+  "checked": 458,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/our-freedom-then-and-now-national-photography-exhibition",
+     "https://www.bracknell-forest.gov.uk/news/2026/01/no-change-bracknell-forest-council-elections",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/bracknell-forest-celebrates-strong-year-progress",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/government-confirms-ps29m-high-needs-stability-grant-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/supporting-poppy-shop-and-poppy-appeal",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/celebrating-south-asian-heritage-month",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/refugee-week"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/weatherready",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 30,
+  "resources": 48,
+  "images": 48,
+  "third-party": 10,
+  "link-check": 48,
+  "alfa": 30,
+  "sustainability": 3,
+  "standards": 22,
+  "performance-resources": 11,
+  "security": 5,
+  "tech": 5,
+  "public-interest": 4,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T16:36:39.432Z"
+}
