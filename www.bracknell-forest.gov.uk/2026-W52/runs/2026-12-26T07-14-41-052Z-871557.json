@@ -1,0 +1,171 @@
+{
+ "runId": "2026-12-26T07-14-41-052Z-871557",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T07:14:41.440Z",
+ "scanned": [
+  "36d75666077fc6c5",
+  "9b2eec75dec739cd",
+  "5fbef5f596c178a5",
+  "04245a5a6b5220b2",
+  "e6d497dc57e353bf",
+  "c6e53552f14c54d5",
+  "c6a9bf6d674a63ee",
+  "3aefc852415118d1",
+  "561bbb68440ffa94",
+  "03eab6419d13f565",
+  "7e00b3a9c84b8ab2",
+  "7523340f5d53055f",
+  "a55d386ad8324527",
+  "0041cbce434f36ec",
+  "c7dbbeb5e508ca37",
+  "4b9e7fcb951d7e3a",
+  "fe2fc6972b9d3e06",
+  "954ee57ca06f0e11",
+  "8ded7f65fa098bb9",
+  "cf945cf7bfd02d9c",
+  "2d65a3a1e59bba06",
+  "f7ca0b5d8f513951",
+  "cc7cbb9077b66095",
+  "6ab4bc4baa1cb765",
+  "f098813cadf816ae",
+  "0446dd156db60600",
+  "bca01f6eb08dff31",
+  "e8c29fb44f0b115f",
+  "d41f0dfe6c96e3e5",
+  "16cf296c91604cb1",
+  "bd69a3436a138dfa",
+  "577bbb8035755950",
+  "bb8e93a1843f92e7",
+  "a3f6eb0a4ec32c9a",
+  "4a7fcd6a67971d0f",
+  "293c3869aa6ee428",
+  "def97a59a745653c",
+  "1f5ca2c466683352",
+  "2d47676f691a3ce7",
+  "bf57640106557db0",
+  "fe9cde23cd8c6fa0",
+  "554f912feef67bd3",
+  "2ba3892bd913e87b",
+  "cecbd7564ff73295",
+  "7a07be9afb28f1ab",
+  "437e4c1b958e6a79",
+  "7b389812c8326e07",
+  "cbd041e08df15add",
+  "f1b0799af3ad3458",
+  "79e5c96fcf3a2119"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 524,
+  "checked": 500,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/06/joint-update-recovery-daler-rowney-site-fire",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/right-place-every-child-strategy-approved",
+     "https://www.bracknell-forest.gov.uk/news?page=6",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/private-fostering"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.legislation.gov.uk%2Fuksi%2F2026%2F1094%2Fcontents%2Fmade&data=05%7C02%7CJustine.Curlis%40bracknell-forest.gov.uk%7C1f405efbe9884636592808df60dfe97a%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639336186947315866%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=8Zw46eRp9c3DGQM9fn%2F5D4FMCp4XHa8VTAU0hTAJqJA%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/building-control/building-regulations-charges"
+    ]
+   },
+   {
+    "url": "https://www.newscotlandhill.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/new-scotland-hill-primary-school"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/221753?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/primary-teacher-job-sharing"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 32,
+  "resources": 50,
+  "images": 50,
+  "standards": 24,
+  "link-check": 50,
+  "sustainability": 12,
+  "tech": 5,
+  "third-party": 11,
+  "public-interest": 8,
+  "security": 8,
+  "alfa": 27,
+  "performance-resources": 12,
+  "deprecated-html": 7,
+  "lighthouse": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T07:22:23.937Z"
+}
