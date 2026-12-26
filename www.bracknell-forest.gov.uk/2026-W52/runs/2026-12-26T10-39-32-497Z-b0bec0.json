@@ -1,0 +1,187 @@
+{
+ "runId": "2026-12-26T10-39-32-497Z-b0bec0",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T10:39:32.905Z",
+ "scanned": [
+  "88d4b5bceb236dd5",
+  "034e6b67665cb93a",
+  "54d256b2207bd55d",
+  "d310263e1803d2d0",
+  "4cb0266cefed5f45",
+  "2c27632692e566ca",
+  "6fa5456e8461151f",
+  "71df97ad3f9461fa",
+  "e00104f31c231ee4",
+  "7a3b4ed88bb6ebe6",
+  "07b38880e708af1a",
+  "f75f83e67c839d3d",
+  "6204cae97ed7b318",
+  "d330a6df301e9846",
+  "c0d5b0a2a171007b",
+  "492dcb01dd28a2ce",
+  "7ed3b583a936f263",
+  "05ffa90a77d30886",
+  "154cb34b1879f922",
+  "dbc0fc3e57fd8a1e",
+  "f91cd2d903def57e",
+  "8c7199161fbb7002",
+  "db869997377b42b7",
+  "c02f2b60fefc7bf6",
+  "e903f523ef551864",
+  "56677f28a6e72172",
+  "1bbad6230fca18b7",
+  "28fef2a3f7066697",
+  "9fd24d1b831bf2eb",
+  "34e257e1ab67ac4b",
+  "fedc7a74f71dde32",
+  "8c42758ac602925c",
+  "f4d3d8563f0f98b2",
+  "59785fadc159dbea",
+  "b7d3bd287411bef2",
+  "1b7d0dcd7f471c8f",
+  "c2963924179aea57",
+  "14d088a76532d44f",
+  "9e84ec17cde280e3",
+  "18e01fe43b304b71",
+  "97bb61c4af66ac6b",
+  "6a182b239712244d",
+  "4fa24d1ec3191ef0",
+  "1363d208fa4947cb",
+  "3cc533ee45cefb3f",
+  "c52a8aaad580d260",
+  "9c0bddc2bacc2a15",
+  "9782af08493f2433",
+  "edfa3c5aada6c52f",
+  "5c19bde0449ca319"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 583,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/09/chief-executive-leave-end-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/council-commended-providing-good-quality-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/tackling-climate-change-bracknell-forest",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/strong-start-2026"
+    ]
+   },
+   {
+    "url": "https://discovery.nationalarchives.gov.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "http://maps.nls.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://modern-slavery-statement-registry.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-and-diversity/modern-slavery-act-statement"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/bracknell-forest-for-business",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/climate-change-and-business"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 29,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "plain-language": 21,
+  "standards": 31,
+  "public-interest": 4,
+  "performance-resources": 14,
+  "sustainability": 3,
+  "tech": 2,
+  "third-party": 14,
+  "security": 3,
+  "deprecated-html": 1,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T10:46:28.419Z"
+}
