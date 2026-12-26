@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-26T14-26-32-226Z-28e761",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T14:26:34.530Z",
+ "scanned": [
+  "56457a244f24b95c",
+  "3d965565ca1b4756",
+  "884e8dbc21a23321",
+  "eec1c0e18df756fa",
+  "6e9b7996facda97a",
+  "72ded720dbc60806",
+  "0795e10b52db6bcd",
+  "5d82f8ce59ef4de3",
+  "e5c4c66699bcfa20",
+  "1328d8158414b21c",
+  "e6fd0494cb0eca76",
+  "f0edea73e1b64fb9",
+  "64c69ab92dc4cec2",
+  "a86c9ab2e716d7af",
+  "2c87a21ff208234e",
+  "1801f4e3c9e88c10",
+  "05a040cb5f219050",
+  "e9892dadd8f93b13",
+  "6c7c284b78daa6cb",
+  "4e1dd0c846031b4f",
+  "c2ed4e47a6676eec",
+  "c0044f3c3294a316",
+  "69258033dea8e6c4",
+  "61f84ee4b005f7fc",
+  "1f065bbd8d93caa9",
+  "755ec0ff3b3f54b0",
+  "ce70f875219d5860",
+  "a822e1d5b3b74cb1",
+  "1772742386a6fb99",
+  "fa00c25203659b92",
+  "d30905199785e874",
+  "03e9c39dc7f64b96",
+  "0a0fb293f8a9ab42",
+  "59944c8f5012122a",
+  "03ebd640faa429d3",
+  "8eda122b6cbe7c57",
+  "46d4f9c4b30ddfe1",
+  "75e55426be20e102",
+  "f1c97aae2664c50b",
+  "1d387a2830997680",
+  "a9bc278991d6cadf",
+  "a71ba2ee436473fa",
+  "bf2a52d1cf904000",
+  "c111059b4a0f45cd",
+  "04c0343bfe19aded",
+  "e2555f92456b035e",
+  "37db8789718f6637",
+  "be7d8f0d41f920a9",
+  "b71a9c5a17b7115a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 365,
+  "checked": 365,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://ohpp.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/old-hall-peoples-partnership-stitches"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.wmjobs.co.uk%2Fjobs%2Fwalsall%2F&data=05%7C01%7CJoseph.Coll%40walsall.gov.uk%7Cd244087c00e6477b7f5d08db10ef4ac7%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638122392313881754%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=JCddKb9YNd1brSdE20jE5VXei8adccpiYT6aBaPrbFU%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/jobs-and-careers-/social-work-recruitment"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 20,
+  "link-check": 49,
+  "performance-resources": 14,
+  "deprecated-html": 5,
+  "plain-language": 31,
+  "lighthouse": 3,
+  "tech": 4,
+  "public-interest": 3,
+  "security": 3,
+  "third-party": 10,
+  "sustainability": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T14:37:38.351Z"
+}
