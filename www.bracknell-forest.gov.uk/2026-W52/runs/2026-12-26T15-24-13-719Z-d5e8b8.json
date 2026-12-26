@@ -1,0 +1,179 @@
+{
+ "runId": "2026-12-26T15-24-13-719Z-d5e8b8",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T15:24:14.511Z",
+ "scanned": [
+  "53b0069e947ac61a",
+  "815d91a8efe08f0b",
+  "6f3683bbef0d19bc",
+  "3e7cc010a0b6c0d4",
+  "4fe21420c1ec57e9",
+  "f2fd16631d8ae97a",
+  "297a5127e7eb2e43",
+  "d582b310c6b2052e",
+  "461f4b60012f124c",
+  "bc1fc23f33747c1f",
+  "e67cb74173dedc54",
+  "a867052233992367",
+  "b5021849ebace7d0",
+  "14bafe1fb397fc45",
+  "c46dea2b88cd68fe",
+  "999ff9533d97116e",
+  "d4048cd6ee6d42f6",
+  "70a69f1944b47a47",
+  "70a0b04f7fd0ccf2",
+  "c3a84738dedcb62f",
+  "e79d9d0d444730e9",
+  "5041067133b80606",
+  "a2235b1cb93cfc87",
+  "3afaf266df27ddf2",
+  "e9c6050df081027e",
+  "b5728ef6b79c9e4d",
+  "94c48728c21be06d",
+  "d8e5befbc418016a",
+  "7e6e7a9858e80d71",
+  "f6e1fc513e4fc7c0",
+  "0e0dfc836d716d0f",
+  "aad9939a32b47c14",
+  "bf321176db7fca7a",
+  "5c923a9237559144",
+  "48a77508ec9abadb",
+  "def578c362156fe5",
+  "cd95b024959060bd",
+  "a2fb34c2e8e12edc",
+  "2d8743cd58df672a",
+  "e5c8900810cf04ea",
+  "6c33fc78dfb5fd0c",
+  "5ac9e7b994638b25",
+  "c63b3461e8780bea",
+  "b26df639b112a51d",
+  "b5f6e8a9a0439318",
+  "588e78d1c6176d15",
+  "fb0967cf5c16d655",
+  "1bf94f8cf5912bd7",
+  "dcaaa948047c0856",
+  "9965714009804a7c"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 429,
+  "checked": 429,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://www.wildridingsprimary.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-governors/governor-vacancy-wildridings-primary-school"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/02/update-send-funding",
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-young-people-celebrate-level-3-success",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/council-write-government-about-funding-changes",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/bus-services-be-discontinued"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/exam-results",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/08/bracknell-forest-young-people-celebrate-level-3-success"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/bracknell-forest-for-business",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/app/fee-calculator",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/householders-making-planning/fees-and-timescales"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 14,
+  "axe": 49,
+  "alfa": 31,
+  "plain-language": 30,
+  "resources": 49,
+  "images": 49,
+  "third-party": 14,
+  "link-check": 49,
+  "sustainability": 6,
+  "standards": 19,
+  "lighthouse": 7,
+  "tech": 5,
+  "deprecated-html": 5,
+  "public-interest": 3,
+  "security": 7
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T15:31:24.621Z"
+}
