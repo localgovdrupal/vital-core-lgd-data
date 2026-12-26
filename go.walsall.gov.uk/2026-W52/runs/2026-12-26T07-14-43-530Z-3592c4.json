@@ -1,0 +1,149 @@
+{
+ "runId": "2026-12-26T07-14-43-530Z-3592c4",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T07:14:46.609Z",
+ "scanned": [
+  "67e6d5e04f0a2868",
+  "37deaeed783d5670",
+  "51d8949a729ab8de",
+  "a36bd81db234f037",
+  "e8184dd6c9a5e4e7",
+  "31c506419e47b338",
+  "dd1cad14c44ffb37",
+  "92281e7513cd42f3",
+  "d4c32690ef0418d4",
+  "496739d798cfa701",
+  "01a58bf429bacf52",
+  "eb08f4e6755cd5b9",
+  "796071c3579cee57",
+  "b2a70ee8827ca8bd",
+  "ace471df31c9a137",
+  "346f8f47825cbf78",
+  "fb6012c35e8986b1",
+  "7d2f560f4ab4c308",
+  "e63118b573a13334",
+  "6af2402e4bbc9011",
+  "7a584e66db0be813",
+  "1d2d3fa93e59b7c7",
+  "d1f065802d2688e0",
+  "1c3b7e892c6f21d0",
+  "5c448a24fdb679d1",
+  "1e5cd8c7aaa66a6b",
+  "8f224d84c35d1ef3",
+  "61902739cb852881",
+  "4e090a1d6a90dc0b",
+  "fafe1f73b41b5dd9",
+  "e28663ffdd387803",
+  "23153d69d5ace88a",
+  "c32454b241e5d39c",
+  "c5bdd49d0c2d4e13",
+  "5164abcab9cb58a2",
+  "32260fd21d65625e",
+  "90aa95e5af56f16f",
+  "8f4f4270b8020e3f",
+  "4d6604c4041c1d86",
+  "176c4bc37285852b",
+  "c08dc99ecbd91af6",
+  "94fceb2080066f48",
+  "a28fc29373fb28b7",
+  "4787df99dc5a7b0d",
+  "43e6ff256841a51a",
+  "eea29cb1c77bb20d",
+  "82d6ef46d8b9b30d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 268,
+  "checked": 268,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fthestreetlink.org.uk%2F&data=05%7C02%7CKiran.Brach%40walsall.gov.uk%7Ce2bbf37e17ee4a55096c08de26b1f142%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638990742899691088%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=hEJMFzYKQ5M9DfuFukegHHVZJgRRYlPF1T87ZmIVAd8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-residents-urged-keep-warm-and-well-cold-health-alert-issued"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstreetsupport.net%2F&data=05%7C02%7CKiran.Brach%40walsall.gov.uk%7Ce2bbf37e17ee4a55096c08de26b1f142%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638990742899729335%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=z89L2Y%2BDPfBcZSXw6EcaGJcJqKbVZ5%2B8%2Bs8VCuwRzsA%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-residents-urged-keep-warm-and-well-cold-health-alert-issued"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "sustainability": 3,
+  "axe": 45,
+  "plain-language": 19,
+  "resources": 45,
+  "images": 45,
+  "standards": 21,
+  "link-check": 45,
+  "security": 8,
+  "alfa": 20,
+  "tech": 4,
+  "third-party": 8,
+  "deprecated-html": 7,
+  "lighthouse": 3,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T07:26:18.944Z"
+}
