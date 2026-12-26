@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-26T16-59-16-151Z-aeb9f0",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-26T16:59:17.593Z",
+ "scanned": [
+  "94233a92737befa9",
+  "7499787f2fad1c14",
+  "b37fd9e9f31f2d52",
+  "a2e106ba38d13985",
+  "89ac0df618f03cdf",
+  "b74c6799e7632482",
+  "cbbe757e2caca590",
+  "9c8711f663328d53",
+  "ad8a9fd23f64ec07",
+  "137fd661abd1dd7c",
+  "f279edadf3748bfc",
+  "dc7df9906e7f82c2",
+  "31a575d5a8550f0f",
+  "2ef920ff5bf2423d",
+  "5b2557c2f3d82bc9",
+  "e5fc0bcdfcdcf630",
+  "8b17029e38f7fe21",
+  "c243567a72ecc86d",
+  "6b7f275beeaecbe2",
+  "6478d9a19b05b18c",
+  "9ac76f61edf6ac1a",
+  "f35c212516a58f9c",
+  "2fce12ef2d13fee0",
+  "3f5fba81bd30fa59",
+  "1e0cd9e76e19e638",
+  "80d6d1e0aecdf383",
+  "4afc3ac5064f7550",
+  "07017d8a3b4270bf",
+  "d1ca1515ed1c007c",
+  "caa81b706677a49d",
+  "ad0faa4b166463bc",
+  "c13c3fdc24969075",
+  "d8813078af6cfcae",
+  "daa0359f8f950399",
+  "96d56e99c8eebab6",
+  "340b4028657ca0a0",
+  "d02822dbae287468",
+  "3e3cc669e9bde581",
+  "772a59912abad985",
+  "7eafea15c51cc818",
+  "0bb2e236d3b488e1",
+  "8e2887954f502c3e",
+  "67c41f2b591174ff",
+  "70f3ea457b3720d4",
+  "7cf37305bf8f93e3",
+  "3dd65b4efa6be9ff",
+  "0921d76d2eafa3c9",
+  "53297f7f76978d7f",
+  "99a6db4224c32e60",
+  "af77718ffe9b212e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 290,
+  "checked": 290,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://midlands.schoolvaccination.uk/flu/2025/walsall",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-public-health-issues-winter-vaccination-appeal"
+    ]
+   },
+   {
+    "url": "https://www.wolverhampton.gov.uk/sites/default/files/2026-03/Injunction-%28amended26February2026%29.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/policing-and-public-safety/crime-and-law-enforcement/black-country-street"
+    ]
+   },
+   {
+    "url": "https://www.wolverhampton.gov.uk/parking-and-roads/litigation@wolverhampton.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/policing-and-public-safety/crime-and-law-enforcement/black-country-street"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 26,
+  "plain-language": 28,
+  "resources": 50,
+  "images": 50,
+  "lighthouse": 5,
+  "link-check": 50,
+  "standards": 21,
+  "performance-resources": 14,
+  "third-party": 15,
+  "public-interest": 10,
+  "deprecated-html": 4,
+  "security": 6,
+  "sustainability": 2,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-26T17:12:45.856Z"
+}
