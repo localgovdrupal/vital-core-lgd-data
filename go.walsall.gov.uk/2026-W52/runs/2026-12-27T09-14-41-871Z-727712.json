@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-27T09-14-41-871Z-727712",
+ "week": "2026-W52",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-27T09:14:45.019Z",
+ "scanned": [
+  "4cce577dab2a6a53",
+  "21758d1364325c01",
+  "1fe87d18b5b8faf7",
+  "31cd17b704c9c1ba",
+  "05302251d2496a8d",
+  "89ff427fe90f45a6",
+  "137d10c0224c1f64",
+  "aff3e0d5704a1245",
+  "a83d0018abf69e83",
+  "02c0a962773b1bed",
+  "a1cfbed9bbebcf91",
+  "bce5cfb8a38f3c36",
+  "66d748bc420d19b9",
+  "918b3850dca481b5",
+  "74339673ddcce35f",
+  "64f8e7e9f3363e06",
+  "f47bf7bbe822acec",
+  "cadce38a618ca731",
+  "be13ba5d2efc93c6",
+  "d09a2f91dafb9814",
+  "d34073c450be9f5f",
+  "55b3db39881cfb05",
+  "d3624568cb961c22",
+  "df74480c98480df8",
+  "aac6e6b37d2052c8",
+  "dc3c08b8a644b0a3",
+  "ad1ab84b672bc5dd",
+  "0112018f88a31354",
+  "db32799ad8942aa5",
+  "7629f1a67beb864d",
+  "5fb95610a259a45a",
+  "34d80f796449d714",
+  "614bb93ee6a2417f",
+  "f36a4b884a2d11f5",
+  "05e60a25b738da71",
+  "ef081f77cb5f48c2",
+  "33d8a48eebc81182",
+  "4171eb1e1f9599f8",
+  "c03d49876af7829f",
+  "a48dff3a789aea5a",
+  "cdaa94f6bd0df6de",
+  "04d4db0797f9eb97",
+  "9f50563c1646b2e9",
+  "3f376ab441e271c9",
+  "1cd4472b4ba59752",
+  "0198942cb282b583",
+  "223592245f14031f",
+  "85adf7ee8b5a3576",
+  "fa18ee6abffd5cb6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 203,
+  "checked": 203,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://centrepoint.org.uk/youth-homelessness/get-help-now/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/centrepoint-homeless-support"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "alfa": 32,
+  "plain-language": 23,
+  "security": 5,
+  "standards": 18,
+  "tech": 9,
+  "third-party": 10,
+  "sustainability": 7,
+  "lighthouse": 4,
+  "deprecated-html": 4,
+  "public-interest": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-27T09:26:07.280Z"
+}
