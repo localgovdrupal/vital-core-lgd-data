@@ -1,0 +1,122 @@
+{
+ "runId": "2026-12-27T07-08-02-685Z-772b54",
+ "week": "2026-W52",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-27T07:08:03.347Z",
+ "scanned": [
+  "ccda71d3803e3985",
+  "e3402a97ebd61c2f",
+  "40206b52feec5ce7",
+  "549f34e1b66cece3",
+  "8f45229e023cfd9b",
+  "eed7cab395521073",
+  "e8fa25ba9e268fea",
+  "ea659b86b6c2c90d",
+  "01011b9f8ba00f1b",
+  "198d671bafdf2886",
+  "b7bb929078171a19",
+  "3e21bf32f04363d1",
+  "c8f82633c452bdd9",
+  "59d73986e6454468",
+  "728302e96d26131d",
+  "93252a3af88b956f",
+  "eb3664a1fba789cd",
+  "2571fa8bb32e52bf",
+  "7b02f94e37435c51",
+  "b876e4ea02e7ca52",
+  "90543ec33f0ba388",
+  "fdd7fe4f93fa1064",
+  "779e63f2a924dff4",
+  "a9411af1c917127e",
+  "2a4d2f35b8ab5faa",
+  "b31c0a27eb497df4",
+  "542f90d4d688a8a1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 277,
+  "checked": 277,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202606",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=0"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 2,
+  "performance-resources": 9,
+  "axe": 26,
+  "resources": 26,
+  "images": 26,
+  "link-check": 26,
+  "public-interest": 2,
+  "third-party": 9,
+  "standards": 13,
+  "alfa": 14,
+  "lighthouse": 3,
+  "plain-language": 13,
+  "tech": 1,
+  "deprecated-html": 3,
+  "security": 1
+ },
+ "tally": {
+  "ok": 26,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-27T07:11:58.075Z"
+}
