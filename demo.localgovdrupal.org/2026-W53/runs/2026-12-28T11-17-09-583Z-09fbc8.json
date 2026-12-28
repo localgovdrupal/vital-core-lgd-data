@@ -1,0 +1,157 @@
+{
+ "runId": "2026-12-28T11-17-09-583Z-09fbc8",
+ "week": "2026-W53",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T11:17:13.268Z",
+ "scanned": [
+  "0a25dcecbeb68acf",
+  "e70d5b612e08eb08",
+  "d05375fb3f282ce9",
+  "ad36bc7ba00e8b5f",
+  "9dc048d0490f103e",
+  "79efcecc283c0ac7",
+  "c8a17847bc04441a",
+  "4687a1345935478f",
+  "5ad7e6539e456900",
+  "9b4e733e9c094c7f",
+  "52d26b17ae7ca0bc",
+  "92374af7ba8b61d6",
+  "08b2d582d2ed4a8a",
+  "05fa5b9f29cccacc",
+  "ed92d4eaf63b1076",
+  "371000e793cc173f",
+  "7669317ca198435b",
+  "75e5c44faf95ac5f",
+  "7742ab815d7eb39c",
+  "d3bbc813da23c60b",
+  "feaf599c280da03b",
+  "7fe1cfa080bba893",
+  "d11d9ec47be02448",
+  "77a59b1d62dee573",
+  "434a534384e46722",
+  "802869dc1398ceb4",
+  "b783eb63067dce05",
+  "876528a9a6d37b1e",
+  "f97eb2cd58032a7f",
+  "c9b8a93f1f2e1578",
+  "4144e2c5c128807e",
+  "ca9feac990130b78",
+  "8e59de57d91fdc46",
+  "ae4bbdb55b9cce9f",
+  "f3267a274a4d96e3",
+  "12fefeabbb70a786",
+  "2e6993c5094f77cb",
+  "cb6fdb1f41179d87",
+  "c2250dfeb64a0a60",
+  "d3026da6c2ac640b",
+  "b00e7a9b4437ef00",
+  "aa9b0263dc7a1c1a",
+  "613d283b898e936d",
+  "21b50b6081ad43a9",
+  "ee4e6c9938f09fb5",
+  "7e37e90498e7b309",
+  "247660b2f48c298c",
+  "21bf274e404419e7",
+  "be93d82bfa7c9ed3",
+  "6b4d785a3a08bea2"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://demo.localgovdrupal.org/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 182,
+  "checked": 182,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/node/4",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/occupational-therapy-and-equipment-helping-you-stay-home"
+    ]
+   },
+   {
+    "url": "https://test.com/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "axe": 48,
+  "alfa": 26,
+  "plain-language": 26,
+  "resources": 48,
+  "images": 48,
+  "third-party": 5,
+  "lighthouse": 8,
+  "link-check": 48,
+  "standards": 21,
+  "deprecated-html": 6,
+  "security": 5,
+  "public-interest": 8,
+  "performance-resources": 10,
+  "tech": 6
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T11:22:42.651Z"
+}
