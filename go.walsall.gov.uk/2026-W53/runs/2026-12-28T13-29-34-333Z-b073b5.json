@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-28T13-29-34-333Z-b073b5",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:29:35.096Z",
+ "scanned": [
+  "38f0a5fd0e273183",
+  "306d89c36bb04b15",
+  "201380eef29e129e",
+  "0a789ac896c2b430",
+  "9fbbc92bd2eccbec",
+  "bc5bf396d8658f21",
+  "23ebcf6858c06e24",
+  "1039a61f1cfd0c69",
+  "4cc72c0ac656661c",
+  "399eae07670cf0f7",
+  "88e1c91cbaf20a99",
+  "99b09f372ed5c32d",
+  "5e264355229697da",
+  "6efed856c09f9338",
+  "f89546179d5b18a6",
+  "cc0ba4f91175bb33",
+  "c5dd41a774edb083",
+  "bacc1e64c157d083",
+  "07214f02969189fe",
+  "fa39f505bbf0561e",
+  "17a05ef70225f0a2",
+  "63020a06cdd015f7",
+  "008b073fc73513c1",
+  "f82939e405ae8332",
+  "a21d39c481c66d40",
+  "09d5ab0dcc4b3a19",
+  "608b13efffb772c6",
+  "2413c15c58bc3adf",
+  "d87cd6af2ec6ab05",
+  "f296fefc4109d0c6",
+  "4780e4e143bdc96a",
+  "d54d54238c9f05b2",
+  "d13e3f24c1257b6c",
+  "545730713f235b3b",
+  "7661b658e1985bb0",
+  "88d936db1b2747f6",
+  "7f2783eb8e9ab746",
+  "b073d4d297a2d93b",
+  "11d79634194cae9c",
+  "eff78143c10ee2e8",
+  "6f05fda6d12811b5",
+  "705e423742427aeb",
+  "255eba94ee164f4d",
+  "4a79dc93dc911608",
+  "9ad44561597e4bd6",
+  "fc7e7b9177966d84",
+  "fe1588986943617f",
+  "3f5e7065798ea779"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 319,
+  "checked": 319,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://aisapps.sonicfoundry.com/AuditelScheduler/CreateSchedules/Past/41",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/former-mayor-walsall-brian-douglas-maul"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ticketsource.com%2Fhealthyspaces&data=05%7C02%7CBecky.Read%40walsall.gov.uk%7Cbea03ccf32c6466e1b9d08df1faef0bb%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639264508369001374%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kLoQGj%2BQIctBBr87gwJq3mbAnOGYkgGLrB5%2FLpGaeKY%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/whats-walsall-november-2026"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 16,
+  "axe": 47,
+  "plain-language": 25,
+  "resources": 47,
+  "images": 47,
+  "standards": 25,
+  "lighthouse": 4,
+  "link-check": 47,
+  "alfa": 21,
+  "public-interest": 5,
+  "third-party": 8,
+  "security": 4,
+  "tech": 5,
+  "deprecated-html": 5,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:42:41.966Z"
+}
