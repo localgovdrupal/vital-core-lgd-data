@@ -1,0 +1,175 @@
+{
+ "runId": "2026-12-28T17-42-12-379Z-2a9ab2",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T17:42:13.595Z",
+ "scanned": [
+  "ed834ebd12278b7d",
+  "b73b6de04d7c00b1",
+  "1b78c062671b8bdc",
+  "30b0c21574005bea",
+  "edc54a058125dcf7",
+  "5486e8e3025e4c05",
+  "5fa9998a5fe6c105",
+  "7af482618734de92",
+  "a75614118248af6b",
+  "6872648703dc744c",
+  "50f1282acf863b51",
+  "3612f2ee1a874668",
+  "9ecfe10adbfb0dfb",
+  "418730ba6e7a650f",
+  "640d302ec2826ff0",
+  "66c348e621577c79",
+  "79f51daa11ef2200",
+  "b7ea80239565f196",
+  "95bb6394e4234380",
+  "33d4ddd8b52d0c02",
+  "257cbd41429ab401",
+  "032e16babed4a0c9",
+  "55bede5fc49ff318",
+  "a7591c5d6efb1515",
+  "65aeb552efc5f9be",
+  "551e9acf68ae2af0",
+  "55814044dcf41b89",
+  "e55926c3fa46b4a7",
+  "5ba4b81fe78843f6",
+  "7c66a83c51bd469c",
+  "f28b51274a3a120c",
+  "8df96336ac38c796",
+  "249349f4602af648",
+  "954bbba5034e61ff",
+  "d4eef40bd29a9099",
+  "2ecbcecad97b0ef4",
+  "9863fe97776a48f8",
+  "ea4840235c4dbb8b",
+  "dccdd80a50854b9a",
+  "dd86269471ae4821",
+  "e36819fbace7d5cb",
+  "255e03ac9ff71270",
+  "4983113a3a7d3766",
+  "9c36555413a9d3cb",
+  "2a74767c92a964bc",
+  "8e49f0284f780c72",
+  "601202e874675a48",
+  "35d80519f0a75c0c",
+  "c0b38f81a9794e45"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 360,
+  "checked": 360,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwalsall.event-booking.org.uk%2Felearning-detail%2F%253DUTM1AjM%2FIntroduction-to-Safeguarding-Children---Level-1&data=05%7C02%7CCatherine.Lister%40walsall.gov.uk%7C066a30f00a0e40191aa308dcff1f6903%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638665757624085589%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vjluG4SItGYh0xiQIQJYhOYQhGmW7qIh7CF05VLQ2ec%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/schools-and-learning/children-entertainment-and-employment/apply-become-licensed-chaperone-child"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=CT",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=BR",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://walsallsp.co.uk/contact-us/concerned-about-an-adult/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   },
+   {
+    "url": "https://noapws.necsws.com/ords/pwslive/call_initial_apex_page.noa_selfsrv?service=CAL&la=WAL&language=ENG",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/contact-walsall-council"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 31,
+  "resources": 49,
+  "images": 49,
+  "standards": 32,
+  "third-party": 13,
+  "link-check": 49,
+  "tech": 7,
+  "alfa": 22,
+  "security": 3,
+  "performance-resources": 9,
+  "public-interest": 5,
+  "lighthouse": 7,
+  "deprecated-html": 3,
+  "sustainability": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T17:54:11.663Z"
+}
