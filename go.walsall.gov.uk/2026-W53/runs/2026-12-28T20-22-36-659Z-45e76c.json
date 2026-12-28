@@ -1,0 +1,150 @@
+{
+ "runId": "2026-12-28T20-22-36-659Z-45e76c",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T20:22:38.295Z",
+ "scanned": [
+  "9446e71d59ae90a3",
+  "5022fece8e879a4e",
+  "6e91368428690fee",
+  "3c57710ac4bf7eab",
+  "2782df1adc369f8f",
+  "388177b8cd976d11",
+  "128ff566e62ee9ce",
+  "3ba5cb7a424a7994",
+  "da85821f0be27f8a",
+  "7cfd0d0b67217fbd",
+  "cbe0da7b2f5fa3bf",
+  "dd62409807a7bd9d",
+  "84489bf48f055773",
+  "2132651f9b7922b4",
+  "a5c905df1643dab9",
+  "d9601b380067bd51",
+  "2bd583bb048b0c31",
+  "274221b9839e1b7d",
+  "11e7cc8fbef44743",
+  "f098930032e8add1",
+  "faff044dd4ec9672",
+  "b2c62a386f164e24",
+  "9ddac983ba410991",
+  "2a0ab57bd78b4090",
+  "010519409b738e33",
+  "68bce2ed30e64df0",
+  "cdb7624c7ba87874",
+  "15b0e0e85972582c",
+  "25f4bbaff5372254",
+  "2a9df67782bd5a45",
+  "44266dc1d9353341",
+  "d79c9cdb358f1771",
+  "1f9853fb17372816",
+  "6eec23d560322e26",
+  "724afd377d82c7a1",
+  "95618db3e1c9347d",
+  "73b8a32154b25fc5",
+  "071b16b953b2db5f",
+  "961d6374367cbefc",
+  "d3d30bc088310694",
+  "9c5e9948810094af",
+  "81873f0381cc4655",
+  "2f5ff988d5e7d28d",
+  "fcb4a6160d2f059b",
+  "61acf346803041e0",
+  "8d03647fde1be3b0",
+  "992d658ebdfad866",
+  "8d47aeb083942505"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 258,
+  "checked": 258,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.thechurchonthecorner.co.uk/N/A",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/church-corner-coffee-mornings-family-groups"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/roller-skating-bloxwich-active-living-centre-2"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "resources": 46,
+  "images": 46,
+  "standards": 22,
+  "link-check": 46,
+  "plain-language": 32,
+  "third-party": 9,
+  "sustainability": 6,
+  "alfa": 26,
+  "tech": 7,
+  "performance-resources": 13,
+  "public-interest": 3,
+  "deprecated-html": 3,
+  "security": 4,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T20:32:57.487Z"
+}
