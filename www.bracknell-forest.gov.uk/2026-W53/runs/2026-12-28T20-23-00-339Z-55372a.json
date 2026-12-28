@@ -1,0 +1,153 @@
+{
+ "runId": "2026-12-28T20-23-00-339Z-55372a",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T20:23:00.946Z",
+ "scanned": [
+  "45210c1364f6e0f1",
+  "38a2ddc34323f0bb",
+  "0855ae727cf4e77c",
+  "eba69f8bd1cada4b",
+  "bec38a86c24c8a66",
+  "166f9909d94a88f3",
+  "e8fa25ba9e268fea",
+  "85e5407768607faf",
+  "f3e89313af166198",
+  "ba1e462376b885b0",
+  "907322e9ea84ad64",
+  "844f13ffca661cd0",
+  "189f88528dac0c84",
+  "92767f77029707f9",
+  "b144e60c95b9196a",
+  "c3d5a2b8771062dc",
+  "20b3e162f2690d00",
+  "007617efe23ac042",
+  "1fd095d43743b7a0",
+  "1ff2aa0184e60900",
+  "4b9e7fcb951d7e3a",
+  "b2f44f81c0f2364f",
+  "841b0b8075aa3715",
+  "0c969cf992d277d7",
+  "d50dcb4e3ac2475d",
+  "3c210612b3a06ca9",
+  "372e11922764b302",
+  "fe11c6c5004ba198",
+  "7f0df1bdbfe2602b",
+  "6467a1bba3eb02b3",
+  "94c5f67130fc5643",
+  "a6c1d16e8ed7cd42",
+  "59f7a09d48cc6998",
+  "a08a34a4b9074eed",
+  "dbb5b50cc2b6419d",
+  "1d298b09e814096c",
+  "920338fc193c64af",
+  "eb668faaa85519a9",
+  "6cba9d0c4cceb76e",
+  "ffe9962feb1a0b3b",
+  "f57e5fdb9235a6bd",
+  "b1db409ad5fc0d77",
+  "2233f75f0c75bf8e",
+  "a39d9eb12fcbc8b6",
+  "f2fd16631d8ae97a",
+  "cf12bd304c1f87f2",
+  "c8757e86aae8a419",
+  "0b13cf5df019c33f",
+  "cd6d424cb313a34d",
+  "4842e16ebbaf398a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 539,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202609",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/afghan-resettlement-programme-statement"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/cost-living-support/help-employment"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 24,
+  "resources": 50,
+  "images": 50,
+  "third-party": 11,
+  "link-check": 50,
+  "standards": 25,
+  "sustainability": 3,
+  "performance-resources": 10,
+  "alfa": 25,
+  "public-interest": 2,
+  "security": 9,
+  "lighthouse": 7,
+  "tech": 2,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T20:29:39.057Z"
+}
