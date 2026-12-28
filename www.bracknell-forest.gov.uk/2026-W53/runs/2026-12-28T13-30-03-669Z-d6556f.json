@@ -1,0 +1,194 @@
+{
+ "runId": "2026-12-28T13-30-03-669Z-d6556f",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:30:04.003Z",
+ "scanned": [
+  "7873764d7624373f",
+  "0b25a77ae606434f",
+  "8059543cee5cc148",
+  "9ff373a36ea76199",
+  "e1981993a3a00817",
+  "a6b80514810a9dc6",
+  "c45dbe061b48dbb7",
+  "1137ad18829a7b94",
+  "eaafdc1edbbb2fa9",
+  "a751ae85cbab7167",
+  "6f86039c7ced503d",
+  "e4be7ac86977a69f",
+  "aebdba6e5b42f1e6",
+  "57ad3dc956fc9765",
+  "d5f6c1ce9eb4182e",
+  "677d9fd530ce8acc",
+  "5b57aeac61b9da7c",
+  "1152a13a72bb09ed",
+  "9cef33737bb92767",
+  "499722b18c2ac7cf",
+  "8c537e32ce6ca130",
+  "be89bb1c2b4598b7",
+  "8ffcca2430c7cf7a",
+  "f4af1a13e82ac710",
+  "7fe49db1fb1668f6",
+  "2f760cf84b79ed91",
+  "1743c668a9c46fd3",
+  "dd20da59425045a1",
+  "131c426eacbe9b7b",
+  "30fd29d0151348c5",
+  "c3a31625bef7a299",
+  "bb3f74d167e2a690",
+  "e22eb5d50850fd8a",
+  "2a231f7fcb0b42ec",
+  "2da874d8265edeb5",
+  "7437558883595502",
+  "3126a99636832360",
+  "8a92bc04ec06e7d3",
+  "52f3a534ccf20b2b",
+  "75eac8285a5a0aa1",
+  "9d8ac7d7e358ddc3",
+  "3cd4c2da3d41a361",
+  "3128439fce30ff5e",
+  "a4c422701d0ecf06",
+  "354b2bd4dd46fe77",
+  "3952a3214bb4d9b6",
+  "ecc9d88627285557",
+  "44a2ce6cc92bcc22",
+  "1c1a2d7cf438c211",
+  "74f7d6272fdaf665"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 610,
+  "checked": 500,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "https://www.metoffice.gov.uk/weather/climate-change/effects-of-climate-change",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/climate-change-strategy-2025-2030/climate-change-strategy-2025-2030-html/climate-change-strategy-context"
+    ]
+   },
+   {
+    "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/climate-change-strategy-2025-2030/climate-change-strategy-2025-2030-html/climate-change-strategy-context"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202612",
+     "https://www.bracknell-forest.gov.uk/news/2026/01/ofsted-rates-childrens-services-outstanding",
+     "https://www.bracknell-forest.gov.uk/news/archive?page=1"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/221755?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/supply-teaching-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.dementiafriends.org.uk/",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   },
+   {
+    "url": "https://bracknellforest.mycostofcare.com/OFA",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/dementia-support-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/useful-resources-people-dementia-and-their-carers"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 21,
+  "resources": 50,
+  "images": 50,
+  "link-check": 50,
+  "public-interest": 2,
+  "third-party": 11,
+  "performance-resources": 14,
+  "deprecated-html": 6,
+  "standards": 29,
+  "plain-language": 21,
+  "security": 8,
+  "tech": 5,
+  "sustainability": 4,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:36:32.037Z"
+}
