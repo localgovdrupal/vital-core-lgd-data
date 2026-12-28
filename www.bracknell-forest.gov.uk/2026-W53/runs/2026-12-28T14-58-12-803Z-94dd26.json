@@ -1,0 +1,266 @@
+{
+ "runId": "2026-12-28T14-58-12-803Z-94dd26",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T14:58:14.325Z",
+ "scanned": [
+  "7c47d68993152ed0",
+  "e72a2d3260a1035a",
+  "ae3c2a49c2a8a77c",
+  "1363d208fa4947cb",
+  "4bbd113bcc3531cb",
+  "17fc561db8b0a071",
+  "c33f935732cb3557",
+  "0186ecc0aa96d1d5",
+  "05733aa593b6fc88",
+  "ca979a193623cf05",
+  "88732a21b15a0d86",
+  "b36461b2c4727f8d",
+  "98d3d729dab91885",
+  "3c6b7ee0ae92e490",
+  "ac522cc6f5eb2c83",
+  "0f438b392a74920b",
+  "cb3d9e06657eda85",
+  "1c88f3c2a054a9f3",
+  "c1308b6b8b9ed152",
+  "8c7281369f5e7d01",
+  "a9453a3e3f957a5a",
+  "9e5bd66144795ad3",
+  "4615a8038d66d5b8",
+  "c00eb989102a6358",
+  "79e5c96fcf3a2119",
+  "b27d5224ce3e6ffd",
+  "5686eba38c7c264c",
+  "d2f6d06213dcaf3e",
+  "38b7cb43a547c71a",
+  "0b3b713d66365913",
+  "010ee3c3eba05721",
+  "7860b8041e6063f0",
+  "8e51485e52e96e87",
+  "70387967ad63a42b",
+  "252e7d1c80cf0ab5",
+  "6aba098d5ec030e1",
+  "166b951e094e7c8c",
+  "db3e83467d92128b",
+  "9a963844ba8dd6d5",
+  "7196f0bde8e00ff1",
+  "0d1e90a91e973e65",
+  "e4d2c89152594399",
+  "93eb3cc3f0d6de4b",
+  "b5280124cceab6d9",
+  "964033bb73d5e021",
+  "0ed34027b5c0e775",
+  "479997a7a8a74d80",
+  "6fa5456e8461151f",
+  "edad50dc535b2081",
+  "54e6904fd4f7c130"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 487,
+  "checked": 487,
+  "brokenCount": 16,
+  "broken": [
+   {
+    "url": "https://www.binfieldschool.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.stjosephsbracknell.co.uk/page/?title=Admissions+Arrangements&pid=47",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.stmichaelseasthampstead.com/admissions/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.birchhillprimaryschool.co.uk/page/?title=Admissions&pid=14",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.crownwoodschool.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.greathollandsprimary.co.uk/page/?title=School+Admissions&pid=154",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.sandylanebracknell.com/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.stmargaretclitherowbracknell.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.st-michaels-school.org/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.wildmoorheath.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.woodenhill.bracknell-forest.sch.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-admissions/guide-year-admissions/primary-education-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/community-learning/free-courses-jobseekers"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/04/bracknell-forest-backs-no-mow-may-2026",
+     "https://www.bracknell-forest.gov.uk/news?page=0",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/statement-regarding-portrait-former-mayor-time-square"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/t3",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/elle-decoration-uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   },
+   {
+    "url": "https://www.pressreader.com/magazines/m/easy-cook",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/national-year-reading-2026"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 24,
+  "resources": 50,
+  "images": 50,
+  "standards": 25,
+  "link-check": 50,
+  "third-party": 11,
+  "plain-language": 28,
+  "deprecated-html": 5,
+  "performance-resources": 12,
+  "tech": 2,
+  "sustainability": 5,
+  "public-interest": 4,
+  "security": 3,
+  "lighthouse": 1
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T15:04:30.025Z"
+}
