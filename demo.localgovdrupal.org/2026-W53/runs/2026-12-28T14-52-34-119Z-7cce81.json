@@ -1,0 +1,176 @@
+{
+ "runId": "2026-12-28T14-52-34-119Z-7cce81",
+ "week": "2026-W53",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T14:52:36.301Z",
+ "scanned": [
+  "8e2e5d414ac72375",
+  "958d3cdcef570a85",
+  "64d1298a5dfbea3c",
+  "da689a15f10dbe1d",
+  "933c10c8cf6029b1",
+  "935bd3b8229e8873",
+  "9989a1bc4bff1f5b",
+  "36d1dec418ac4945",
+  "9a9941741740e4fb",
+  "b45bc4a9b167feec",
+  "7010b2e9296ff4fc",
+  "b3267d02bfc1bbe6",
+  "e896e935030d051a",
+  "e88fb750df71de03",
+  "849999029790143b",
+  "6edab847a5e75331",
+  "b2eae2fb738fbf4c",
+  "53be60f261cac80c",
+  "90b7fa220b556fd4",
+  "65f5cb1838fa8d13",
+  "34ba888fa0d2fd73",
+  "42f82062dc363271",
+  "7b1d57758f93334c",
+  "96aa3b2b638d6709",
+  "de7959aa06702daf",
+  "399151c0e14325e2",
+  "0b99a6a233b88172",
+  "891243f553733678",
+  "2b5f5eac1195cfd4",
+  "f038ec50aa6bd772",
+  "378320a2ae73c483",
+  "a0e6e9c4b04579cb",
+  "ceb992a06cef9a55",
+  "5883e2c05d4af730",
+  "794e0c8b236ce825",
+  "955d69290d4b8abc",
+  "6c239ad064dab581",
+  "0cac2e0f9ae178ad",
+  "3a9b1f926474356e",
+  "7780abcf0d1a565f",
+  "16f5b215dd98155d",
+  "118d0f9ce13578f3",
+  "059677ddab57f7cf",
+  "a4f253815253fc23",
+  "2cc04b8aac63a249",
+  "76ff2563e6ae4de1",
+  "fcfe47aaacae2cac",
+  "69967671e7501f35",
+  "d769e521dd6a0914",
+  "1ec840e7d34a0a0e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 178,
+  "checked": 178,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/step-by-step/request-support-adult-step-step/contact-support-team"
+    ]
+   },
+   {
+    "url": "https://www.lbhf.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/localgov-drupal-collaborators/hammersmith-and-fulham-council"
+    ]
+   },
+   {
+    "url": "http://directory.mindincroydon.org.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.croydonhealthservices.nhs.uk/patient-advice-and-liaison-pals/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/mental-health-support"
+    ]
+   },
+   {
+    "url": "https://www.yourcare.org.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/adult-health-and-social-care/support-your-home/home-monitoring-and-personal-alarms"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 20,
+  "resources": 48,
+  "images": 48,
+  "third-party": 15,
+  "link-check": 48,
+  "sustainability": 10,
+  "plain-language": 25,
+  "performance-resources": 12,
+  "standards": 27,
+  "deprecated-html": 3,
+  "security": 4,
+  "public-interest": 2,
+  "tech": 4,
+  "lighthouse": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T14:57:15.012Z"
+}
