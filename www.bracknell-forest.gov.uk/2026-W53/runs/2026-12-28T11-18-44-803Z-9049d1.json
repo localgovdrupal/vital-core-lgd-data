@@ -1,0 +1,170 @@
+{
+ "runId": "2026-12-28T11-18-44-803Z-9049d1",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T11:18:46.409Z",
+ "scanned": [
+  "c59c8b701080ca90",
+  "d9c8ebd8cd383c2d",
+  "e65267364869e395",
+  "8bcbd2ffce4802ba",
+  "dd79704f103c00b7",
+  "c6bbe76a00d67779",
+  "91536b0183b17efd",
+  "5fefdc26b207e658",
+  "de6035b097b0e314",
+  "bc79988f7e797d79",
+  "db0a971bb955ba29",
+  "5ea40b7e9abe9b65",
+  "173f815b823008ab",
+  "31b244a8138572f7",
+  "2537af8db5c1dd42",
+  "7da6bf35cbe8e438",
+  "98ad00b6b2a28271",
+  "99937a3aa6cd14b4",
+  "72c41bfebf8d9c76",
+  "0f0333eaff6766ba",
+  "f7f409c08e72a3bd",
+  "fcca4d6e207c5240",
+  "0a18518f05c8e6ec",
+  "fb6f1cc7845fef5a",
+  "4055d6a1d73ffedf",
+  "1ac3a631c7a8914a",
+  "06afb6f14919ef7e",
+  "545f4151f2d2a925",
+  "1a4753d792d65e36",
+  "f20b2b2a74e4b121",
+  "7e676a5dabb14db0",
+  "29cd852634cec531",
+  "f67e429f85c3b024",
+  "27db176a113191d8",
+  "71df97ad3f9461fa",
+  "44388e35d1ac2cd4",
+  "ff30cb231870be56",
+  "2aa97a0d13549af6",
+  "9e6c959cda57603d",
+  "823f502acf0bc190",
+  "9e18bad00af69db2",
+  "12e2e85f7106482d",
+  "60ae12051eeb1394",
+  "c730e12a98e211c9",
+  "3568bb75d5a3c5c4",
+  "b6acc13a91476953",
+  "937d7a28bd468285",
+  "33d92e2668abf919",
+  "ea8bee07d5908933",
+  "7f8a301abca90451"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://www.bracknell-forest.gov.uk/",
+    "reason": "homepage"
+   }
+  ],
+  "selected_in_batch": 1
+ },
+ "linkCheck": {
+  "total": 485,
+  "checked": 485,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/",
+     "https://www.bracknell-forest.gov.uk/news/archive/202610",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/response-schools-white-paper",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes"
+    ]
+   },
+   {
+    "url": "https://news.comms.bracknell-forest.gov.uk/p449/send/p44-rv-s240",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202610",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/response-schools-white-paper",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/final-printed-edition-your-bracknell-forest-delivered-homes"
+    ]
+   },
+   {
+    "url": "https://www.southwesternrailway.com/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/trains"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "standards": 29,
+  "public-interest": 4,
+  "lighthouse": 2,
+  "link-check": 49,
+  "alfa": 27,
+  "third-party": 17,
+  "performance-resources": 11,
+  "plain-language": 24,
+  "deprecated-html": 3,
+  "tech": 2,
+  "sustainability": 7,
+  "security": 7
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T11:24:28.489Z"
+}
