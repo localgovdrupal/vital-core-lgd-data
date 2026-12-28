@@ -1,0 +1,183 @@
+{
+ "runId": "2026-12-28T13-30-08-540Z-c8a3e4",
+ "week": "2026-W53",
+ "domain": "demo.localgovdrupal.org",
+ "canonical": {
+  "origin": "https://demo.localgovdrupal.org",
+  "configured": "https://demo.localgovdrupal.org",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T13:30:09.724Z",
+ "scanned": [
+  "c34f6131de5ba0ba",
+  "55100f76ee9d8180",
+  "a5485e4404328119",
+  "3fe6438b8792994d",
+  "1f2958623661450d",
+  "88ba04b5d11baac3",
+  "9096649ddca25fac",
+  "d6a32b44b8fe22e7",
+  "1dc17ae7bee4504b",
+  "8d7e16969ad7fc02",
+  "c8c34cfb2180af5e",
+  "b7abb3c4712c1490",
+  "4fda69095aa84d3a",
+  "8199b2543987adf0",
+  "8e24df8eb5bf04a3",
+  "343542640131b618",
+  "8386e96cb2a1052a",
+  "01655936e1453676",
+  "d53c09f78cd5b788",
+  "ad2411349c1f8c85",
+  "b714ef69ec536986",
+  "b122e06b702587a0",
+  "6c0bc27e64560d85",
+  "3910a5ed83681f93",
+  "a2fbf26fe358937b",
+  "988ff955536711ab",
+  "d8102fa5e1fa86ad",
+  "79e9d1ccb0067068",
+  "e671c785b08eb06c",
+  "25b5c06da8850a31",
+  "0b62ac209bda1874",
+  "21958a718cf76d82",
+  "2bd5d59de56da8a7",
+  "bece0126f55374d6",
+  "b4428e2b32392eba",
+  "0e109b47cd0e1c17",
+  "c1db6567cdd66f1c",
+  "4e154bd858e54187",
+  "632ed1c48f23d9fd",
+  "7fad6ac2f6b79065",
+  "c891b9db83fa7633",
+  "65e2d19e8629cbd4",
+  "4472a1ab1066d245",
+  "8883e4b1405eb836",
+  "a5f173ed0cbe638f",
+  "bbf981725f71e5b8",
+  "4d55d0d4bd3ec409",
+  "d877a4e9429433fd",
+  "4d9407637e2a6dd1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 160,
+  "checked": 160,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://croydon.zipporah.co.uk/Registrars.Croydon/CertificateProcess",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/order-copy-certificate/order-copy-certificate"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/money-employment-and-training-directory/national-careers-service"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities/basketball",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/libraries-leisure-and-culture/z-sports-and-activities"
+    ]
+   },
+   {
+    "url": "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/example@example.com",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/node/22/travel-passes-and-support/blue-badges/apply-blue-badge"
+    ]
+   },
+   {
+    "url": "https://lbc-app-w-corpwebsite-p.azurewebsites.net/births-deaths-marriages-and-citizenship/contact-croydon-register-office",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   },
+   {
+    "url": "https://www.croydon.gov.uk/births-deaths-marriages-and-citizenship/order-copies-certificates/order-copy-certificate",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://demo.localgovdrupal.org/births-deaths-marriages-and-citizenship/remove-wrong-fathers-details"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "third-party": 15,
+  "link-check": 47,
+  "plain-language": 27,
+  "standards": 29,
+  "alfa": 25,
+  "performance-resources": 15,
+  "tech": 7,
+  "deprecated-html": 3,
+  "lighthouse": 5,
+  "sustainability": 4,
+  "public-interest": 3,
+  "security": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T13:35:01.546Z"
+}
