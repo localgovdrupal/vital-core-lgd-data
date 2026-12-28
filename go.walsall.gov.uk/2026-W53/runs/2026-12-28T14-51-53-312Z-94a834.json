@@ -1,0 +1,142 @@
+{
+ "runId": "2026-12-28T14-51-53-312Z-94a834",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T14:51:54.047Z",
+ "scanned": [
+  "f2cc4e4d03879059",
+  "f30881c34e94c1ce",
+  "6ca6b6a4b5e12f0d",
+  "81823a303523a9d5",
+  "0ebfe26f3ea29d81",
+  "8dea5d7cc9136c6d",
+  "54f62a39c97e41e9",
+  "6eef16a0ab033de4",
+  "cde599e6c3a3e9b3",
+  "490e9a519085bec2",
+  "89ebbab93d892409",
+  "60d3385105081a75",
+  "0e5607fd1a238b81",
+  "43efb5de5508ad5d",
+  "d3ada1898d187705",
+  "1eaa68663feb56e5",
+  "1474f0359b8b1c08",
+  "2aca999d41f2e79c",
+  "6b96d4d9dae34ca8",
+  "84d035fa4a4d705e",
+  "710fd90545145237",
+  "5651e7fdd9deab68",
+  "51d327eda8a24c80",
+  "6dc428b4ad49343d",
+  "06877bae71645eab",
+  "00be774f07407224",
+  "d41159322c99ef1f",
+  "5b0fbc714eb76133",
+  "04c48329c6ba2e72",
+  "508dee1d4bac80d4",
+  "f86bee57509713ba",
+  "977387eb13c993fb",
+  "6a3c3137d3e2d773",
+  "2acd46d1f67a7a12",
+  "96bf4ed2bd841a6d",
+  "c109404bd110e738",
+  "4f47c80381eadcaf",
+  "abae1ffcc67c5627",
+  "359e906af45f20f1",
+  "e116943a8596ecdd",
+  "744222c461aa1e0d",
+  "0f59de5bff6ada1b",
+  "7f2e1b780810457e",
+  "466e64308209fc6d",
+  "ebaec6c3e9b78090",
+  "438403683580ddca",
+  "10d4b24d659ddb76",
+  "cece44befc097853"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 344,
+  "checked": 344,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://ohpp.org.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/old-hall-peoples-partnership-sit-strong"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 25,
+  "plain-language": 29,
+  "resources": 48,
+  "images": 48,
+  "standards": 29,
+  "public-interest": 5,
+  "link-check": 48,
+  "lighthouse": 7,
+  "sustainability": 5,
+  "deprecated-html": 6,
+  "security": 8,
+  "third-party": 10,
+  "performance-resources": 9,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T15:04:39.434Z"
+}
