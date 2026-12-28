@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-28T11-16-32-594Z-e94eaf",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-28T11:16:33.248Z",
+ "scanned": [
+  "be0428aaa96a8d72",
+  "0018869ca6c189d2",
+  "9bfbaf3a193485d6",
+  "2de2dd19704d440d",
+  "d1736580cf1b1abb",
+  "8db2c884690f8a07",
+  "2ae435acf89d3d66",
+  "9728915e84d4107b",
+  "2e795bcf84acb153",
+  "23783eb7d99b6d97",
+  "d11449b4ac1cbeac",
+  "fd7a1d29d30d6c71",
+  "dd3bfb5bda3dd7ff",
+  "7ddc88f15feff3fa",
+  "4f1ac0d217c46008",
+  "c7090433fae83beb",
+  "2f4b5da9be75bf36",
+  "2e478caa8c28face",
+  "dddbb5e3a4eb5b26",
+  "99cb97eb6cf1c207",
+  "f410b3ddb3e8ce07",
+  "45bba0e1e077405c",
+  "fe313baf06e300d2",
+  "b0e8dbeb48ffa870",
+  "3c0dea526a7d1375",
+  "131e002dfb683cf0",
+  "bfe4328ba0f897c6",
+  "0b3b475215ed5fb0",
+  "59e3413f3188113f",
+  "e8035efefa4d5e35",
+  "b2b5f6e0aeaaec42",
+  "49881ee088fc6042",
+  "5a529df628dc3378",
+  "ed453e021620237b",
+  "2aa590b4fc5282c1",
+  "db344186ea27f1e0",
+  "bd523fc49bcb320d",
+  "7767479674232515",
+  "090533e167081c83",
+  "f411d86eb5589b60",
+  "9f09669936a98f28",
+  "1372e69b3cc8b7fc",
+  "7e66440e81d11303",
+  "debd9c4c7c505d16",
+  "90f056e5f862fa03",
+  "957725c7eeb4b43f",
+  "47b466a7248ef965",
+  "95e6fa8a6e76db71"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [
+   {
+    "url": "https://go.walsall.gov.uk/",
+    "reason": "homepage"
+   },
+   {
+    "url": "https://go.walsall.gov.uk/feedback?page=%2Fnewsroom%2Fwalsall-society-artists-celebrates-its-75th-annual-exhibition&rating=Poor&title=Walsall+Society+of+Artists+celebrates+its+75th+Annual+Exhibition+",
+    "reason": "page-family:feedback-form"
+   }
+  ],
+  "selected_in_batch": 2
+ },
+ "linkCheck": {
+  "total": 230,
+  "checked": 230,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgo.walsall.gov.uk%2Fapply%2Fmyaccount-online-services%2Freport-fly-tip&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7Cd3ba3875cd684563cca008dd6d148b84%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638786657192422546%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nyLdvCzWNTKi6UzaT4L7fbRSG9xthQqktr1SYwvu2Ks%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/information-wanted-help-catch-takeaway-waste-fly-tipper"
+    ]
+   },
+   {
+    "url": "https://www.ymcabc.org.uk/our-services/support-advice/the-glebe-centre/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/call-residents-get-support-their-recovery-journey"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 8,
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "lighthouse": 6,
+  "link-check": 47,
+  "alfa": 23,
+  "standards": 18,
+  "tech": 7,
+  "third-party": 13,
+  "performance-resources": 10,
+  "plain-language": 17,
+  "deprecated-html": 3,
+  "security": 3,
+  "public-interest": 6
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-28T11:26:39.642Z"
+}
