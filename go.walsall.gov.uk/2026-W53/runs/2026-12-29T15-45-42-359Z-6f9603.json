@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-29T15-45-42-359Z-6f9603",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T15:45:45.016Z",
+ "scanned": [
+  "9d2b0f4a2d5c86ba",
+  "c90aebf09e65d7ea",
+  "f12c266071702039",
+  "539d087a1eb82fe7",
+  "6ad47fbfd264ac79",
+  "03ae2185979fa03a",
+  "b8a56c25ae9c0c3c",
+  "c5c444efdfa4e95c",
+  "a69a439c1322757d",
+  "bdf7734bac906923",
+  "0a9b79510321ee69",
+  "896f1e035cc3f8f9",
+  "ecb17c295bfb75b1",
+  "2a4aa1c7d820c812",
+  "fea17e7fe345b7e6",
+  "467b5d753c324071",
+  "db3628b597b7bdd6",
+  "e12717ae844642bd",
+  "693dd91734b7a795",
+  "14fffbad56ad71ed",
+  "49c6baa8e72f53d5",
+  "4bf755b0e572c005",
+  "30bc09fe24586e67",
+  "f1df5f098ad07cd8",
+  "2c3e0c93acdc982d",
+  "60b2c80db37cdb72",
+  "4d6f9b53f0e5ca1a",
+  "fe88844659205c5c",
+  "be9b9591dfc4e019",
+  "e12981eb65854e42",
+  "3bb80e17f7d0deab",
+  "eeec3dc774f6cf40",
+  "b04781cb72c6f905",
+  "5d9e345b327f9bde",
+  "11bd7e9fac922dfc",
+  "ba25d350eea7018f",
+  "3fcf3b15e2939be5",
+  "c2d41f6135f14d1d",
+  "90612ce9c39d41d6",
+  "1a55a37d5d963507",
+  "1ccf21bfc9816b7f",
+  "1bbb40a22af63c85",
+  "264e71bdcd260371",
+  "fcbb59b9a5431c59",
+  "9b11e3148160e3d0",
+  "aeccddd04df772d3",
+  "c44d532ffb7ff4b8",
+  "b5e54557e4c769c2"
+ ],
+ "errors": [
+  {
+   "pageId": "ff1d4a71caadcdaf",
+   "url": "https://go.walsall.gov.uk/courses/young-carer-aware/index.html?enable-assessment=true&lms=none",
+   "error": "Error: page.evaluate: TypeError: axe.run arguments are invalid\n    at qD (eval at evaluate (:302:30), <anonymous>:12:544852)\n    at axe.run (eval at evaluate (:302:30), <anonymous>:12:549218)\n    at eval (eval at evaluate (:302:30), <anonymous>:2:29)\n    at UtilityScript.evaluate (<anonymous>:304:16"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 337,
+  "checked": 337,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://www.darlastonallactive.co.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/darlaston-all-active-rainbows-brownies"
+    ]
+   },
+   {
+    "url": "https://thehouseonthecorner.info/house/Welcome.html",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/house-corner"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "standards": 22,
+  "link-check": 48,
+  "alfa": 18,
+  "plain-language": 27,
+  "security": 4,
+  "public-interest": 3,
+  "third-party": 7,
+  "lighthouse": 3,
+  "tech": 4,
+  "deprecated-html": 4,
+  "sustainability": 1
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 1
+ },
+ "finishedAt": "2026-12-29T15:56:00.243Z"
+}
