@@ -1,0 +1,840 @@
+{
+ "runId": "2026-12-29T10-49-43-092Z-b063f4",
+ "week": "2026-W53",
+ "domain": "www.luton.gov.uk",
+ "canonical": {
+  "origin": "https://www.luton.gov.uk",
+  "configured": "https://www.luton.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T10:49:56.037Z",
+ "scanned": [
+  "3e8c92a8db932ea8",
+  "66497144b29e9da9",
+  "9a4fc52cfcab3671",
+  "c4973d01b83f5bee",
+  "adf10f7cb26df8d9",
+  "c6c95eb61c0a47cf",
+  "5f5b5f33297179eb",
+  "cef9b2e28e2ade1f",
+  "7f3686a6bedb6979",
+  "386e20f7a5e8750f",
+  "8f0c0d5b86e95edd",
+  "184c595e1d77c003",
+  "947e885b43d2da38",
+  "c3b26e2f4ea4b3e5",
+  "9976f590ff469b4c",
+  "4ab96a6da5672f76",
+  "4876e0d94cdd351f",
+  "e6f07efb6f1b1d19",
+  "ad3b613d098c67b1",
+  "887cd3c4d09259da",
+  "ccd01f46fade9d93",
+  "063a8ad79fc07d89",
+  "4065ae92f0234272",
+  "84d3a605c5f65519",
+  "c56468a73a06cec6",
+  "e13dfbee7c8357a6",
+  "595e1542abbfa104",
+  "1cedcc8c4523eadf",
+  "40a667c5a566c81b",
+  "670ab86b19677c87",
+  "dab61c340febc7b6",
+  "75c705b6f13ce385",
+  "1cd2a437f62b5262",
+  "f506388d1f010422",
+  "5f2bc89c328fa911",
+  "a52a303a986c1ec4",
+  "52072e321e323496",
+  "b525e4267e62a2c0",
+  "37962d21240ab9f4",
+  "5cd4e6467b7bc3a2",
+  "2d8c49251226a270",
+  "d917068b143541b9",
+  "1eacdd98b4eb887b",
+  "e07c2145b4145dd2",
+  "374d29574092a502",
+  "5009b65b567518cc",
+  "8054b0d0b4cd74aa",
+  "019b9501c9b3c2b9",
+  "8b877c0a350c2773",
+  "9118e5c8cd1ef49e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 151,
+  "checked": 151,
+  "brokenCount": 73,
+  "broken": [
+   {
+    "url": "https://www.luton.gov.uk/translation-disclaimer",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/how-use-tidy-tip/tidy-tip-permits",
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities",
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects",
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/accessibility-statement",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/how-use-tidy-tip/tidy-tip-permits",
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities",
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects",
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/benefits-financial-help",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/strategies-policies-plans/data-protection-policy",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/how-use-tidy-tip/tidy-tip-permits",
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking",
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects",
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/bins-waste-recycling",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/business-licences-permits",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/community-environment",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-tax",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/health-social-care",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/housing",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/jobs-careers",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/leisure-parks-culture",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/planning-building-control",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium/vale-cemetery-access-facilities-plots",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium/vale-cemetery-crematorium-service-charges",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium/cemetery-memorial-permit-charges",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium/crematorium-memorials-service-charges-vale",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium/attended-unattended-cremation-service-charges",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/contact-us",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/translation-disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/accessibility-statement",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/cookie-policy",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/copyright",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/disclaimer",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/privacy-notices",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/terms-use",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/births-deaths-marriages-ceremonies/deaths-bereavement-support/funerals-burials-cremations/vale-cemetery-crematorium",
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/lutons-partnership-approach-tackling-cancer-inequalities",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/copyright",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/how-use-tidy-tip/tidy-tip-permits",
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities",
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects",
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/new-corporate-director-joins-luton-council-during-exciting-period-change",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/news/2026/luton-council-shortlisted-national-awards-recognising-significant-improvements-services",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/news/2026/free-flu-vaccinations-available-eligible-children-luton-winter"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/council-elections/finance-data-performance/data-protection-privacy-information-requests/privacy-notices",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/tidy-tips-local-recycling-points/how-use-tidy-tip/tidy-tip-permits",
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities",
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects",
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/you-apply-reception-place-primary-school",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management/cctv-procedure-release-evidence",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management/request-cctv-disclosure-footage",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/council-elections/property-assets/cctv-town-centre-management"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/when-apply-apply-reception-place-primary-school",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/schools-education/schools-colleges/apply-transfer-or-change-schools/step-by-step/starting-school-september-2027-step-step/submit-application-reception-place-primary-school"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/pay-penalty-charge-notice",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/parking-scams",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/parking-streets-transport/parking/penalty-charge-notices-pcns/appeal-penalty-charge-notice"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/medical-needs-tuition",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/av1-telepresence-robot-service",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/primary-semh-service",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://canc",
+    "foundOn": [
+     "https://cancerconnectors@www.luton.gov.uk/schools-education/school-attendance-exclusion-standards/inclusion-alternative-provision/therapeutic-thinking"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/community-environment/emergency-planning",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/community-environment/emergency-planning/managing-extreme-weather",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/community-environment/emergency-planning/council-blocks-flats",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/community-environment/emergency-planning/utilities"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/adult-protection-safeguarding-adults/understanding-adult-abuse-safeguarding",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/bins-waste-recycling/reducing-recycling-waste/recycle-reduce-reuse/donate-shop-reused-items",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/news/2026/luton-council-shortlisted-national-awards-recognising-significant-improvements-services",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/news/2026/ps20000-fund-reopens-support-lutons-community-projects"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/paying-your-care/paying-adult-social-care",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/paying-your-care/ways-pay-care-support",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/care-options",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/paying-your-care",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/keeping-people-safe-safeguarding/adult-protection-safeguarding-adults",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/get-involved-adult-social-care",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   },
+   {
+    "url": "https://www.luton.gov.uk/health-social-care/adult-social-care/providing-health-social-care-services-luton",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.luton.gov.uk/health-social-care/adult-social-care"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 15,
+  "sustainability": 7,
+  "axe": 10,
+  "alfa": 4,
+  "plain-language": 6,
+  "resources": 10,
+  "images": 10,
+  "link-check": 10,
+  "deprecated-html": 2,
+  "standards": 4,
+  "security": 2,
+  "third-party": 2,
+  "tech": 1,
+  "public-interest": 1
+ },
+ "tally": {
+  "ok": 10,
+  "blocked": 40,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T11:15:16.714Z"
+}
