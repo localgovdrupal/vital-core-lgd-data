@@ -1,0 +1,168 @@
+{
+ "runId": "2026-12-29T16-45-19-705Z-0d6fd6",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T16:45:20.309Z",
+ "scanned": [
+  "01e3fb5f943aecc4",
+  "3aefc852415118d1",
+  "5909fe2e54430c29",
+  "fec12738c1c380dd",
+  "591ab27bbbbc8aa3",
+  "9a80c1d2795f8764",
+  "59d73986e6454468",
+  "e6d497dc57e353bf",
+  "c5c5cf10fd9e000e",
+  "1224bce1c057c0f2",
+  "5de0e6fb032628ea",
+  "c3771746f714c037",
+  "92495f43d6821c1b",
+  "c63b3461e8780bea",
+  "d5a2b245ccaaba1f",
+  "b85a92130dd844c2",
+  "81e211b5eb3f8f58",
+  "0b7d3218c06c0964",
+  "7a498256f8fcfd49",
+  "dd7f625b2598b56e",
+  "0005231b0e3b0614",
+  "8eadca510d020369",
+  "fb103151fceb8b08",
+  "e8f2a4e7f6afd78a",
+  "d402ec3f24924120",
+  "2ffdf6cc8ade9a62",
+  "5e22d74cebb689e0",
+  "8afa9000b603abe7",
+  "586175206c2fca28",
+  "6f52a6fb9b9c1288",
+  "954ee57ca06f0e11",
+  "5fa135ed8b7cf833",
+  "4b7baa2c36c622ef",
+  "1a81f63252232ae3",
+  "a9c02dc228e0fc91",
+  "9f86428982050ed1",
+  "3f803d53a93bed33",
+  "12accbde086e466f",
+  "2e4e9e9d63db77a8",
+  "314bfbf3db18f9cc",
+  "fd6f01bc87a4d511",
+  "85878d080da4b5e8",
+  "e67cb74173dedc54",
+  "cce902094b7a6a2b",
+  "bc15c9c0585ef716",
+  "6ee7ec11623efc6f",
+  "b85fbeb50943f0a4",
+  "6da52eb61b937fa3",
+  "05faaa0321e0eef4",
+  "b2c8c8edb51eb6b8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 451,
+  "checked": 451,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/new-grants-help-bracknell-forest-communities-thrive"
+    ]
+   },
+   {
+    "url": "https://www.planningportal.co.uk/app/fee-calculator",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-applications/developers-making-planning-application/fees-and-timescales"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/older-persons-bus-pass"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/p44-rccee407",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/community-learning"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "alfa": 25,
+  "resources": 50,
+  "images": 50,
+  "third-party": 14,
+  "link-check": 50,
+  "performance-resources": 11,
+  "standards": 27,
+  "tech": 4,
+  "public-interest": 6,
+  "plain-language": 24,
+  "deprecated-html": 6,
+  "lighthouse": 2,
+  "security": 4,
+  "sustainability": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T16:51:34.169Z"
+}
