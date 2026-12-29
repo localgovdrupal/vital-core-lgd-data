@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-29T13-00-41-231Z-27300c",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T13:00:42.054Z",
+ "scanned": [
+  "dced928f6b864c98",
+  "aacb00c6e908b98a",
+  "97f1b42045bc8262",
+  "4a2467699cde4c51",
+  "422aafb3b2eb6653",
+  "1b93aaec98a13b88",
+  "5ebb18dba72d323e",
+  "207759b5e8c30dc3",
+  "d2e71b7a7e634d8d",
+  "77bcc947711c9124",
+  "7ff46c4ed430cc43",
+  "2ca18f4f4a538b0b",
+  "a2b797b7c953bba3",
+  "90160ebc6efdface",
+  "0bdea44897e0a69b",
+  "a608875c4806440a",
+  "fee7a94942a488c0",
+  "41844c9318ccb9a6",
+  "28586f482d7afbc6",
+  "16047049dbf32249",
+  "714e2fb63f7836ba",
+  "0454f412c58ae3a3",
+  "8b10c088c0126878",
+  "01d0a961bca56835",
+  "8320512fdf6800e0",
+  "462fbb0d4f39e165",
+  "5565e7e3741d0e63",
+  "2b0d0627c8835074",
+  "e2b3cd2306f3882f",
+  "ab72bbb6cd63d8b7",
+  "d05e0313e6d2b1e6",
+  "e8b7b31d69187aee",
+  "685893d384ee6e5d",
+  "0779ee6fb0a80a95",
+  "87b54de48eb6d58f",
+  "c33b2040357ccc06",
+  "9197ba59833cd368",
+  "4191f7e75d812fdc",
+  "c9b014ddf710d2c3",
+  "9bcb413f35536fe5",
+  "880b65f5ae5a153b",
+  "1f5c0afd6f73cfe9",
+  "3859d480bee77cad",
+  "1acff6e439d34747",
+  "ebb1115bb1730e77",
+  "f5dce97fd4ba17b2",
+  "345cf8e25f385a2e",
+  "9485e4be38b4cb8d",
+  "73cb158b189b34c8"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 234,
+  "checked": 234,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.mjawards.co.uk/winners-of-2024/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/senior-leadership-team-highly-commended-2024-municipal-journal-awards"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "standards": 23,
+  "public-interest": 8,
+  "link-check": 48,
+  "performance-resources": 12,
+  "alfa": 25,
+  "plain-language": 19,
+  "third-party": 7,
+  "lighthouse": 8,
+  "deprecated-html": 3,
+  "sustainability": 4,
+  "security": 5,
+  "tech": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T13:13:24.091Z"
+}
