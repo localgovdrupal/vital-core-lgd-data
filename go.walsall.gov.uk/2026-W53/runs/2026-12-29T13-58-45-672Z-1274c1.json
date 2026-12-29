@@ -1,0 +1,148 @@
+{
+ "runId": "2026-12-29T13-58-45-672Z-1274c1",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-29T13:58:46.511Z",
+ "scanned": [
+  "7a2560a3d8824843",
+  "dd8e3dec7029fa06",
+  "df4356e22ed0f269",
+  "9c0f8e1fc1bbc4f6",
+  "9d82da3de7f792b3",
+  "f172baa2e0ca864d",
+  "787c04ce97d9d61e",
+  "87287b51c8c0e093",
+  "4601983007fafbbb",
+  "e9b9e5f240f3c230",
+  "9f89bdd763ff2b96",
+  "beface7f382d84a8",
+  "32f7363a9d5c00be",
+  "061deaac39c7c078",
+  "7068ef5eafc258cb",
+  "06e24c8b1db59fc5",
+  "4263b4775fd21df3",
+  "c093bfbdf60a4834",
+  "b7f714332936c05d",
+  "1d4e63ed613aad38",
+  "319063d5fa86e13d",
+  "86648adfbfa5f54b",
+  "c6a386c7813e7d9f",
+  "399a15697b066e9a",
+  "40f379c054dc098a",
+  "7a57cdf2346ef762",
+  "44aa6a915e37b55b",
+  "19179b0cb3f0c378",
+  "abf68787b253bd89",
+  "4f6e6bad0333ec06",
+  "6ce94ece0aebc041",
+  "2345ffcacf7f851f",
+  "954e7369ae7391cf",
+  "17822626fbdba285",
+  "b99db23fba780f98",
+  "7d9db9fa36398787",
+  "488efcc3f4fa777e",
+  "3a96ab10c43a298a",
+  "7564ff87e0f3e8ad",
+  "133995e5130e24c3",
+  "11e5dd68729df755",
+  "8b82c2237991d735",
+  "142b25060e0a72e8",
+  "c8742d904ee6aa09",
+  "1dd8f30665a7370d",
+  "8eaafed7da168978",
+  "88666a232279925a",
+  "eb2e3f3c7a85059c"
+ ],
+ "errors": [
+  {
+   "pageId": "6ad47fbfd264ac79",
+   "url": "https://go.walsall.gov.uk/wellbeing-directory/telecare24-careline-alarms-assistive-technology",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/wellbeing-directory/telecare24-careline-alarms-assistive-technology\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 214,
+  "checked": 214,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://live-ace-walsall.pantheonsite.io/walsall-libraries/our-libraries/streetly-district-library",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/reading-friends-22"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 6,
+  "axe": 47,
+  "plain-language": 29,
+  "resources": 47,
+  "images": 47,
+  "standards": 23,
+  "link-check": 47,
+  "alfa": 21,
+  "deprecated-html": 7,
+  "security": 3,
+  "tech": 8,
+  "third-party": 7,
+  "performance-resources": 7,
+  "lighthouse": 5,
+  "public-interest": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-29T14:12:17.285Z"
+}
