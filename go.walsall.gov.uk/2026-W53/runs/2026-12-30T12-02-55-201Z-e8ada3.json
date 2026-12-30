@@ -1,0 +1,183 @@
+{
+ "runId": "2026-12-30T12-02-55-201Z-e8ada3",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T12:02:56.035Z",
+ "scanned": [
+  "802166097b18550e",
+  "4fbfddfea7860ff9",
+  "d7b378242433c8c2",
+  "a72c3f2e5500fd9e",
+  "49ffc171d76b5d1a",
+  "f16c0ed9d4d6fd9a",
+  "3a8b03aa98403f1c",
+  "39ff10df9d015466",
+  "2c77da7c84accdf9",
+  "dd204b090df2287b",
+  "448b0c9287eeec65",
+  "07de1ab34f1ade07",
+  "ebcd9f7421a72fe8",
+  "b029d23fbcda92ec",
+  "81db53496fdaad7f",
+  "58aa5022ed2e5457",
+  "ce54f2f382fd8a33",
+  "a9168d25db6b92a0",
+  "2622f65c24ea9b74",
+  "4c75ce12b66b268a",
+  "30639e41c4ea19ab",
+  "86755c3ecd442bf7",
+  "4910dd0eb3ae0fd8",
+  "c9c1537ff9e80e13",
+  "800a55a72c60dbbf",
+  "a1a3fdb513f8c6db",
+  "1c0fefb1de695124",
+  "fc79fc9e6deb53ee",
+  "efa0c8c46267ba71",
+  "e7a1fe8ce9422ef4",
+  "d164f85bf392dbff",
+  "1d9ad55b2672825f",
+  "281cd46f118902e3",
+  "fb34d93cf1355362",
+  "1237610fdc30d784",
+  "91ee44e052d0fc9e",
+  "79694f5f787b5ca4",
+  "3af1c053aa48f07b",
+  "ca7319ec8fed57bb",
+  "15add7666dd0e722",
+  "8f5b7c4a2e4bf057",
+  "2376ccbe89da6b5d",
+  "9a9e767c99ae860c",
+  "62d0e9fd53891d65",
+  "54cd19cadadb1edc",
+  "b66ab1cc71e34cae",
+  "ac4ba5ae30e17a2f",
+  "3cdd4e0f42cffb93",
+  "6a88f4accaec944c",
+  "b700f3dc5513ebbd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 306,
+  "checked": 306,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?signin=9d52c992634dff6993ec0679ee74f67b",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-walsall-leisure-hub-online-bookings"
+    ]
+   },
+   {
+    "url": "https://manorfarmca.com/contact.php",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/walsall-connected-get-help-get-online"
+    ]
+   },
+   {
+    "url": "https://www.ymcabc.org.uk/our-services/support-advice/small-street/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/walsall-connected-get-help-get-online"
+    ]
+   },
+   {
+    "url": "https://nashdomcic.org/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/walsall-connected-get-help-get-online"
+    ]
+   },
+   {
+    "url": "https://www.pelsallcommunitycentre.co.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/walsall-connected-get-help-get-online"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/centres/bloxwich-active-living-centre"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 5,
+  "axe": 48,
+  "alfa": 14,
+  "resources": 48,
+  "images": 48,
+  "public-interest": 3,
+  "link-check": 48,
+  "standards": 27,
+  "third-party": 11,
+  "performance-resources": 14,
+  "plain-language": 25,
+  "lighthouse": 4,
+  "security": 3,
+  "tech": 6
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T12:15:49.342Z"
+}
