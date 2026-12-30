@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-30T16-28-00-888Z-b7ec78",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T16:28:01.432Z",
+ "scanned": [
+  "a91af69099caa0a7",
+  "d8ae5dbf6342bb1a",
+  "35a30d3f0d6a2e63",
+  "6d66a1115fbeef7a",
+  "78daaa4e4a73f7e5",
+  "ca6b6d3777a2ca88",
+  "fe4ab1ddbd712e98",
+  "849622b51225a4b0",
+  "ce0d68883cc93f53",
+  "04e6d7c523ecdb25",
+  "0f518502984947f1",
+  "e15ab5dcd4912158",
+  "f4eeb2a912bbd679",
+  "75232199a7bcb969",
+  "af4af2a73a40f886",
+  "fb90bb77bf6d5c87",
+  "88e66c7a31e05beb",
+  "a5491b345c764816",
+  "ceac73fab0bb3ac5",
+  "cd72eb66c530dac8",
+  "c13eae4d9b06a84b",
+  "bf895d70c77aaa0a",
+  "f94aabb91ce41f0f",
+  "762bf98f20914fbd",
+  "86a2e5f2fa061a9a",
+  "efff272fff6d3a70",
+  "6ee0ac9593118531",
+  "55db945037d981ba",
+  "c28fa76cf0153758",
+  "4ee7bacd3fe48953",
+  "ffd658284cfdb0d9",
+  "52f673a50ff60856",
+  "9528bf905e269b80",
+  "6c33fc78dfb5fd0c",
+  "e9e754d4bd9d64b2",
+  "6d0a9e61151ab76a",
+  "2b9ce815da5e30d5",
+  "64593e458960f056",
+  "9897118aa9f23b3c",
+  "8f0b3ea37596140c",
+  "0cc01ede3330402d",
+  "54d256b2207bd55d",
+  "1297f9a8027d3975",
+  "f1e8035c3d1b4b43",
+  "88a7937217471c3b",
+  "ab2e395940f1305b",
+  "6a3286c569f291a6",
+  "728302e96d26131d",
+  "a2235b1cb93cfc87",
+  "2fa5e7f9b7147e69"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 557,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/07/new-skills-and-opportunities-community-learning",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/invest-bracknell-forest-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/04/sentencing-former-mayor-and-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/bus-services-be-discontinued",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/major-investment-expand-local-send-provision",
+     "https://www.bracknell-forest.gov.uk/news/archive/202604",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/celebrating-south-asian-heritage-month",
+     "https://www.bracknell-forest.gov.uk/news/archive/202605"
+    ]
+   },
+   {
+    "url": "https://www.consentiseverything.com/",
+    "status": 0,
+    "reason": "ECONNRESET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/leisure-and-events/events/bracknell-forest-pride-2026"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 33,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "plain-language": 29,
+  "standards": 22,
+  "public-interest": 5,
+  "performance-resources": 20,
+  "security": 5,
+  "tech": 7,
+  "third-party": 9,
+  "deprecated-html": 6,
+  "lighthouse": 5,
+  "sustainability": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T16:35:05.938Z"
+}
