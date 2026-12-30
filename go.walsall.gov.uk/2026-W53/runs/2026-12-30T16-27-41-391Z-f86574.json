@@ -1,0 +1,164 @@
+{
+ "runId": "2026-12-30T16-27-41-391Z-f86574",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T16:27:43.357Z",
+ "scanned": [
+  "5b4f85a64b6e7692",
+  "0d4bb529ef8f5217",
+  "3b8bd083d305f4b6",
+  "363b698d5a77b2c5",
+  "9dab13211e374e33",
+  "094f9cc6faacf286",
+  "b5a1e41e27e8660d",
+  "e31f181920275faa",
+  "6072ac61d3ff7b59",
+  "cfeb0aa84a04e17e",
+  "a61c7e2eb96dfa18",
+  "2d69284a5725c645",
+  "3ce2332858065571",
+  "7278a95371f9781e",
+  "d74f6fa7366f56b3",
+  "751ac03aabb52030",
+  "980c1983b0787d9c",
+  "f2ed6026c0f602a5",
+  "5bc9b7682373c717",
+  "821a57e7dd276ecd",
+  "aae071e61b1355bb",
+  "23e7a1a84fa00e5d",
+  "89a0c0a79d3eea2e",
+  "022f54cd3d30a165",
+  "b49e4f57fd3d876f",
+  "9f4ad4f0b8b12ef4",
+  "5afe9a091a05c7f2",
+  "48034349dbb1acca",
+  "a8a884e69897745d",
+  "43d413d1a81ee6e6",
+  "87ec70b0c2ff32d0",
+  "b41e7ba092fe29e9",
+  "1f8cd2e24e4005f7",
+  "a0ca5d4ce3df3bcf",
+  "cc468007ada0e191",
+  "972ea0733c3e528e",
+  "0057d51295d39453",
+  "006fb430441d6569",
+  "b390e046d262001c",
+  "6eedfd347351a1dc",
+  "55f0141f3d075b64",
+  "fc35f5e25cf4e844",
+  "afe93dd8868c9ea9",
+  "89abe9ad0e895ec0",
+  "38d3ba8d0024c317",
+  "f401adeb617326e2",
+  "e56c87cbe2e40cfc",
+  "3a87382c02761d73"
+ ],
+ "errors": [
+  {
+   "pageId": "dd7918e91b1a38d0",
+   "url": "https://go.walsall.gov.uk/events/treasure-beneath-our-feet-history-talk-ian-bott",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/events/treasure-beneath-our-feet-history-talk-ian-bott\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 205,
+  "checked": 205,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://go.walsall.gov.uk/alternative-provision-directory/tp-tutors",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/alternative-provision-directory/tp-tutors"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.instituteofhealthequity.org%2Fresources-reports%2Fhealth-equity-the-national-imperative-the-third-marmot-review&data=05%7C02%7CCommunications%40walsall.gov.uk%7C281d4b32b8064ec1f90008df56b2f072%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639324998701400457%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=afzY4XC16m3jHZ7KJX6avmNlpgUiSYCWfZjM8kjYSrk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-benefit-ps1102-million-investment-support-prevention-and-earlier-intervention"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.birminghamsolihull.icb.nhs.uk%2Fwhat-we-do%2Fprogrammes-work%2Fclinical-strategy-birmingham-black-country-and-solihull&data=05%7C02%7CCommunications%40walsall.gov.uk%7C281d4b32b8064ec1f90008df56b2f072%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639324998701440625%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0V1TZkUQkDnrtxSNdpAccH36CA0JjU69IrjFgbibTQM%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/walsall-benefit-ps1102-million-investment-support-prevention-and-earlier-intervention"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 25,
+  "resources": 48,
+  "images": 48,
+  "standards": 22,
+  "tech": 8,
+  "lighthouse": 6,
+  "link-check": 48,
+  "deprecated-html": 10,
+  "third-party": 15,
+  "sustainability": 7,
+  "performance-resources": 12,
+  "plain-language": 21,
+  "public-interest": 6,
+  "security": 6
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 1,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T16:40:08.675Z"
+}
