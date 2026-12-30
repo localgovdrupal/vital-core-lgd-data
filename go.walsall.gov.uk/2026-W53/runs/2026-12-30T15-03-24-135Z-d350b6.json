@@ -1,0 +1,143 @@
+{
+ "runId": "2026-12-30T15-03-24-135Z-d350b6",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T15:03:28.097Z",
+ "scanned": [
+  "b6dd4c1f6b537a79",
+  "aa5a11286ff82e1c",
+  "60d6d22603ba1990",
+  "f62e5039ac90469e",
+  "6874b22813fa4635",
+  "cf6232c562dbe858",
+  "f091fa1596d3dbb8",
+  "e124e0e3fb8602b7",
+  "43fbb639b140f3ed",
+  "b27030775317a9f5",
+  "9804d965ec09d2d4",
+  "1dbfe23e6f1cf240",
+  "aa9f320e5bae38ac",
+  "ec6038d0e50530d0",
+  "0197272a9b52cc85",
+  "86fbc718a109fb9f",
+  "8ac8a503b144d8ab",
+  "34fa1a029a60b030",
+  "aaf945236ea09504",
+  "104c9ba15ced5a39",
+  "8100fb572deaed3b",
+  "383580cdafc1c40d",
+  "e96fbd6cf2d4fc49",
+  "6927282d3d3d39f1",
+  "b990d3fb9a392e97",
+  "d1939a208e35b37e",
+  "ddd7c147809be37a",
+  "dd8146340744e3e6",
+  "f53c34a635a261bd",
+  "4fc5a816d99b0eaf",
+  "945a874dc1b24063",
+  "f6b81a0c74da9ad5",
+  "ba4c7b040894cefc",
+  "16b0dc231fa564c8",
+  "2d3c80e2298f07a7",
+  "63b8776cc9367477",
+  "46211527203250b4",
+  "9da485e06812b202",
+  "8de7f69a9219d771",
+  "144e6573f088c732",
+  "054136a0cd9308bb",
+  "8c855cc0e523b0ee",
+  "a13b7d58639c4789",
+  "7969ba2498a7fa81",
+  "d5cf03609fd4c764",
+  "6df814fbfcc17e52",
+  "266ddf7939e650cb",
+  "b08687a60d94a69e",
+  "2b0033e1c764b1e3"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 299,
+  "checked": 299,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://www.walsallhealthcare.nhs.uk/our-services/maternity/health-in-pregnancy-service-hips/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-swap-stop-offer-help-walsall-residents-quit-smoking"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 27,
+  "plain-language": 18,
+  "resources": 48,
+  "images": 48,
+  "standards": 24,
+  "third-party": 11,
+  "link-check": 48,
+  "security": 7,
+  "tech": 3,
+  "performance-resources": 12,
+  "deprecated-html": 3,
+  "public-interest": 5,
+  "lighthouse": 2,
+  "sustainability": 6
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T15:14:17.766Z"
+}
