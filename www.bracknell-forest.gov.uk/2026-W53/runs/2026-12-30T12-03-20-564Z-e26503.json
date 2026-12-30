@@ -1,0 +1,184 @@
+{
+ "runId": "2026-12-30T12-03-20-564Z-e26503",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T12:03:21.020Z",
+ "scanned": [
+  "99978cae43ebd8e2",
+  "938ce04057b87d33",
+  "0890e9cb10b228a1",
+  "08c9d2761115e824",
+  "ee21f5c8c6e6ff37",
+  "e657d8025e751dc4",
+  "e56e1032511dbd2c",
+  "fb78c644c30324ad",
+  "64abf1ac36d45851",
+  "3ebd4bf04f7e27cc",
+  "6dac936b2e292f05",
+  "6b6b6262e64fba4d",
+  "722c1aa1e012c467",
+  "a256bd5e2b106244",
+  "64e7eae1bd06a25d",
+  "7a93de97d8662428",
+  "d17d1afd1c6ed6d3",
+  "362730f8d18af61c",
+  "4fe232bd0d4f2825",
+  "ca05b6e4dde29f43",
+  "7641c6ee3ef26088",
+  "79c118b800ef0393",
+  "f58e8747dfd1bb46",
+  "abd8b772f0bad882",
+  "f6aebca81852bca4",
+  "2293e349be74ea90",
+  "e67486c63dcea438",
+  "a88707e82a7b85d8",
+  "df051ea0410521f3",
+  "fe9cde23cd8c6fa0",
+  "6b50a556a2c5e705",
+  "9c80d57e2993bc7b",
+  "23e1cfdf6a8ccb82",
+  "ff43cf54db75db24",
+  "d8f0e7edd1449e1b",
+  "6cc83c87de2b0125",
+  "75010051c18dbade",
+  "b9d83a578db161e9",
+  "0af5547f3b7a7b7c",
+  "583bfdd05d1343be",
+  "38c9e7be4e899435",
+  "c646a999d19bd6f7",
+  "6c97588cac624dd1",
+  "8adf5eca52ed71aa",
+  "cbf7d0de58fbca92",
+  "21464d75a6b82b27",
+  "7c900dff10d7e914",
+  "bd644ca9ef1f97fe",
+  "55de33936df58498"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 533,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202603",
+     "https://www.bracknell-forest.gov.uk/news/promote-your-organisation-bracknell-forest-residents"
+    ]
+   },
+   {
+    "url": "https://lha-direct.voa.gov.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/benefits-and-support/universal-credit/other-financial-support"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/edw7/2/8/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/geo6and1eliz2/15-16/31/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/vict/20-21/81/contents",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/vict/27-28/97",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/easthampstead-park-cemetery-and-crematorium-privacy-notice"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 16,
+  "plain-language": 28,
+  "resources": 48,
+  "images": 48,
+  "lighthouse": 8,
+  "link-check": 48,
+  "tech": 4,
+  "standards": 22,
+  "third-party": 11,
+  "deprecated-html": 5,
+  "sustainability": 5,
+  "performance-resources": 10,
+  "security": 2,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T12:10:33.128Z"
+}
