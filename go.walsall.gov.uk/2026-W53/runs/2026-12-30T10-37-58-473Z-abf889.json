@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-30T10-37-58-473Z-abf889",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-30T10:37:59.165Z",
+ "scanned": [
+  "e7d9f5d9c7b4650d",
+  "da431ff55d185414",
+  "73b21bb1060f74a5",
+  "4b23a8a196e42c9d",
+  "10a8dffc6d0fad97",
+  "54e90e57a243a15b",
+  "73893633c10f632e",
+  "d57a4f3340c08acd",
+  "1e23dc5c37c05c16",
+  "f28077f83ece2fca",
+  "a04ea0eae84185dc",
+  "f86dcb7157ff6f4a",
+  "5eca17e649b1c418",
+  "1d64b15a7ff0499a",
+  "9b134d8f9b0cc06b",
+  "ec005b974b892d21",
+  "e59194702e302240",
+  "3c988a797f275755",
+  "8077621a21410de2",
+  "27220f26c1d6c90f",
+  "ac32684472b343cf",
+  "9b8e60386de5a539",
+  "3cc8641d00346b0b",
+  "1110fb714d0f605d",
+  "2827a2c19913113c",
+  "f493c710f2e50fd4",
+  "c421fb6c8771ec91",
+  "1980101b9b5813d9",
+  "cd40f23c5165172a",
+  "923645ebfde1aae7",
+  "f8832be7822aaaa9",
+  "5043e28121953bcc",
+  "1d04d01c3b70489a",
+  "112167a4924f8732",
+  "17322afb67bae947",
+  "9de149010bd20a81",
+  "0753f323e2d20ab0",
+  "2cb38dd4c6b00a45",
+  "a0532cfb9ba146c7",
+  "38d85700deb776a6",
+  "a18659fa4d8f516d",
+  "55068ec07fe7fd1e",
+  "19e78a4f4340c8b3",
+  "3b8efc9ee7404fa9",
+  "e9d64ab6701b2cea",
+  "1568e4885e9dd172"
+ ],
+ "errors": [
+  {
+   "pageId": "49ffc171d76b5d1a",
+   "url": "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-walsall-leisure-hub-online-bookings",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-walsall-leisure-hub-online-bookings\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "f16c0ed9d4d6fd9a",
+   "url": "https://go.walsall.gov.uk/newsroom?category=235&page=5",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://go.walsall.gov.uk/newsroom?category=235&page=5\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 247,
+  "checked": 247,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.office.com%2Fpages%2Fresponsepage.aspx%3Fid%3DDQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAO__cBr0TBUQzZISFBVUThMM1lSMEI0QVZFT0JCNU5MQy4u%26origin%3DlprLink%26fbclid%3DIwY2xjawHM7uFleHRuA2FlbQIxMAABHdC-ouVfgcAh1v3Mb7QxqBa_6EMdjsvkrkXxMgXoSk7Rl8P5NRWe3hQLuQ_aem_Pcj7NUPrQ-gFPXjg7KwofA%26route%3Dshorturl&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7C9b9928507ccb4bcf544f08dd1dc5caa4%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638699458038615166%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=qA6AUlVeu5hX8QaiX94I2SbTtQSneZdsKPPCmZ0D2Gk%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/joyous-christmas-celebration-thousands-willenhall"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ons.gov.uk%2Fpeoplepopulationandcommunity%2Fhealthandsocialcare%2Fsocialcare%2Fdatasets%2Festimatingthesizeoftheselffundingpopulationinthecommunityengland&data=05%7C02%7CLucia.Dorrington%40walsall.gov.uk%7C54848a847a6c43d75a9408dd145cdf8a%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C638689111347725632%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cdO2XTU4f8dXjVb7gwrhFB7cqzwzZG6H%2FRn%2FCbPn%2Brs%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/adult-social-care-commissioning/adult-social-care-market-position-statements/adult-social-care-market-position-statements/residential-and-nursing-care-market-position-statement-2025-2040/current-needs"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 45,
+  "plain-language": 20,
+  "deprecated-html": 2,
+  "resources": 45,
+  "images": 45,
+  "link-check": 45,
+  "public-interest": 7,
+  "sustainability": 6,
+  "performance-resources": 12,
+  "standards": 25,
+  "alfa": 24,
+  "third-party": 9,
+  "tech": 5,
+  "lighthouse": 5,
+  "security": 2
+ },
+ "tally": {
+  "ok": 45,
+  "blocked": 1,
+  "timeout": 2,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-30T10:49:36.882Z"
+}
