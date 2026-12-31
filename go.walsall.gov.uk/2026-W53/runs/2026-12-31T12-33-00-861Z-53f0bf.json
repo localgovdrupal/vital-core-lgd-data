@@ -1,0 +1,159 @@
+{
+ "runId": "2026-12-31T12-33-00-861Z-53f0bf",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T12:33:01.634Z",
+ "scanned": [
+  "b0edc98a809d78ae",
+  "a70a3de98e3128f0",
+  "ea1b170ddc442df4",
+  "49d0f5f1fc54b1d1",
+  "a6095d9cd5fbf315",
+  "7a9909f31b1314d0",
+  "4e8780298216e336",
+  "2c671d8350f4b1ef",
+  "458b420ddd9b23c1",
+  "788f94e8de7cb352",
+  "10c82c352accd121",
+  "42e49121ea805dd5",
+  "27f89f3f9dbe4762",
+  "436cc748b796642b",
+  "f2edf2f314ae7dba",
+  "11bda503a5e050c8",
+  "e2b8b5111a33a622",
+  "f455123e76acd711",
+  "2db1ed303665b1fc",
+  "cb5c43e32ff5ab69",
+  "9771d35683ca3f97",
+  "a5bf149c2a3da40f",
+  "9e93f0acde1ce700",
+  "a84e626cf5c4eee6",
+  "88c094d5bdb37d80",
+  "d311a9cd7a53b94c",
+  "884282257a9f7ff9",
+  "1486746a9251c746",
+  "05b9c44dc90ae01e",
+  "b6c3f86e592c6c67",
+  "7cf37305bf8f93e3",
+  "43134ed9e8dfeb45",
+  "394615f267fc55aa",
+  "7f610fd7971b11ed",
+  "1f0ceb73ce54567a",
+  "df721b759707ac30",
+  "d2ed8a713c9b179c",
+  "96e7d7e57dff65ed",
+  "5ddbfdc7d8adfdee",
+  "4e2f69a82a78b3ca",
+  "45afebca5754f22d",
+  "5ec4f32857b6bd07",
+  "240cf148d11774fc",
+  "eb43b1a47a2ee097",
+  "0cd582ab02836198",
+  "c6b90795d8352665",
+  "29f4cb179cca807c",
+  "e45d836ec1ee32ca",
+  "b5e298c13100f91b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 316,
+  "checked": 316,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.wolverhampton.gov.uk/sites/default/files/2026-03/Injunction-%28amended26February2026%29.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/policing-and-public-safety/crime-and-law-enforcement/black-country-street"
+    ]
+   },
+   {
+    "url": "https://www.wolverhampton.gov.uk/parking-and-roads/litigation@wolverhampton.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/people-and-communities/policing-and-public-safety/crime-and-law-enforcement/black-country-street"
+    ]
+   },
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fforms.office.com%2Fe%2FJQ63MFEE6h&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7Cf83a132437c94bf9710f08df0a5d5f46%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639241068281105850%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=nKattW4BntCvEhsBHtqm0ivVlAhuIue7dUhz3yHnRrA%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/new-physical-activity-programme-launches-support-older-residents-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "third-party": 14,
+  "link-check": 49,
+  "alfa": 23,
+  "standards": 20,
+  "plain-language": 23,
+  "security": 6,
+  "lighthouse": 6,
+  "performance-resources": 14,
+  "deprecated-html": 6,
+  "public-interest": 3,
+  "tech": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T12:45:36.013Z"
+}
