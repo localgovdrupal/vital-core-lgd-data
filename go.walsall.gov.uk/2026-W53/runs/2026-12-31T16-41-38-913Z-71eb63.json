@@ -1,0 +1,158 @@
+{
+ "runId": "2026-12-31T16-41-38-913Z-71eb63",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T16:41:40.832Z",
+ "scanned": [
+  "512ec03986ee15e2",
+  "482816bec5a4e483",
+  "d9c234632675395a",
+  "38edd2a983917355",
+  "a1789631b1111507",
+  "0be863d7a983b283",
+  "c6104d5dfd36e6c0",
+  "aa6813c527657a0f",
+  "7e4669b4d039a4f3",
+  "3c6dda4c5ea07dd7",
+  "9d4f654b8430e4d0",
+  "b07d2b5209e5fb2c",
+  "7533fa3ce5ae971e",
+  "32aa5918a18a93ed",
+  "a172590d7378d716",
+  "11c0656d198ff89b",
+  "c64bb24c16802227",
+  "cb9e2abf43ba6bd9",
+  "58b2f32763aa7f5a",
+  "eec99203e7519dc1",
+  "ae57e4d66b22315f",
+  "b590a37915c7872d",
+  "9f935c08a1e42201",
+  "72e66b0393597e17",
+  "90ce4452a47cdb9f",
+  "68f7218ae520b32e",
+  "f0613ab098182b06",
+  "193d45e782f30add",
+  "037f4deb17980834",
+  "e16ddc05b934ad2d",
+  "cf8eeaa1e427c397",
+  "100b028ec86b80bc",
+  "b49661239e4e5239",
+  "4ba07cf9a396cffe",
+  "3ecefb48f9d0963c",
+  "c3cae47e3343fcf1",
+  "88f38edfab23430e",
+  "0187773434d1bb4c",
+  "129c4c3af2d9b7c2",
+  "acc02a663fb5469b",
+  "6fd53057d0a468a0",
+  "8dfac690206fd9ef",
+  "180a1ab076ca9320",
+  "8dd234117aeeef3c",
+  "2e5a8e0899b700a0",
+  "d8704f0e6ffda827",
+  "03cf52b70b50e7cd",
+  "a472da3a39f7ccd9"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 390,
+  "checked": 390,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://stonnalljuniors.co.uk/",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities/accredited-sports-clubs-in-walsall"
+    ]
+   },
+   {
+    "url": "http://www.thefa.com/play-football/Football-Club-near-/Beechdale-Junior-Boys-FC?p.FaDwCentreId=19531914176&Provider.ProviderType=1&p.Northing=10476&p.Easting=90546&c=1",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities/accredited-sports-clubs-in-walsall"
+    ]
+   },
+   {
+    "url": "https://www.awhockey.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://go.walsall.gov.uk/sport-and-leisure/activities/accredited-sports-clubs-in-walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "resources": 48,
+  "images": 48,
+  "standards": 22,
+  "public-interest": 8,
+  "link-check": 48,
+  "sustainability": 6,
+  "performance-resources": 16,
+  "alfa": 26,
+  "plain-language": 25,
+  "security": 5,
+  "deprecated-html": 2,
+  "tech": 3,
+  "third-party": 11,
+  "lighthouse": 3
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T16:53:40.269Z"
+}
