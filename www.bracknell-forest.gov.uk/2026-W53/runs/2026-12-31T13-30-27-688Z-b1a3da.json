@@ -1,0 +1,183 @@
+{
+ "runId": "2026-12-31T13-30-27-688Z-b1a3da",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T13:30:30.079Z",
+ "scanned": [
+  "e1c3cde255a4e0c4",
+  "e45a9289f815868b",
+  "c2fbeea0f2787523",
+  "8190ae9988fe16c8",
+  "98793c9aa77cfe43",
+  "042995e0b86cc202",
+  "1821efa774a4adc2",
+  "62282c427c059d73",
+  "4914b6fd9e7e9db6",
+  "f113ec5aabc41e9b",
+  "9272cdbfed32f0d6",
+  "747640a5c4320c4a",
+  "3d585435e0dfd884",
+  "2d795f2b3705877d",
+  "1a44a8aaccc747c1",
+  "c521b5864f1322f0",
+  "1ade38012998beee",
+  "33920d2da6eb8fba",
+  "7b41824f80446a7d",
+  "15db3f82d876ad78",
+  "6b350824100f9298",
+  "aa474ea4b6ea3a4b",
+  "56142beb67adf83d",
+  "d32395bb6a81f965",
+  "4fc88c9bbd9a8e80",
+  "6f305381a045f40c",
+  "0922b0de89ab20c4",
+  "7ed31ac5d68c1057",
+  "8c64ab6b49ede5d5",
+  "bc62173262d1b58f",
+  "364e9212d1d3837d",
+  "c9e93ac8f15dcf04",
+  "54fea4055d831969",
+  "45912265041aba17",
+  "6a182b239712244d",
+  "cab951405af0f685",
+  "87d31daf108d70c0",
+  "3877213a20aa050b",
+  "4071e47680c89b4a",
+  "eac40bb3aa17e26a",
+  "e8f53f667cb58c1b",
+  "b80cd82880cf05c7",
+  "e689da8d534332f6",
+  "bca01f6eb08dff31",
+  "b7d91206e8b4932e",
+  "ba0bf55925600f72",
+  "fa49ce999c60ef08",
+  "4ad4227392264154",
+  "33f550d920c70474"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 506,
+  "checked": 500,
+  "brokenCount": 6,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/archive/202610?page=1"
+    ]
+   },
+   {
+    "url": "https://www.wildmoorheath.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/wildmoor-heath-school"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/parks-and-countryside",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=2d2fe7a2-2fb2-44ed-a6fa-e24cafd6fdbd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme"
+    ]
+   },
+   {
+    "url": "https://www.bfcmychoice.org.uk/content/Information/PeopleLeavingArmedForces",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   },
+   {
+    "url": "https://www.modctp.co.uk/home",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/armed-forces-support"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 17,
+  "axe": 47,
+  "alfa": 25,
+  "resources": 47,
+  "images": 47,
+  "lighthouse": 8,
+  "link-check": 47,
+  "sustainability": 5,
+  "standards": 26,
+  "plain-language": 26,
+  "third-party": 13,
+  "security": 6,
+  "public-interest": 6,
+  "tech": 8,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 3,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T13:37:16.678Z"
+}
