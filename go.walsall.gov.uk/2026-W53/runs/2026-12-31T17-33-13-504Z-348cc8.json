@@ -1,0 +1,151 @@
+{
+ "runId": "2026-12-31T17-33-13-504Z-348cc8",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T17:33:15.230Z",
+ "scanned": [
+  "7825ae37cdd1c816",
+  "b4394bdac9b0e460",
+  "aae521a096bdef95",
+  "1b1d873fdd739ee5",
+  "a162e43ac894d41b",
+  "a79969abf66f0be2",
+  "097c7ba5d8ba5dc5",
+  "f966423f08d3da3f",
+  "84536673b60baa3e",
+  "9f8838a1960dc714",
+  "799f6342f9bbe820",
+  "2281cb0ad121be0d",
+  "cbf011d2313ed300",
+  "2891ba37b4c7f514",
+  "2e86e5597eac7443",
+  "2ea7283e51e66626",
+  "c24aa7b18bb0e969",
+  "d22348897773f822",
+  "62326e801b584191",
+  "2235ed5f80b39314",
+  "d641e9f4506ec6bb",
+  "8726aba84e0f30e9",
+  "b599d29aeec639a6",
+  "49b8c55df1ec0481",
+  "c0593327dae0c01f",
+  "b0f52a2c53222333",
+  "246599cd167a1827",
+  "d0da4d98d1439b2b",
+  "d71da47ca1f7acca",
+  "083799f8b225ee39",
+  "1ab8e49cc2e3308b",
+  "18bfc6e33e677533",
+  "6954c2ad9c89a0bc",
+  "1e88ee6dbea93cea",
+  "2289cffd9ea64054",
+  "ebf88b1b25263f2c",
+  "a14bd14a998aafd3",
+  "302cd24da2cbcdc8",
+  "f37591af1147f2ba",
+  "b69eaf3ee65784ea",
+  "303913b0773b7554",
+  "f74b7d872203c496",
+  "644e37afca5db372",
+  "b637f35b872cb633",
+  "3ead6b469932c511",
+  "5d0435bc42923530",
+  "06d94d1f7b4aa446",
+  "ddbfc99f410c2259",
+  "09da52d6898a4cb1"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 322,
+  "checked": 322,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fonline1.snapsurveys.com%2Fnzf2xr&data=05%7C02%7CCharlotte.Gough%40walsall.gov.uk%7C1f8b4877ae6541c5b00b08de477f92d8%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639026810418604434%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GOEl%2BsL%2B6nzlg57FLggPe8sxzGnUxVwk4ZKYETbz%2BkY%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/have-your-say-drug-and-alcohol-services-walsall"
+    ]
+   },
+   {
+    "url": "https://www.walsallsexualhealth.nhs.uk/",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/get-tested-and-know-your-status-hiv-testing-week"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 24,
+  "link-check": 49,
+  "plain-language": 25,
+  "lighthouse": 3,
+  "performance-resources": 18,
+  "deprecated-html": 6,
+  "third-party": 9,
+  "public-interest": 6,
+  "sustainability": 3,
+  "tech": 7,
+  "security": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T17:46:36.755Z"
+}
