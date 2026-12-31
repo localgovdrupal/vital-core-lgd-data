@@ -1,0 +1,160 @@
+{
+ "runId": "2026-12-31T16-41-31-159Z-9bb912",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T16:41:31.511Z",
+ "scanned": [
+  "6411c9a4be885a1c",
+  "3676925912fc9e0c",
+  "e55b5d76af8e099a",
+  "35e652c8c604d51d",
+  "ddf489ff8aac7c67",
+  "a6d5fc0e81ad962f",
+  "35fc14c0f4f4371b",
+  "a3f6eb0a4ec32c9a",
+  "001537c7fc222ac6",
+  "47ae0b17e5820350",
+  "b162a31b42a7f1ac",
+  "27f0a5d8c01325d2",
+  "fdf24a0a7348d843",
+  "a3291f8601f5d8b6",
+  "c7de9637edf502c1",
+  "541351a2001727d7",
+  "bf57640106557db0",
+  "64db19e675878965",
+  "7099c0f1112c7d43",
+  "def97a59a745653c",
+  "7a07be9afb28f1ab",
+  "f78f5f2df724a74b",
+  "3258326311ba2cd1",
+  "da07a8a6e604abb3",
+  "9b39c27943d88f80",
+  "8e628383dc0275e0",
+  "e5c8900810cf04ea",
+  "db423dc874b2ac27",
+  "7f05627469fa1e6b",
+  "b7cde169828ad468",
+  "458bcbd25271571b",
+  "2fb867c04bbb942e",
+  "6d2d2e11c53e6aa6",
+  "35a2b84b667c117f",
+  "3f0ad543a5033f65",
+  "c8326de2d7f3e828",
+  "5893a9b9c92faec0",
+  "8b2d6a22cc6df4f7",
+  "76e7c72f75fa96c7",
+  "01011b9f8ba00f1b",
+  "eda870bec337da4d",
+  "40c6abf877d0f5e7",
+  "6d4b706aeda75795",
+  "720f0faabfef3f49",
+  "85681ac938d12d35",
+  "577bbb8035755950",
+  "729048f05aa6a7e6",
+  "1b4cc85829a46d6c",
+  "9f3cbd2bc5ec518c",
+  "ac2ff1eefb390424"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 381,
+  "checked": 381,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=9e16c6d7-b8fe-4628-bcef-c822225783fd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/staff-benefits/employee-referral-scheme"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/05/making-participation-real"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/221753?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/primary-teacher-job-sharing"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "resources": 49,
+  "images": 49,
+  "link-check": 49,
+  "performance-resources": 9,
+  "alfa": 29,
+  "standards": 29,
+  "plain-language": 23,
+  "security": 7,
+  "deprecated-html": 9,
+  "third-party": 10,
+  "lighthouse": 5,
+  "tech": 2,
+  "sustainability": 1,
+  "public-interest": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T16:47:17.507Z"
+}
