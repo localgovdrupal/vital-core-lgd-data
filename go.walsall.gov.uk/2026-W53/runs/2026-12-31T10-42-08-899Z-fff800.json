@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-31T10-42-08-899Z-fff800",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T10:42:09.559Z",
+ "scanned": [
+  "e20ef11dc79560ce",
+  "dd19ee1d15629a54",
+  "f2a2cddf88cb59d2",
+  "e966b31b1579827e",
+  "3cc9cb86c6c97e64",
+  "606a5e9c30a3ac1e",
+  "76af35d14651f79b",
+  "1d18c8dcbd11e7d7",
+  "19c776ea6a5844d4",
+  "68afc67fe5889a20",
+  "db069b7cf33d01c3",
+  "a5b16ba50f711c62",
+  "2cae17a272afd612",
+  "6fb9646ff2081661",
+  "95840c627fb3df40",
+  "f7f2d32d334745a8",
+  "5f3190ba7ef08008",
+  "cfb374299200ad92",
+  "e3422adf9181e2f4",
+  "47df34a57d2a7686",
+  "b7bc543565f5485c",
+  "e5e06e553893703c",
+  "4fea0a9504081a3b",
+  "4dca67180193ea94",
+  "913d271bc7e8793f",
+  "132b5170a76f1231",
+  "47216c04afac4485",
+  "1a86fe97e5762474",
+  "04130cec19157ef4",
+  "a8a85757977307ab",
+  "6aa4c5cdd8e6dd7a",
+  "f2604b27dd1e7d54",
+  "8c60d73b64df2695",
+  "e417814f4801b1a1",
+  "d94624e9082f489e",
+  "0e0c151e6b8ac124",
+  "8a1cdf8fca1e4af7",
+  "c2f862f92b28dd11",
+  "abee9cefb15b02df",
+  "7f7702023efdc5f0",
+  "86e4ca88f967c50f",
+  "41ee10731cad40bd",
+  "4a7ef756e76ffa99",
+  "f8c80689f9f5b74c",
+  "b166d5382b944838",
+  "9985ea930158dacc"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 282,
+  "checked": 282,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.westmidlands.police.uk%2Fpolice-forces%2Fwest-midlands-police%2Fareas%2Fcampaigns%2Fcampaigns%2Fsafer-town-centres%2F&data=05%7C02%7CStevie.Cattell%40walsall.gov.uk%7C8aac2bb9510e4cea2d2908df601dacb3%7C5ddc79c77e69428fba3084b24a1ad994%7C0%7C0%7C639335352828406855%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2B1FDklLL3ausXXdvHuGOYNCzWt5vOU2Nmz3RGW3mxE8%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/2026/its-takedown-walsall-trading-standards-seize-k-pop-demon-hunters-toys-among-500"
+    ]
+   },
+   {
+    "url": "https://services.pinpointdevon.co.uk/kb5/devon/services/site.page?id=xyiBiVCW2cU",
+    "status": 0,
+    "reason": "ENOTFOUND",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/accessing-and-paying-your-adult-social-care/advice-self-funding-your-care"
+    ]
+   },
+   {
+    "url": "https://fingertips.phe.org.uk/search/obesity",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/adult-social-care-commissioning/adult-social-care-market-position-statements/adult-social-care-market-position-0/walsall"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "performance-resources": 12,
+  "axe": 46,
+  "alfa": 22,
+  "plain-language": 24,
+  "resources": 46,
+  "images": 46,
+  "standards": 23,
+  "third-party": 11,
+  "link-check": 46,
+  "tech": 5,
+  "sustainability": 4,
+  "deprecated-html": 4,
+  "security": 4,
+  "lighthouse": 5,
+  "public-interest": 3
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 4,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T10:54:59.472Z"
+}
