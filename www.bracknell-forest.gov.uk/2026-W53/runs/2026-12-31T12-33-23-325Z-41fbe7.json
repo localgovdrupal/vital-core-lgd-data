@@ -1,0 +1,156 @@
+{
+ "runId": "2026-12-31T12-33-23-325Z-41fbe7",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T12:33:25.658Z",
+ "scanned": [
+  "148946360770fc4e",
+  "de68c1bdda4a536c",
+  "6bcab19ff8c2489b",
+  "edc3d7065e8cb6df",
+  "6e9887107c6b575f",
+  "041e2cd044f140e0",
+  "5a7b1ae1269f6921",
+  "f02d407aeb58dcbd",
+  "34fd22ca52e71424",
+  "d582b310c6b2052e",
+  "f894cd51ea0a26b9",
+  "6ef6f7ae538c68e0",
+  "ad6246a70ac5fcf6",
+  "2c22cae3dab64bb8",
+  "1fa91594f827216a",
+  "d25734c496117d02",
+  "328b4672dfa10911",
+  "530f3b2e2acb78c4",
+  "2ca1dac43c22bad0",
+  "0446dd156db60600",
+  "2300e7dc6586378b",
+  "d9e30a696def9f9d",
+  "878399b7266fa2f5",
+  "9c7e8df2c131b962",
+  "ebac64063f344519",
+  "1ccd21cfa7a97e80",
+  "54aac2b4250ad23e",
+  "ce0dc1112a8d1f28",
+  "16cf8618bee1fe5a",
+  "53527baa641e88b9",
+  "556b5e1ab5e89f10",
+  "2f5eabc43b4768c8",
+  "597ca8c305cad8b4",
+  "316d941580c5489d",
+  "806585bde00e6e09",
+  "f552afe8f5cb719f",
+  "5deb722b1f00d755",
+  "8431ebfe62af429a",
+  "f28aefa5cc97921f",
+  "bec1e2a36b979c55",
+  "20e565b046913a5d",
+  "335f1949cef5dcce",
+  "b820351b2200c000",
+  "abafca139ee7b19e",
+  "206cd5069e4d2994",
+  "87bfc40119e84211",
+  "bdd0b78f49fd4d0b",
+  "9782701a504de0e1",
+  "587ddd73e98f1877",
+  "9d1fa98af52051dd"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 699,
+  "checked": 500,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://fingertips.phe.org.uk/profile/tobacco-control/data",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/new-year-marks-start-smokefree-generation"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/12/new-year-marks-start-smokefree-generation",
+     "https://www.bracknell-forest.gov.uk/news?page=8",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/local-land-charges-review-be-discussed",
+     "https://www.bracknell-forest.gov.uk/news?page=2",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/new-youth-employment-hub-opens-bracknell-forest"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 22,
+  "resources": 49,
+  "images": 49,
+  "public-interest": 6,
+  "link-check": 49,
+  "alfa": 29,
+  "standards": 28,
+  "third-party": 14,
+  "lighthouse": 5,
+  "performance-resources": 7,
+  "sustainability": 5,
+  "tech": 7,
+  "security": 2,
+  "deprecated-html": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T12:39:46.500Z"
+}
