@@ -1,0 +1,179 @@
+{
+ "runId": "2026-12-31T10-42-37-034Z-34758a",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2026-12-31T10:42:37.417Z",
+ "scanned": [
+  "b812c966d4a598d5",
+  "ca5a580b84da3c61",
+  "e68e5da6185fe160",
+  "3553417b89fb803a",
+  "5c1269d0d55ca2ec",
+  "bdb8dfc3bd058108",
+  "4c87c8f5fd6d0822",
+  "68f6aa56aeb52ca5",
+  "02b75b68431e0472",
+  "f7ca1ede36a9f5ca",
+  "04245a5a6b5220b2",
+  "e9c6050df081027e",
+  "01e81aaf8b35a634",
+  "02b9a722f96b0edf",
+  "8703a8b6567fa416",
+  "76ab00ce163fe37b",
+  "3023206f81358492",
+  "cd5f7fe5208d14b0",
+  "1580dab2b0cfd5c5",
+  "b11451f39f468365",
+  "07b38880e708af1a",
+  "6f9d1181e4259496",
+  "1e0ed139128119a8",
+  "7a3b4ed88bb6ebe6",
+  "9f1fd77f0fcac259",
+  "c57b8a1d6d9b78e2",
+  "4e074587a3f50461",
+  "1fbdecf1a4b79e69",
+  "7db58e5151babaf6",
+  "125c119284703c5e",
+  "139310454f2a9485",
+  "29872e81ef36cee9",
+  "af6e8fdbd1f3c77a",
+  "d8c043d76aaaf02e",
+  "df64b3bf3c3868ef",
+  "69138718fa13b324",
+  "fd5e8e636d41a6d5",
+  "f9a32c703f65cf1f",
+  "a508e9ca0ac0ce8b",
+  "7720997823f094d2",
+  "c221da17517a3154",
+  "93eebc34af745bfd",
+  "413f13801710c47c",
+  "8fad4ec6f90c3da4",
+  "9fe4a78153435f86",
+  "cab07cbb02e28a55",
+  "9afd4ebe84fb87ec",
+  "ca7ca61e4e49857f",
+  "a48d2a7143dfa2be",
+  "6e74a744b7aec5b7"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 437,
+  "checked": 437,
+  "brokenCount": 5,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/07/enjoy-summer-savings-look-out",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/council-commended-providing-good-quality-services",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/cabinet-reflects-progress-send-improvement-work",
+     "https://www.bracknell-forest.gov.uk/news?page=9"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/waste-and-recycling-sign-up",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/bins-and-recycling/reduce-and-recycle"
+    ]
+   },
+   {
+    "url": "https://www.birchhillprimaryschool.co.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/birch-hill-primary-school"
+    ]
+   },
+   {
+    "url": "https://strongertogether.community/?i=2",
+    "status": 0,
+    "reason": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/stronger-together-community-action-fund"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update-quarter-3"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 50,
+  "plain-language": 22,
+  "resources": 50,
+  "images": 50,
+  "third-party": 15,
+  "lighthouse": 5,
+  "link-check": 50,
+  "alfa": 27,
+  "performance-resources": 13,
+  "standards": 27,
+  "security": 2,
+  "public-interest": 5,
+  "sustainability": 6,
+  "deprecated-html": 4,
+  "tech": 4
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2026-12-31T10:49:13.946Z"
+}
