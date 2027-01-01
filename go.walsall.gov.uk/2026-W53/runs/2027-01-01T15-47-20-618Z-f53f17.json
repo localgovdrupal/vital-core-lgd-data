@@ -1,0 +1,167 @@
+{
+ "runId": "2027-01-01T15-47-20-618Z-f53f17",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-01T15:47:22.228Z",
+ "scanned": [
+  "a37efc4cf288f213",
+  "dd0e580380344c72",
+  "63109186d61d7170",
+  "18080af944b85d15",
+  "53313b2320d691ba",
+  "6eed1a17e8416447",
+  "f0dce224024b7155",
+  "274f6a4a6ce9aa70",
+  "e2a0ec1f4c5cb508",
+  "c93e2347cb56efbd",
+  "cb30ea0264f56bc1",
+  "6bcdcbfee7e6d048",
+  "ea86dd57131f8f73",
+  "b3621e6331d42e8a",
+  "a973454553d730d9",
+  "2a69515d7679c43a",
+  "ad7fe16d5b8ad91a",
+  "439880ea049929fb",
+  "09e6033dc14ef65c",
+  "4e190ef78f257046",
+  "3757020a378e0d8e",
+  "49e348251045d2f2",
+  "07e91b2acf994b8d",
+  "1c41b0571d457fb7",
+  "ce0fd42ac68e13e9",
+  "382264db4ed79f3a",
+  "a35df899ededcb28",
+  "577ec43f20c20370",
+  "c6b020e99c761706",
+  "b6d943408642c25a",
+  "5bef6945246cb61f",
+  "2971f15701be6c84",
+  "5792dae10c0ae796",
+  "b07ed708ff013c27",
+  "c0f5c77e436cef9a",
+  "34b6d2f320ba2e78",
+  "26f63f2fd4749931",
+  "37c010c9948dfd8e",
+  "9873fdca65cfaf41",
+  "e8a42805a7c1aaab",
+  "86c6a47bc9fc87f9",
+  "78ded8c5f4db41d7",
+  "186f4531e09ad351",
+  "e599b4195bc874ef",
+  "21bf53f056027b2c",
+  "5a29e66bdb883bb2",
+  "b6f77e563978f200",
+  "44de25a9e27b448c",
+  "02aa6421530bc2ce"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 389,
+  "checked": 389,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.rethink.org/help-in-your-area/services/community-support/walsall-sanctuary-hub/",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/walsall-sanctuary-hub"
+    ]
+   },
+   {
+    "url": "https://www.fosterline.info/resource/special-guardianship-orders/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/fostering/types-foster-carers/special-guardianship-orders-sgos"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/benefits/apply-discretionary-housing-payment-dhp",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/housing/homelessness/support-if-you-are-risk-homelessness"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login?",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/pool-floats-fun-session-bloxwich-active-living-centre-4"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 24,
+  "resources": 49,
+  "images": 49,
+  "lighthouse": 8,
+  "link-check": 49,
+  "sustainability": 3,
+  "performance-resources": 10,
+  "plain-language": 25,
+  "security": 5,
+  "standards": 28,
+  "tech": 6,
+  "deprecated-html": 7,
+  "public-interest": 5,
+  "third-party": 10
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-01T16:00:16.806Z"
+}
