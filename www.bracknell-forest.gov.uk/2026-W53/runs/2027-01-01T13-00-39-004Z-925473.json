@@ -1,0 +1,170 @@
+{
+ "runId": "2027-01-01T13-00-39-004Z-925473",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-01T13:00:39.684Z",
+ "scanned": [
+  "badc282825a454ab",
+  "239fff1a49f509e5",
+  "798b0913b565151a",
+  "52889dc3c3f8ecea",
+  "bb099889e0a480f8",
+  "9f72a211964c30eb",
+  "c2ad1093c3cea736",
+  "65c79868c1272f4d",
+  "7152fd797009756b",
+  "6cf83a42cfd60123",
+  "1e106ccde7de952f",
+  "99fc2a8dc1999a92",
+  "bf5f846511e448f7",
+  "81926ff33fa2c56b",
+  "a34b46ff347c4908",
+  "46f6a1963f8a65f5",
+  "26597685d92c3c36",
+  "5fbef5f596c178a5",
+  "2c27632692e566ca",
+  "4fa0f2257c6ef541",
+  "aa23a08eb8ff907b",
+  "4821a45f1b563f19",
+  "24495ce95054dd1b",
+  "bee636407ff761b5",
+  "928a4f4337ee0cf9",
+  "659fe3615ecfdf14",
+  "e4ba7486b27d076a",
+  "f4db5f524049821e",
+  "d6562c353869ba96",
+  "271e2c1ec77d3d3d",
+  "e00814d4d05723be",
+  "683a07e4ac136f22",
+  "6bfe2c7324fff5e9",
+  "e16d9293ffd790ac",
+  "a13b57d0aaa5ae3f",
+  "77b8d158cc3a35bf",
+  "5100742bb6e5a259",
+  "aa8875de5214bbd5",
+  "0a6e2e757bb8d605",
+  "a5b100ed290d5339",
+  "64f92ac1c10e4bfb",
+  "a91e6e578854219f",
+  "a7a3778f720a7d26",
+  "ee5e931e7128f66f",
+  "d679b06e2a682f87",
+  "c416614275069f95",
+  "3b4621a0f469b1d0",
+  "ac2860c58d22a882",
+  "006b99846eae39eb",
+  "1003d75d35b68250"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 472,
+  "checked": 472,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/community-and-libraries-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/easthampstead-park-cemetery-and-crematorium-recognised-outstanding",
+     "https://www.bracknell-forest.gov.uk/news/2026/09/chief-executive-leave-end-2026",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/former-mayor-and-former-mayoral-consort",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/larchwood-rated-outstanding-ofsted"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1980/66/section/142",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/roads-and-street-works-licences/planting-highway"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/8",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/insurance-and-risk-management-retention-schedule"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 28,
+  "resources": 49,
+  "images": 49,
+  "standards": 27,
+  "security": 2,
+  "link-check": 49,
+  "performance-resources": 8,
+  "alfa": 17,
+  "third-party": 17,
+  "tech": 1,
+  "sustainability": 4,
+  "public-interest": 3,
+  "deprecated-html": 3
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 1,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-01T13:06:26.777Z"
+}
