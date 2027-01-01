@@ -1,0 +1,143 @@
+{
+ "runId": "2027-01-01T16-54-04-551Z-5134bb",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-01T16:54:06.399Z",
+ "scanned": [
+  "2e57379f19eca299",
+  "595da3e42cd72f31",
+  "c623b813c7ac3d65",
+  "8e287eebdcb97aa6",
+  "81b160c2437ac253",
+  "592f9440c583fabf",
+  "0d3d1a093734169a",
+  "5edbfbb21dc55706",
+  "017d8a546c88531e",
+  "d8518a194c5a62be",
+  "131ac01d9c4c6d01",
+  "50100593a3069979",
+  "8871921be88c4e60",
+  "2872e09e858e7147",
+  "0669c5d7b120e7d1",
+  "67dd2ec040a1399e",
+  "45978d8dca475b35",
+  "76fe20f66c0a3224",
+  "9f338960386d1688",
+  "5941c48ed5486712",
+  "2791831b8698b580",
+  "ffc7c093c7e50fc6",
+  "d44df829c16d45e9",
+  "2c948c1226f09fd7",
+  "f531ad37cbe3f04c",
+  "4a4cd9b358e8c77d",
+  "526c43a7cecd5525",
+  "181d2a4413c41bfa",
+  "0016a57861d9f24e",
+  "6e6203dae3654fc3",
+  "a44721f6f03d1968",
+  "5982396b41e2ef1d",
+  "323abaec2e6d1b39",
+  "9ddce4194679235f",
+  "7ce85ad6044f6a79",
+  "9d0de4317cf87b2e",
+  "05dedcdf92d4f463",
+  "09a1241671e06032",
+  "4ae95cd16c1b266c",
+  "869c4f5550f939b6",
+  "12c26f5e471e46b9",
+  "380dda6119aab7cc",
+  "3daf13a53a58e736",
+  "1a3abe323f7c7ac0",
+  "517574c7631c5b90",
+  "84d7e3315a8f7678",
+  "401122e175f3406b",
+  "3fe006edcf9feae7",
+  "ef9c5c77f06d1c59"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 247,
+  "checked": 247,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://espws.necsws.com/ords/pwslive/call_initial_apex_page.nes_selfsrv?service=CAR&la=WAL&language=ENG&options=BR",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/business/business-rates/what-happens-if-you-dont-pay-your-business-rates"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "alfa": 25,
+  "plain-language": 22,
+  "resources": 47,
+  "images": 47,
+  "standards": 24,
+  "link-check": 47,
+  "public-interest": 7,
+  "performance-resources": 11,
+  "third-party": 15,
+  "lighthouse": 4,
+  "tech": 3,
+  "sustainability": 2,
+  "security": 5,
+  "deprecated-html": 1
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 2,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2027-01-01T17:07:20.454Z"
+}
