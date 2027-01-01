@@ -1,0 +1,192 @@
+{
+ "runId": "2027-01-01T10-58-04-832Z-d335d3",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-01T10:58:05.499Z",
+ "scanned": [
+  "634625e2461850c9",
+  "cb1acfcbdaff35ca",
+  "3097fed2eff78b7a",
+  "5ecfc937cdffef08",
+  "6b34f1988dfb7fb9",
+  "db869997377b42b7",
+  "24568c02aa13488a",
+  "6e247df012fbdca9",
+  "14d088a76532d44f",
+  "e46baa4cc6917722",
+  "616cde255c218ef7",
+  "376cb13bd46a1519",
+  "6ba8d617988053e6",
+  "d27ec3e28fa12739",
+  "a3ef3716be5e67d4",
+  "081ac754214362b7",
+  "ffc17c8165e7fd70",
+  "2b05e7f3059f5855",
+  "309d69b5e937c0ba",
+  "010bcc123691e658",
+  "913ef1e694f0f72d",
+  "80a43d5d5975f99b",
+  "11c77746438a441f",
+  "0bb49458fe11a1d8",
+  "b74c12a2bc829fdf",
+  "288f4d8908684268",
+  "f3f856d50375ca3a",
+  "46328cce36e2d72f",
+  "cd2c4779b05dfc11",
+  "ffad37772d0d63ed",
+  "d66a04562d64271a",
+  "984181a2b82d9b88",
+  "a07a19c2e96d1e68",
+  "e667c868c99c32e9",
+  "d8e5befbc418016a",
+  "f921cb4f2e4d27f2",
+  "77ba5cd284df85db",
+  "769e72a9a2f05558",
+  "47837c839387b23b",
+  "0c6a8c7b637d54f7",
+  "07e1f6d69747948f",
+  "8d49b3928226fa64",
+  "7c4bfb157b7532c6",
+  "56464af8ccfb3f15",
+  "fd3722ea2f927d33",
+  "1666df4e6e5af662",
+  "91ec749906ad35f1",
+  "afc47c7eeb44bf34",
+  "9f45e1306e9f50dc",
+  "a08ac60c4ca33e5a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 463,
+  "checked": 463,
+  "brokenCount": 7,
+  "broken": [
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/2015/30/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-and-diversity/modern-slavery-act-statement"
+    ]
+   },
+   {
+    "url": "https://modern-slavery-statement-registry.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-and-diversity/modern-slavery-act-statement"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/driving-in-severe-weather",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/roads/gritting/gritting-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2007/13/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/e-card-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/supporting-poppy-shop-and-poppy-appeal"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2003/1021/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/councillors/councillor-allowances/councillor-allowances-paid-2024-2025"
+    ]
+   },
+   {
+    "url": "https://www.collegetownprimary.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/college-town-primary-school"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 6,
+  "axe": 50,
+  "plain-language": 26,
+  "resources": 50,
+  "images": 50,
+  "standards": 21,
+  "link-check": 50,
+  "alfa": 23,
+  "third-party": 15,
+  "public-interest": 1,
+  "tech": 8,
+  "deprecated-html": 1,
+  "performance-resources": 15,
+  "lighthouse": 6,
+  "security": 5
+ },
+ "tally": {
+  "ok": 50,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-01T11:04:10.764Z"
+}
