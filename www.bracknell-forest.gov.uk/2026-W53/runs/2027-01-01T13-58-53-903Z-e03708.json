@@ -1,0 +1,244 @@
+{
+ "runId": "2027-01-01T13-58-53-903Z-e03708",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-01T13:58:55.211Z",
+ "scanned": [
+  "c6bcc36db63d1b13",
+  "7a20186d4ba8b014",
+  "9f2f59e6f7e1238d",
+  "17cd284d8db7b4e4",
+  "a850b6db7e829bf3",
+  "1ccb25126e65c8c2",
+  "f2c452e494402d95",
+  "9e8ac7d849ee2f2a",
+  "8c10e1f9e7fda237",
+  "6be43a2a844c0ec2",
+  "7e81a2d0317aeb08",
+  "45099976450e92da",
+  "a17a1f0965d211a7",
+  "6e0b394998346e83",
+  "dfbbe478af0970e7",
+  "e23a3e3887700625",
+  "9f090938ffac0575",
+  "ec02c96bf1b3eb39",
+  "b9cac0da0556ac38",
+  "437e4c1b958e6a79",
+  "5d422fedc3b84755",
+  "d021f4ba9adbdf37",
+  "7e6f243cd73a0357",
+  "51cbeaca009408cb",
+  "9f28e8837c3a4da5",
+  "e6bce559296bd00c",
+  "22d65328a9db8fd3",
+  "4de39e102aa98a47",
+  "f691a2b546edda75",
+  "57f5546ab2870910",
+  "8267ea48f0402857",
+  "3811a325278f2e31",
+  "031ebd336ef7b37e",
+  "f4a675789d405c0c",
+  "1bbad6230fca18b7",
+  "caeae9739a6b8207",
+  "9ad26b62620657dc",
+  "03155f5e0df2536d",
+  "90afe53e13b3264b",
+  "b5e34524d0008d36",
+  "f526875fc59a4e4e",
+  "84eb718a13ebc9ec",
+  "93926d244d967df5",
+  "4da6a18fdcac2e68",
+  "87eadadd6c448409",
+  "284fba2fc48c914b",
+  "4f3972934fa94d52",
+  "e6391d2abfb9b8b6"
+ ],
+ "errors": [
+  {
+   "pageId": "5c6d0976e5225a8a",
+   "url": "https://www.bracknell-forest.gov.uk/events?page=7&start=2026-12-31",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bracknell-forest.gov.uk/events?page=7&start=2026-12-31\", waiting until \"load\"\n"
+  },
+  {
+   "pageId": "f8623738e82c590b",
+   "url": "https://www.bracknell-forest.gov.uk/events?page=95&start=2026-12-31",
+   "error": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bracknell-forest.gov.uk/events?page=95&start=2026-12-31\", waiting until \"load\"\n"
+  }
+ ],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 513,
+  "checked": 500,
+  "brokenCount": 12,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/02/council-agrees-balanced-budget-protect-vital-services",
+     "https://www.bracknell-forest.gov.uk/news/archive/202611",
+     "https://www.bracknell-forest.gov.uk/news?page=1",
+     "https://www.bracknell-forest.gov.uk/news/2026/07/annual-public-health-report"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/1980/66/section/31",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/register-deposit-statements"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/2006/26/section/15A",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/register-deposit-statements"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/uksi/2013/1774/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/register-deposit-statements"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/2000/37/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/register-deposit-statements"
+    ]
+   },
+   {
+    "url": "https://www.association-of-noise-consultants.co.uk/wp-content/uploads/2020/05/ANC-BS-4142-Guide-March-2020.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/noise-guidance-planning-applications/noise-guidance-note-planning-applications-html/appendix-5-useful-references"
+    ]
+   },
+   {
+    "url": "https://www.association-of-noise-consultants.co.uk/wp-content/uploads/2023/03/ProPG-Gym-Acoustic-Guidance-Document.pdf",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/noise-guidance-planning-applications/noise-guidance-note-planning-applications-html/appendix-5-useful-references"
+    ]
+   },
+   {
+    "url": "https://cforic.org/wp-content/uploads/2025/08/Huggins-and-Thompson-NICE-Report-2025-1.pdf",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2025%20update/2025-update-quarter-2"
+    ]
+   },
+   {
+    "url": "https://ats-bracknell.jgp.co.uk/vacancies?ga_client_id=2d2fe7a2-2fb2-44ed-a6fa-e24cafd6fdbd",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/apprenticeship-scheme/apprentice-feedback"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update-quarter-2"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1996/53/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/disabled-facilities-grant-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1984/27/section/14",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/public-rights-way/temporarily-close-right-way"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "alfa": 29,
+  "resources": 48,
+  "images": 48,
+  "link-check": 48,
+  "standards": 22,
+  "plain-language": 27,
+  "security": 7,
+  "third-party": 13,
+  "performance-resources": 15,
+  "lighthouse": 4,
+  "tech": 4,
+  "deprecated-html": 3,
+  "public-interest": 7,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 2,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-01T14:08:06.477Z"
+}
