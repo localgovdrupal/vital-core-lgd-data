@@ -1,0 +1,167 @@
+{
+ "runId": "2027-01-02T07-42-53-768Z-729f1f",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T07:42:55.054Z",
+ "scanned": [
+  "7e4ec4e10d3d107c",
+  "569a6889d0aa9f67",
+  "325bf88f602ff961",
+  "aed730efaa5c1fc8",
+  "e32d02a6c721eb2f",
+  "a81527ff2f4f81c6",
+  "3141bf16b1ab7b5a",
+  "ec2aa7a6f4488b16",
+  "adc80dfd314db2fc",
+  "21bb8153a3aedd6c",
+  "e68229dd6d8497e0",
+  "a63ac2996795fd0b",
+  "bd978931e54b433f",
+  "378be16d2a5e65e5",
+  "75ead356cdef53ee",
+  "00be7281b2b524cb",
+  "8dd48b0eb988c803",
+  "75a675a5f381b941",
+  "b149e02651b22655",
+  "9dbcf849838cd1bd",
+  "25adb992f82aff6c",
+  "679598986f262870",
+  "84d7b002b3dbe202",
+  "91d997a8d1718ff9",
+  "ef2a321b40ca98f9",
+  "efbdc890195ccc95",
+  "d0d16bccc0b48610",
+  "4dd8ae1270b54c9e",
+  "5380c353d8ec3226",
+  "e4c0a1ad9d8e31b8",
+  "d911f07236f37c22",
+  "5af251de6dfb94a4",
+  "8faed7c90ee487fe",
+  "f377848176924aca",
+  "27370391d503b23c",
+  "1eba774402b8aa44",
+  "405823b076ab6662",
+  "9dc530b827d7ea8a",
+  "1447aa9e4d7e6ea0",
+  "1882efdf08005647",
+  "6b74ebabb70876ed",
+  "7ae9ce17a636e237",
+  "7f4b5854a2612cd2",
+  "a0caa6aa2f867fb0",
+  "ade3fb2410ce38bd",
+  "8084369bb067a93f",
+  "641c18548305eefe",
+  "30408e15bf8aab20",
+  "cedf69e6179edc72"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 274,
+  "checked": 274,
+  "brokenCount": 4,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2018/221/pdfs/uksiem_20180221_en.pdf",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/housing/information-landlords/houses-multiple-occupation-hmo/definition-and-requirements-houses"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2006/372/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://go.walsall.gov.uk/housing/information-landlords/houses-multiple-occupation-hmo/definition-and-requirements-houses"
+    ]
+   },
+   {
+    "url": "https://www.darlastonallactive.co.uk/",
+    "status": 0,
+    "reason": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR",
+    "foundOn": [
+     "https://go.walsall.gov.uk/wellbeing-directory/darlaston-all-active-yoga"
+    ]
+   },
+   {
+    "url": "https://www.wbss.org.uk/wbss-the-swing-children-young-person-counselling-services.htm",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/swing-bereavement-service"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 30,
+  "resources": 49,
+  "images": 49,
+  "standards": 23,
+  "link-check": 49,
+  "plain-language": 21,
+  "tech": 7,
+  "lighthouse": 9,
+  "deprecated-html": 7,
+  "performance-resources": 12,
+  "third-party": 12,
+  "security": 4,
+  "sustainability": 7,
+  "public-interest": 6
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T07:56:50.098Z"
+}
