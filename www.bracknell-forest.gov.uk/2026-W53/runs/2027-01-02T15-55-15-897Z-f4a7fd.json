@@ -1,0 +1,241 @@
+{
+ "runId": "2027-01-02T15-55-15-897Z-f4a7fd",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T15:55:17.082Z",
+ "scanned": [
+  "c43c40e85cb7f20b",
+  "6dc5f1cb4efa7bf9",
+  "b308fa04226b0901",
+  "924ffd144b49717b",
+  "15bb661964529814",
+  "4ebee7067c03262d",
+  "295453e01bf4fcc1",
+  "e1a0c64eb658676d",
+  "7bb1cdb337369395",
+  "47a06a2984997750",
+  "d19ce6e018f7a321",
+  "6204cae97ed7b318",
+  "f936dd102719a86e",
+  "7970441e0e77f836",
+  "09e5c27b1c53364a",
+  "610b728295cf57c9",
+  "27523c4f7752d8cd",
+  "e486535447d126ba",
+  "805be53a8ee6fa29",
+  "34e257e1ab67ac4b",
+  "63966bd35b828cdc",
+  "bd5f35b3ff78cfd6",
+  "a070be62eb0d132f",
+  "4c92fb3d7c54e06f",
+  "bf93ca0e7f9ede6e",
+  "b58541d6e6432faa",
+  "65cf2d3327232a3e",
+  "5c923a9237559144",
+  "12bba4dd8c252b30",
+  "381c511c4805a0f0",
+  "b1c483df7640a084",
+  "8eb638d49a182560",
+  "759a33ee31c97697",
+  "9643d04f1849a27a",
+  "33f5dfd47dffd654",
+  "b381e2221ceb1d03",
+  "cd0e16a535979e69",
+  "62b5e47440317b7f",
+  "64a7cdeb7a00a2c3",
+  "edb59e496c8a2326",
+  "f29ac329ecef9666",
+  "d7c74a5d2b951a5f",
+  "ee3cc28f80ad883b",
+  "dc3456b41bd49fa2",
+  "69a3ac6984a544fa",
+  "def578c362156fe5",
+  "d57106a028311f72",
+  "01d8e92bab293028",
+  "d143a58879621166"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 446,
+  "checked": 446,
+  "brokenCount": 13,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/government-announces-plans-progress-thames-valley-mayoral-strategic-authority",
+     "https://www.bracknell-forest.gov.uk/news/2026/03/fresh-new-play-fort-look-out",
+     "https://www.bracknell-forest.gov.uk/news/archive/202601"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2006/16/section/41",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/wildlife-and-biodiversity/biodiversity-report-2024-2025/nature-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://cforic.org/downloads/",
+    "status": 0,
+    "reason": "CERT_HAS_EXPIRED",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/business-information/bracknell-forests-thriving-and-connected-economy/bracknell-forest-economic-strategy-2024-2034-action-plan-updates/2024-update/2024-update-quarter-1"
+    ]
+   },
+   {
+    "url": "https://www.tverc.org/",
+    "status": 0,
+    "reason": "UND_ERR_CONNECT_TIMEOUT",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/wildlife-and-biodiversity/biodiversity-report-2024-2025/nature-bracknell-forest"
+    ]
+   },
+   {
+    "url": "https://cambiumpartnership.com/",
+    "status": 504,
+    "reason": "HTTP 504",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/joint-climate-action-board"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2004/5/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/planning-policy-overview"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2012/767/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/planning-policy-overview"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/special-educational-needs-and-disabilities-send-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2003/1021/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/councillors/councillor-allowances/councillor-allowances-paid-2021-2022"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2024/208/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-attendance/fixed-penalty-notices-unauthorised-school-absences"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1996/56/section/444",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/school-attendance/fixed-penalty-notices-unauthorised-school-absences"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/344499?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775&type=list",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/early-career-teachers"
+    ]
+   },
+   {
+    "url": "https://ats-bracknellschooljobs.jgp.co.uk/vacancies/344516?ga_client_id=14aed961-b769-4b39-8d78-c5ba63450775&type=list",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/jobs/teaching-and-school-jobs/early-career-teachers"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "alfa": 25,
+  "plain-language": 25,
+  "resources": 49,
+  "images": 49,
+  "standards": 29,
+  "link-check": 49,
+  "third-party": 15,
+  "public-interest": 8,
+  "lighthouse": 9,
+  "performance-resources": 9,
+  "tech": 5,
+  "deprecated-html": 5,
+  "sustainability": 4,
+  "security": 2
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 1,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T16:01:56.531Z"
+}
