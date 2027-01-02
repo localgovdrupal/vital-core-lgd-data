@@ -1,6 +1,6 @@
 {
  "domain": "www.luton.gov.uk",
- "updatedAt": "2027-01-01T03:11:12.400Z",
+ "updatedAt": "2027-01-02T02:54:58.964Z",
  "checker": {
   "name": "pdf-crawler",
   "url": "https://github.com/mgifford/pdf-crawler",
@@ -32316,6 +32316,836 @@
     "pages": 11,
     "words": 0,
     "images": 11,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://cancerconnectors@www.luton.gov.uk/sites/default/files/2026-02/animal-boarding-application-form.pdf": {
+   "checkedAt": "2027-01-02T02:53:56.109Z",
+   "week": "2026-W53",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "network error: TypeError"
+   ]
+  },
+  "https://cancerconnectors@www.luton.gov.uk/sites/default/files/migrated/Council_government_and_democracy/Lists/LutonDocuments/PDF/Voting%20and%20elections/certificate-of-result-south-ward-by-election-2021.pdf": {
+   "checkedAt": "2027-01-02T02:53:57.612Z",
+   "week": "2026-W53",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "network error: TypeError"
+   ]
+  },
+  "https://cancerconnectors@www.luton.gov.uk/system/files/file-visibility/2025-12/crane-platform-licence-conditions.pdf": {
+   "checkedAt": "2027-01-02T02:53:59.114Z",
+   "week": "2026-W53",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "network error: TypeError"
+   ]
+  },
+  "https://cancerconnectors@www.luton.gov.uk/system/files/file-visibility/migrated/Council_government_and_democracy/Lists/LutonDocuments/PDF/Voting%20and%20elections/election-july-2024/certificate-of-result-luton-north.pdf": {
+   "checkedAt": "2027-01-02T02:54:00.615Z",
+   "week": "2026-W53",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "network error: TypeError"
+   ]
+  },
+  "https://cancerconnectors@www.luton.gov.uk/system/files/file-visibility/migrated/Council_government_and_democracy/Lists/LutonDocuments/PDF/Voting%20and%20elections/election-july-2024/certificate-of-result-luton-south-and-south-beds.pdf": {
+   "checkedAt": "2027-01-02T02:54:02.117Z",
+   "week": "2026-W53",
+   "httpStatus": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "network error: TypeError"
+   ]
+  },
+  "https://www.luton.gov.uk/sites/default/files/2025-12/section-50-licence-guidance-document.pdf": {
+   "checkedAt": "2027-01-02T02:54:56.331Z",
+   "week": "2026-W53",
+   "httpStatus": 503,
+   "etag": null,
+   "lastModified": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 503"
+   ]
+  },
+  "https://www.luton.gov.uk/sites/default/files/2026-01/Choice%20based%20lettings%20%28CBL%29%20allocations%20policy.pdf": {
+   "checkedAt": "2027-01-02T02:54:57.846Z",
+   "week": "2026-W53",
+   "httpStatus": 503,
+   "etag": null,
+   "lastModified": null,
+   "status": "error",
+   "attempts": 1,
+   "errors": [
+    "HTTP 503"
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107086%20Cannon%20Lane%201989_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.946Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "bbc7666da6f0f3c74992a1d3145d91ac",
+   "bytes": 367721,
+   "etag": "\"82f4c29d35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:06 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 10,
+    "words": 0,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107086%20Cannon%20Lane%201989_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.947Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "25516726d6c414e9fbea66985dd4e128",
+   "bytes": 79308,
+   "etag": "\"f91bca9d35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:06 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 1,
+    "words": 0,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107092%20Moor%20Path%201989_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.947Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "f1a3d6d953a3ef89b93334a32804e4c6",
+   "bytes": 66416,
+   "etag": "\"8a3d4d9e35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:07 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 1,
+    "words": 0,
+    "images": 1,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107098%20Beechwood%20Road%201989_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.947Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "2d3fd6a8b0cd2c0a20778613834377aa",
+   "bytes": 382799,
+   "etag": "\"7438be9e35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:08 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 10,
+    "words": 0,
+    "images": 10,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107102%20Barton%20Road%201989_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.947Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "100b9f285c54d355227b4f8dfabe8cd3",
+   "bytes": 939822,
+   "etag": "\"42f2149f35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:08 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 11,
+    "words": 0,
+    "images": 11,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107102%20Barton%20Road1989_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.948Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "36550b2cdbf5d6dd8dcbba583692cc8d",
+   "bytes": 889398,
+   "etag": "\"f0dd209f35dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:08 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1989",
+    "pages": 6,
+    "words": 0,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107125%20Compton%20Avenue%201991_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.948Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "fca34f7c4c909b44368d522b96a5dd0c",
+   "bytes": 624893,
+   "etag": "\"5c391ca135dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1991",
+    "pages": 17,
+    "words": 0,
+    "images": 17,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107125%20Compton%20Avenue%201991_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.948Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "ce49ad3d1edcc436337830ef7fcf248b",
+   "bytes": 2164332,
+   "etag": "\"dbe72ca135dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1991",
+    "pages": 6,
+    "words": 0,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107125%20Compton%20Avenue%201991_Plan2.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.949Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "5658a44157e9ab97445a75cdf745291d",
+   "bytes": 1708768,
+   "etag": "\"42983da135dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:12 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1991",
+    "pages": 5,
+    "words": 0,
+    "images": 5,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107150%20Grange%20Avenue%201993_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "4f17cdfd6fb969a833dff7e9b2c45786",
+   "bytes": 341491,
+   "etag": "\"14c4b0a335dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:16 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1993",
+    "pages": 9,
+    "words": 0,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107150%20Grange%20Avenue%201995_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "d29fe3817bb71a4e83552b95646e6574",
+   "bytes": 370078,
+   "etag": "\"4a4ebaa335dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:16 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1995",
+    "pages": 8,
+    "words": 0,
+    "images": 8,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107150%20Grange%20Avenue%201995_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "a4e28d6a998ec81dcc74b1d20c09f991",
+   "bytes": 655295,
+   "etag": "\"c939c6a335dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:16 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1995",
+    "pages": 2,
+    "words": 0,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107150%20Grange%20Avenue1993_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "cf7d45f192d5880dd7349cfae7af13d2",
+   "bytes": 591219,
+   "etag": "\"5888d4a335dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:16 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1993",
+    "pages": 2,
+    "words": 0,
+    "images": 2,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107156%20Wigmoe%20Lane%201995_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "3ba70857bdaf645d72c63401cd3df43d",
+   "bytes": 338099,
+   "etag": "\"59825a435dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:17 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1995",
+    "pages": 9,
+    "words": 0,
+    "images": 9,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107156%20Wigmoe%20Lane1995_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.950Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "8794910752940994f0536c19330453a4",
+   "bytes": 1173852,
+   "etag": "\"ca4736a435dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:17 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 1995",
+    "pages": 4,
+    "words": 0,
+    "images": 4,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107200%20Oakley%20Road%202009_Order.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.951Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "c2a79e9cc83892e67360c937074d2d24",
+   "bytes": 555323,
+   "etag": "\"a6a965a735dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:22 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 2009",
+    "pages": 20,
+    "words": 0,
+    "images": 20,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107200%20Oakley%20Road%202009_Plan.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.951Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "210d34d082749bb6f475eb6977be9cbc",
+   "bytes": 1501845,
+   "etag": "\"42f773a735dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:22 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 2009",
+    "pages": 6,
+    "words": 0,
+    "images": 6,
+    "category": null,
+    "checks": {
+     "tagged": "fail",
+     "title": "fail",
+     "language": "fail",
+     "bookmarks": "pass",
+     "taggedContent": "fail",
+     "figuresAlt": null,
+     "headings": null,
+     "lists": null,
+     "tables": null,
+     "forms": null,
+     "taggedForms": null,
+     "taggedAnnotations": null,
+     "emptyText": "fail",
+     "protected": "pass"
+    }
+   },
+   "errors": [
+    "no date found, title, tagged, lang, "
+   ]
+  },
+  "https://static.luton.gov.uk/Environment/Lists/LutonDocuments/PDF/TPO/TPO_E107200%20Oakley%20Road%202009_Plan2.PDF": {
+   "checkedAt": "2027-01-02T02:54:58.951Z",
+   "week": "2026-W53",
+   "httpStatus": 200,
+   "md5": "fef143a95105965eeb750fc160d6d48b",
+   "bytes": 1439626,
+   "etag": "\"43a87a735dddc1:0\"",
+   "lastModified": "Wed, 06 May 2026 08:52:22 GMT",
+   "status": "analysed",
+   "attempts": 0,
+   "report": {
+    "accessible": false,
+    "totallyInaccessible": true,
+    "broken": false,
+    "exempt": false,
+    "published": null,
+    "title": "DC TPO Orders Data Tree Preservation Order 2009",
+    "pages": 6,
+    "words": 0,
+    "images": 6,
     "category": null,
     "checks": {
      "tagged": "fail",
