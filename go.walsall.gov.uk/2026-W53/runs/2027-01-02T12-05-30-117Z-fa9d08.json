@@ -1,0 +1,150 @@
+{
+ "runId": "2027-01-02T12-05-30-117Z-fa9d08",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T12:05:30.638Z",
+ "scanned": [
+  "0201bb9b53d8588f",
+  "db74a5db847fe6b4",
+  "970dba1b41c10841",
+  "330a23916afbc316",
+  "3641cdb13b806df8",
+  "f404891b8a736361",
+  "72f088d9f5fc0a38",
+  "c7e524c4858bfe33",
+  "9f0537b8fb190637",
+  "c61a22c337a8c853",
+  "05a1b321ff41b97e",
+  "df7bdd2045bcee3a",
+  "916311e8a0fb55ef",
+  "2e96fcc879c8c23d",
+  "514b79fcd443445a",
+  "6ee4ad8a558fc84a",
+  "7ea962d135035a25",
+  "198055ee67684e60",
+  "00c99436f54ba30d",
+  "578fa57ca9e48b6f",
+  "4e0063f696b07db5",
+  "c86a64ede96be029",
+  "2507a28d4cd2b9bf",
+  "539a498721a7d536",
+  "0c8e6f638eed1f4f",
+  "05b0e09171b42080",
+  "e5212d5047db2451",
+  "2b68630a792a9e06",
+  "60754eb0ee8e6032",
+  "1d09a80a1865c683",
+  "92836a86c4ab6365",
+  "4f9f1f1e9de80f3f",
+  "12f930aececceba8",
+  "e55615bc51804143",
+  "cabcf7b1787a21c7",
+  "1c862b43675e438b",
+  "89ba815f129286e1",
+  "af8fb9286d0c2168",
+  "d7e4cf48afd7217b",
+  "949d9291591f0b50",
+  "e7dcb5075e2b0aa8",
+  "31a0ae422ddaf501",
+  "ecd5364f7cee81e5",
+  "d6c9b4e37cb57945",
+  "5b433f63a5fb4941",
+  "8c10acf3167d4fe3",
+  "2871467ebe8ae31f",
+  "51b258bfb01cd081"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 262,
+  "checked": 262,
+  "brokenCount": 2,
+  "broken": [
+   {
+    "url": "https://adultsocialcarecommissioning@walsall.gov.uk/",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://adul",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/adult-social-care-commissioning/adult-social-care-market-position-statements/adult-social-care-market-position-1/market%20assessment/homecare"
+    ]
+   },
+   {
+    "url": "https://www.foodforlife.org.uk/work-with-us/local-authorities/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/newsroom/seed-libraries-bloom-across-walsall-promote-home-growing"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "alfa": 25,
+  "plain-language": 23,
+  "deprecated-html": 6,
+  "resources": 47,
+  "images": 47,
+  "public-interest": 3,
+  "tech": 4,
+  "third-party": 14,
+  "link-check": 47,
+  "standards": 23,
+  "lighthouse": 10,
+  "performance-resources": 11,
+  "sustainability": 5,
+  "security": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 2,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T12:17:33.014Z"
+}
