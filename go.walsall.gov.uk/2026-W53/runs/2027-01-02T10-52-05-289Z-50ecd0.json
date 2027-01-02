@@ -1,0 +1,141 @@
+{
+ "runId": "2027-01-02T10-52-05-289Z-50ecd0",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T10:52:06.023Z",
+ "scanned": [
+  "4c2021c545932600",
+  "031f3b04a607c691",
+  "cea1b11a15ca62de",
+  "97a1bc11d22c8fdd",
+  "39d9dc21337e4f82",
+  "b6c63bbcd8bdf0ca",
+  "ccd32f256c375018",
+  "50e4e7e990a45196",
+  "4e2b01fd7bca52cd",
+  "f5fac0f13f23e6f2",
+  "3f6bbbdf4b79e1d7",
+  "d499c4f4424bde3c",
+  "d034c17d18646c8f",
+  "aa469c6fa898de99",
+  "676f1f98428e911b",
+  "d258bdbf2c2cac74",
+  "ede0a0880e91e448",
+  "5426b9f459b76227",
+  "2a8021d48e5a644b",
+  "3fa81b2882a4cd02",
+  "4e84fe1093c13d7c",
+  "7a5d607ca05f5682",
+  "214f9a6801a67c63",
+  "ca962c8b3433d35c",
+  "58cadac5f1de372b",
+  "9d49b5cf67d6c785",
+  "b8996dbb57c2d57c",
+  "26d8643667e6e0bf",
+  "c71f5ae0c7770396",
+  "8ec16eb89dd31b14",
+  "33de7ab1ab0b8635",
+  "85c919123ef4ed02",
+  "dd378d74fa2ca335",
+  "7b739448d333a6cd",
+  "1056c98446bfe378",
+  "d461cb6c6f1de0a9",
+  "27ff79cf512999d9",
+  "0f870a75eeba84fd",
+  "3f8ff4188d5055b1",
+  "9ba0c3746e21626c",
+  "1ba2a8914c1afcd4",
+  "1e5c554677e5efc6",
+  "c6d0e91e4fe38b83",
+  "04458ea7f706b7d9",
+  "5b49e7d5d0a8e72b",
+  "3a1fb012bacd7d9b",
+  "9695d00bbad9cc9e"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 226,
+  "checked": 226,
+  "brokenCount": 1,
+  "broken": [
+   {
+    "url": "https://send.walsall.gov.uk/help-learning/education-health-and-care-ehc",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/practitioner-support/education-health-and-care-ehc"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 46,
+  "alfa": 25,
+  "plain-language": 24,
+  "resources": 46,
+  "images": 46,
+  "link-check": 46,
+  "sustainability": 4,
+  "security": 7,
+  "performance-resources": 12,
+  "standards": 24,
+  "lighthouse": 1,
+  "deprecated-html": 4,
+  "third-party": 13,
+  "public-interest": 3,
+  "tech": 1
+ },
+ "tally": {
+  "ok": 46,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 3,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T11:04:03.455Z"
+}
