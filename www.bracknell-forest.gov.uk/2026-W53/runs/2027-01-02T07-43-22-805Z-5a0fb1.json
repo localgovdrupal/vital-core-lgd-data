@@ -1,0 +1,323 @@
+{
+ "runId": "2027-01-02T07-43-22-805Z-5a0fb1",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T07:43:23.257Z",
+ "scanned": [
+  "4f6e6dac214c31db",
+  "dc46bda1888e06a7",
+  "e5796c2ccaa5eb12",
+  "00291e5aacfdc544",
+  "24022a21d44ab34c",
+  "de3c742da5766fcd",
+  "dfb18f3dfd306ac0",
+  "c52a8aaad580d260",
+  "6af48a886775eede",
+  "60bebe6960dcc46c",
+  "8b9a7b9a731a4349",
+  "8f45229e023cfd9b",
+  "78c35120a983ee7a",
+  "3fe25331501ca0a9",
+  "d6fd146125d27486",
+  "b661c8af5699356c",
+  "efb48fc93f30ccf5",
+  "5f57783b80282feb",
+  "fe4cc0fe04ee0fb5",
+  "82bcbf1ee10a8e59",
+  "1a3082fb0d2259cb",
+  "eddc139f4a75f242",
+  "97140a6fb73cdcb4",
+  "ef95a3a924136bb8",
+  "f098813cadf816ae",
+  "74bc491232a4312f",
+  "64c5e88f4a64f76e",
+  "565009904e1363a6",
+  "0f2bdf241758cd0d",
+  "87e1795eeff7e84a",
+  "ee605fe0159ca5b9",
+  "baf733007ea498b5",
+  "300011bef5696971",
+  "ba2992e76c7b8f54",
+  "262fbbc942ba4102",
+  "65592ccedb4c9e3e",
+  "fb9244a6612f44fd",
+  "2571fa8bb32e52bf",
+  "37d2afc559504a26",
+  "b6d3e05c1f7b9665",
+  "b5ee326b7f882654",
+  "23a1750a1d421f17",
+  "079844cdbd219a2a",
+  "37fe9f1fe4cdd184",
+  "21479c64f9cd4bc9",
+  "804a58a0747b8580",
+  "0f1722859ae66f5b",
+  "d223175b453ffe71",
+  "925c06ee2991e1e6",
+  "fd625aec0e167bc6"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 506,
+  "checked": 500,
+  "brokenCount": 23,
+  "broken": [
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/the-network",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/mental-health-and-wellbeing"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/pages/bracknell-forest-for-business",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/climate-change/climate-change-and-business"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/children-and-family-services/childcare/information-early-years-providers/funding-information-early-years-providers/data-protection-and-privacy-notice-childcare-providers"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/06/refugee-week",
+     "https://www.bracknell-forest.gov.uk/news/2026/11/council-takes-first-step-becoming-social-housing-provider",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/bridgewell-opening-celebration",
+     "https://www.bracknell-forest.gov.uk/news/2026/06/bracknell-forest-council-awarded-asb-pledge"
+    ]
+   },
+   {
+    "url": "https://eplus.smartcitizen.net/public/applyonline",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/disabled-persons-bus-pass"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2001/3967/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/1991/890/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2008/975/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2002/38/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2005/888/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2005/389/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2002/57/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2005/1533/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2000/35/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2004/31/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/Geo5/23-24/12",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/2",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2015/541/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/childrens-social-care-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.sandylanebracknell.com/",
+    "status": 520,
+    "reason": "HTTP 520",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/sandy-lane-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2014/23/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/keeping-adults-and-children-safe/protecting-adults/protecting-vulnerable-adults-abuse"
+    ]
+   },
+   {
+    "url": "https://www.crownwoodschool.com/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/crown-wood-primary-school"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2010/15/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/equality-diversity-and-inclusion/all-us-equality-scheme-2025-2029"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 49,
+  "plain-language": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 29,
+  "link-check": 49,
+  "sustainability": 8,
+  "alfa": 21,
+  "security": 5,
+  "third-party": 15,
+  "deprecated-html": 5,
+  "lighthouse": 4,
+  "public-interest": 8,
+  "tech": 3,
+  "performance-resources": 5
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T07:49:39.159Z"
+}
