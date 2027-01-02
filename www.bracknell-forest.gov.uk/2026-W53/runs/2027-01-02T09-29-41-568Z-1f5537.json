@@ -1,0 +1,198 @@
+{
+ "runId": "2027-01-02T09-29-41-568Z-1f5537",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T09:29:43.526Z",
+ "scanned": [
+  "bad668fc03c545aa",
+  "f9713ed40bf6c40f",
+  "0debc0ba14d0110f",
+  "553dc85b573f1698",
+  "7f4b1cf44beda304",
+  "08fa528257b582ba",
+  "fd14c6536d88d68d",
+  "0f1b439a70bd00d3",
+  "1a5bfdb9280a7606",
+  "97bb61c4af66ac6b",
+  "e3e5c1d50ac0e606",
+  "291fe98d5d7d6595",
+  "d310263e1803d2d0",
+  "453d1a27c0ccca73",
+  "4004bc517dcc7280",
+  "dbc0fc3e57fd8a1e",
+  "fdd7fe4f93fa1064",
+  "8f2e4278cd215a4d",
+  "68edfd7455c667e9",
+  "cc521d57add3da42",
+  "14bd49c725aaf5d4",
+  "2bdffccf4f44e202",
+  "99f6c5ffee6f6906",
+  "8c135118fae1b0e6",
+  "07431b0ef1c63424",
+  "8c7199161fbb7002",
+  "a7359b35217bc0a6",
+  "6674be5b8ed34632",
+  "ef20115443447842",
+  "5f0829f1d75a190e",
+  "a4dd83b5154bd4c0",
+  "fedc7a74f71dde32",
+  "03273358007aedf5",
+  "97285756cf263b65",
+  "5cf552794092d69b",
+  "186c3e3e89086cf6",
+  "0114a8f61d75c108",
+  "eb6aa62af2a4186e",
+  "aef5f2464be95ffb",
+  "6a71ec3b07f1902d",
+  "54073f71b2982b8a",
+  "ba5f905fc6454772",
+  "8d3b618878d08856",
+  "ad4872a1054a31dd",
+  "0cafa24d6039646d",
+  "14791d1fac4aa370",
+  "32979eb0f99bfaad",
+  "5b9f5995fe1a750b"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 441,
+  "checked": 441,
+  "brokenCount": 8,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2012/7/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/public-health-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2014/6/contents/enacted",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/public-health-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2007/18/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/public-health-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2002/1438/contents/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/public-health-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/warnings-and-advice/weatherready",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/seasonal-advice/travel",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/crime-and-emergencies/emergencies/weather/extreme-cold"
+    ]
+   },
+   {
+    "url": "https://network.bppulse.co.uk/live-map/",
+    "status": 0,
+    "reason": "ERR_TLS_CERT_ALTNAME_INVALID",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/parking/car-park-directory/avenue-multi-storey-car-park"
+    ]
+   },
+   {
+    "url": "https://www.healthwatchbracknellforest.co.uk/",
+    "status": 0,
+    "reason": "UND_ERR_SOCKET",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/health-and-social-care/dementia/how-give-feedback"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 48,
+  "plain-language": 24,
+  "resources": 48,
+  "images": 48,
+  "standards": 27,
+  "link-check": 48,
+  "alfa": 19,
+  "sustainability": 5,
+  "performance-resources": 14,
+  "lighthouse": 4,
+  "tech": 4,
+  "third-party": 10,
+  "deprecated-html": 5,
+  "public-interest": 7,
+  "security": 5
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T09:35:18.606Z"
+}
