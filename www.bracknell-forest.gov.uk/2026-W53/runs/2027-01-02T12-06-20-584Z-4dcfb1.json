@@ -1,0 +1,226 @@
+{
+ "runId": "2027-01-02T12-06-20-584Z-4dcfb1",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T12:06:22.102Z",
+ "scanned": [
+  "2cdfa4a7c4e381b9",
+  "225209d12a83346d",
+  "81250b1f867b21ee",
+  "b0564032b0dd4e17",
+  "15147e3adb7ec779",
+  "99126b7fd07dcf69",
+  "fc888a6726eac0c8",
+  "8ca6e3c39636e9ec",
+  "2349325c34fd70ae",
+  "f73f09f0366b1cfd",
+  "10057b80af0bbfc2",
+  "9f512a6beb641f9b",
+  "2016cc9313d49f63",
+  "f76b091f9eeef3bc",
+  "3d9e2ed8f0bf73ba",
+  "82536320155a5ec0",
+  "cd0fe342f32ebb1e",
+  "27ecd6f3449c4d7b",
+  "644dc7263b908b72",
+  "62028a8f5dccdc24",
+  "4955c102a7c31135",
+  "632c32b2cf97b55e",
+  "e5d609d0d58e892d",
+  "24853843c8fe2653",
+  "7c57916dddecb952",
+  "5819c9a851113e89",
+  "32929e49213db947",
+  "4b1d0735d0b4451d",
+  "ce99cb74bee39dfc",
+  "3141f22f69fbcca5",
+  "8c6ccb22edbfb602",
+  "beade0dcb89973b4",
+  "9782af08493f2433",
+  "0ce9c80ceeb0313c",
+  "32c67729baa8635a",
+  "cba0e884c6523257",
+  "5a425f161e3c2e92",
+  "6ca872b4da2db3a7",
+  "e00104f31c231ee4",
+  "4f5db7e106119ac1",
+  "8c621d1316360a75",
+  "32460e685d89583e",
+  "13efda86de893cdd",
+  "2e01e5e873a31206",
+  "ac6dc85d4eb9269e",
+  "6f99da099661d596",
+  "aaf8df55fc693acd",
+  "f75f83e67c839d3d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 484,
+  "checked": 484,
+  "brokenCount": 11,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2007/268/regulation/13",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/parks-and-countryside/local-countryside-access-forum/local-countryside-access-forum-5-year-review"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/resignation-2-councillors-cabinet-roles",
+     "https://www.bracknell-forest.gov.uk/news/2026/12/have-your-say-proposed-2027-2028-council-budget",
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together",
+     "https://www.bracknell-forest.gov.uk/news/2026/05/updated-climate-change-action-plan-approved",
+     "https://www.bracknell-forest.gov.uk/news/2026/02/bracknell-forest-requests-funding-new-autism-school"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2000/2852/regulation/10/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/elections-and-voting/petition-elected-mayor"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/uksi/2000/2852/regulation/4/made",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/elections-and-voting/petition-elected-mayor"
+    ]
+   },
+   {
+    "url": "https://eur03.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.strongertogether.community%2F&data=05%7C02%7CCommunications.Marketing%40Bracknell-Forest.gov.uk%7Cc142b5bb51644b910f7c08df1fc911eb%7Cf54c93b70883478fbf3d56e09b7ca0b7%7C0%7C0%7C639264620613401834%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BBR%2F32dEty%2FUo8N8n8WDXthAocf7JdpxJNxpMuspX9k%3D&reserved=0",
+    "status": 500,
+    "reason": "HTTP 500",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/10/communities-festival-shows-bracknell-forest-stronger-together"
+    ]
+   },
+   {
+    "url": "http://www.legislation.gov.uk/ukpga/1976/57/section/65",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/roads-parking-and-transport/travel-and-public-transport/taxis"
+    ]
+   },
+   {
+    "url": "https://webarchive.nationalarchives.gov.uk/20100528142817/http:/www.gos.gov.uk/gose/planning/regionalPlanning/815640/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/planning-and-building-control/planning/planning-policy/development-plan/site-allocations-local-plan/site-allocations-local-plan-library/post-submission-documents"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1980/66/section/118",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/transport-and-infrastructure-retention-schedule"
+    ]
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/2",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/council-and-democracy/data-protection-and-freedom-information/retention-and-disposal-schedules/transport-and-infrastructure-retention-schedule"
+    ]
+   },
+   {
+    "url": "http://maps.nls.uk/",
+    "status": 405,
+    "reason": "HTTP 405",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   },
+   {
+    "url": "https://nationalcareers.service.gov.uk/",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/libraries/reference-and-research-resources"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "axe": 47,
+  "resources": 47,
+  "images": 47,
+  "security": 4,
+  "link-check": 47,
+  "performance-resources": 15,
+  "deprecated-html": 5,
+  "standards": 24,
+  "third-party": 13,
+  "alfa": 17,
+  "public-interest": 5,
+  "plain-language": 25,
+  "tech": 4,
+  "lighthouse": 3,
+  "sustainability": 4
+ },
+ "tally": {
+  "ok": 47,
+  "blocked": 1,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T12:12:22.223Z"
+}
