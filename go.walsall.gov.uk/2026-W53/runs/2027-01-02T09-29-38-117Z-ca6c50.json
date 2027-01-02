@@ -1,0 +1,159 @@
+{
+ "runId": "2027-01-02T09-29-38-117Z-ca6c50",
+ "week": "2026-W53",
+ "domain": "go.walsall.gov.uk",
+ "canonical": {
+  "origin": "https://go.walsall.gov.uk",
+  "configured": "https://go.walsall.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T09:29:39.735Z",
+ "scanned": [
+  "517f87bd909f1ee0",
+  "43ad862812287528",
+  "8a7bd609210bd7cf",
+  "7d557b1b7d9c7e6f",
+  "45cb78505e35dc24",
+  "cb42371beb84aa50",
+  "9e7d42ecc6533970",
+  "aac87ff482e75602",
+  "944f108ad40e9ca6",
+  "c189fc4750d9bd22",
+  "79a1861ed18cac9a",
+  "acb3bfed64bc47e1",
+  "a495178ca18fae1a",
+  "b20a3f1a5d84b59f",
+  "fcb246a6faab2cbc",
+  "c424eea74bc8166c",
+  "dc24299341a96c91",
+  "0a61b8bd1d583ec1",
+  "b2a50af1e0643dc3",
+  "e12193f07d632a69",
+  "1893eace97cf8311",
+  "f7c115d2cc7701bb",
+  "6fbdf71e4cd04371",
+  "99f343e703ced578",
+  "a4263ee70f943be6",
+  "787b48415e2ae7b8",
+  "ac5b70864b682193",
+  "cfcf8bbb66c57d0e",
+  "959cbc52b1c23f99",
+  "b90d1cb76be35aff",
+  "52fadb17f1e2dee6",
+  "b9f223cb2c4cadda",
+  "2340edf6251e41e4",
+  "8d5cf4befb48eb36",
+  "fcf8e59cd12481b2",
+  "9884f1217a2dc8c1",
+  "62d1692039289437",
+  "6ac9d22292945da4",
+  "9ce94e1eb3e723e7",
+  "c6eaee340fb06ad6",
+  "940ee028a31258a7",
+  "4d04304bf8203376",
+  "4fa3150570e70369",
+  "4fd9a97f28247b8e",
+  "75133e140c5eef96",
+  "14443e0652a74b76",
+  "99b7e1adf1eabada",
+  "3dfaa94368a05fc2",
+  "0ef7556e7b85183a"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 260,
+  "checked": 260,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://adultsocialcarecommissioning@walsall.gov.uk/",
+    "status": 0,
+    "reason": "Request cannot be constructed from a URL that includes credentials: https://adul",
+    "foundOn": [
+     "https://go.walsall.gov.uk/health-and-social-care/adult-social-care-commissioning/adult-social-care-market-position-statements/adult-social-care-market-position-2/future%20of%20supported"
+    ]
+   },
+   {
+    "url": "https://wslc.walsall.gov.uk/leisurehub/identity/login",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://go.walsall.gov.uk/events/inflatable-and-floats-session-oak-park-active-living-centre"
+    ]
+   },
+   {
+    "url": "https://go.walsall.gov.uk/accessibility/list-our-other-websites/webproject@walsall.gov.uk",
+    "status": 404,
+    "reason": "HTTP 404",
+    "foundOn": [
+     "https://go.walsall.gov.uk/accessibility/list-our-other-websites/accessibility-statement-synergy-website"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 7,
+  "axe": 49,
+  "alfa": 31,
+  "plain-language": 26,
+  "resources": 49,
+  "images": 49,
+  "standards": 24,
+  "third-party": 13,
+  "lighthouse": 9,
+  "link-check": 49,
+  "deprecated-html": 4,
+  "public-interest": 5,
+  "performance-resources": 13,
+  "security": 6,
+  "tech": 7
+ },
+ "tally": {
+  "ok": 49,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 1,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 0,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T09:41:38.190Z"
+}
