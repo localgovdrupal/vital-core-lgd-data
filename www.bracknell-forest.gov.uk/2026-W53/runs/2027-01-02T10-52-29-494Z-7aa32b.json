@@ -1,0 +1,158 @@
+{
+ "runId": "2027-01-02T10-52-29-494Z-7aa32b",
+ "week": "2026-W53",
+ "domain": "www.bracknell-forest.gov.uk",
+ "canonical": {
+  "origin": "https://www.bracknell-forest.gov.uk",
+  "configured": "https://www.bracknell-forest.gov.uk",
+  "httpsProblem": null,
+  "note": null
+ },
+ "robots": {
+  "rootAllowed": true
+ },
+ "startedAt": "2027-01-02T10:52:29.887Z",
+ "scanned": [
+  "a0a3bad9000a90ba",
+  "1bf94f8cf5912bd7",
+  "e317d1d6dd4cc980",
+  "b14557fb5891f9db",
+  "0cb52e6e9e9db7b8",
+  "daad76e234718683",
+  "8ded7f65fa098bb9",
+  "333d4592083cee1b",
+  "99defbf26239a480",
+  "9a7a26a14f379124",
+  "f5cc8b9efc6dfa93",
+  "ee51a04c254eebb8",
+  "011bc90c3d87e8e8",
+  "c476a1c8fe23cc67",
+  "b13868fbd6c9cd11",
+  "0eec4486c47fa3ee",
+  "28fef2a3f7066697",
+  "8d968a1aa2836a72",
+  "19b5c9eac6e92733",
+  "bbfe462d325efc32",
+  "64d5a406218d94f0",
+  "a3bff7355001726b",
+  "35c6374a7a9f3bdf",
+  "424a90b823c43d1f",
+  "d90f213ec8d1de77",
+  "cbd041e08df15add",
+  "cbf3a24ad8773667",
+  "696a9023f2a4a47b",
+  "5213d6838466599b",
+  "75f2e51d1d5bc18b",
+  "30a869a3920ac584",
+  "fe45018f8cbd7253",
+  "40d14fb9b6883149",
+  "c37b15a2687f41f1",
+  "3a5070cf67ea41fb",
+  "113317e3dbc9a09a",
+  "7533d50e295bd64b",
+  "02ac55ec0717e06e",
+  "ce8633b8dc755cf1",
+  "8df3b67ed96bd32a",
+  "cecbd7564ff73295",
+  "602a8886646dd08a",
+  "7cc4ab48ec50d5e9",
+  "440ef05287a457ae",
+  "acf2fcc3ab9db718",
+  "21360cb580da06d5",
+  "f7d3e03d0ee50095",
+  "673c920b29b9d27d"
+ ],
+ "errors": [],
+ "sampling": {
+  "axe": 100,
+  "alfa": 50,
+  "plain-language": 50,
+  "link-check": 100,
+  "lighthouse": 10,
+  "deprecated-html": 10,
+  "resources": 100,
+  "images": 100,
+  "standards": 50,
+  "security": 10,
+  "public-interest": 10,
+  "offline-resilience": 0,
+  "sustainability": 10,
+  "tech": 10,
+  "third-party": 25,
+  "performance-resources": 25
+ },
+ "browser": {
+  "userAgent": "vital-scans/0.1 (+https://github.com/localgovdrupal/vital-core-lgd; accessibility and sustainability monitoring)",
+  "viewport": {
+   "width": 1280,
+   "height": 800
+  }
+ },
+ "screenshots": {
+  "enabled": false,
+  "captured": 0
+ },
+ "performanceCohort": {
+  "stable": [],
+  "selected_in_batch": 0
+ },
+ "linkCheck": {
+  "total": 419,
+  "checked": 419,
+  "brokenCount": 3,
+  "broken": [
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/1996/56/contents",
+    "status": 503,
+    "reason": "HTTP 503",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/help/privacy-notices/home-school-transport-and-passenger-transport-privacy-notice"
+    ]
+   },
+   {
+    "url": "https://www.thepinesschool.org.uk/",
+    "status": 0,
+    "reason": "ERR_HTTP2_STREAM_ERROR",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/schools-and-learning/schools/schools-directory/pines-school"
+    ]
+   },
+   {
+    "url": "https://pages.comms.bracknell-forest.gov.uk/p/bracknell-forest-extra",
+    "status": 0,
+    "reason": "fetch failed",
+    "foundOn": [
+     "https://www.bracknell-forest.gov.uk/news/2026/03/our-freedom-then-and-now-national-photography-exhibition"
+    ]
+   }
+  ]
+ },
+ "enginesRun": {
+  "sustainability": 10,
+  "axe": 48,
+  "alfa": 23,
+  "resources": 48,
+  "images": 48,
+  "standards": 24,
+  "link-check": 48,
+  "security": 11,
+  "plain-language": 26,
+  "performance-resources": 19,
+  "deprecated-html": 5,
+  "public-interest": 7,
+  "third-party": 9,
+  "tech": 1,
+  "lighthouse": 2
+ },
+ "tally": {
+  "ok": 48,
+  "blocked": 0,
+  "timeout": 0,
+  "robots_skipped": 0,
+  "url_filtered": 0,
+  "non_html": 0,
+  "redirect": 2,
+  "error": 0
+ },
+ "finishedAt": "2027-01-02T10:58:03.141Z"
+}
